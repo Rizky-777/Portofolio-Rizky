@@ -55,7 +55,26 @@ export const documentationItems: readonly DocumentationItem[] = [
     image: "/documentation/evidence-hgm-sidang.png",
     date: "2026",
     tag: "Skripsi S1 Unsil",
-    link: "https://github.com/Rizky-777/HGM-Logistic/tree/sidang-akhir-final",
+    link: "https://drive.google.com/file/d/1xh6lvRUE5A8XFyUaWlQAAglf2ZJ2HPd7/view?usp=sharing",
+  },
+  {
+    id: "rekomendasi-msib-2333",
+    category: {
+      en: "Academic Endorsement & Campus Recommendation",
+      id: "Rekomendasi Akademik & Verifikasi Kampus",
+    },
+    title: {
+      en: "Surat Rekomendasi MSIB (No. 2333/UN39.11/KM.01.00/2024) — Universitas Siliwangi",
+      id: "Surat Rekomendasi MSIB (No. 2333/UN39.11/KM.01.00/2024) — Universitas Siliwangi",
+    },
+    description: {
+      en: "Official campus recommendation letter for Magang Studi Independen Bersertifikat (MSIB) issued by Wakil Rektor Bidang Akademik Universitas Siliwangi for Rizky Maulana Harahap (NPM 227007098).",
+      id: "Surat rekomendasi resmi program Magang dan Studi Independen Bersertifikat (MSIB) yang diterbitkan oleh Wakil Rektor Bidang Akademik Universitas Siliwangi untuk Rizky Maulana Harahap (NPM 227007098).",
+    },
+    image: "/documentation/evidence-rekomendasi-msib-2333.png",
+    date: "2024",
+    tag: "Surat Rekomendasi MSIB No. 2333",
+    link: "https://drive.google.com/file/d/1CU_Q1OgO0Gh6M9MSIh10mohpgIQbiPF5/view?usp=sharing",
   },
   {
     id: "recsys-web-flask",

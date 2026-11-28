@@ -154,19 +154,19 @@ export const awardsData: AwardItem[] = [
       id: "Dean's List (IPK 3.75)",
     },
     title: {
-      en: "Dean's List Academic Honor — Informatics Graduate",
-      id: "Penghargaan Prestasi Akademik Dean's List — Sarjana Informatika",
+      en: "Dean's List Academic Honor — Information Systems Graduate",
+      id: "Penghargaan Prestasi Akademik Dean's List — Lulusan S1 Sistem Informasi",
     },
     organizer: "Fakultas Teknik, Universitas Siliwangi",
     date: "2022 – 2026",
     tags: ["Universitas Siliwangi", "Dean's List", "GPA 3.75 / 4.00", "Academic Excellence"],
     bullets: {
       en: [
-        "Maintained top-tier academic standing **(GPA 3.75 / 4.00)** as an Informatics Graduate from Universitas Siliwangi.",
+        "Maintained top-tier academic standing **(GPA 3.75 / 4.00)** as an Information Systems Graduate from Universitas Siliwangi.",
         "Served as **Laboratory Teaching Assistant** across web programming, database systems, and algorithms courses.",
       ],
       id: [
-        "Mempertahankan prestasi akademik papan atas **(IPK 3.75 / 4.00)** sebagai lulusan Sarjana Informatika Universitas Siliwangi.",
+        "Mempertahankan prestasi akademik papan atas **(IPK 3.75 / 4.00)** sebagai lulusan S1 Sistem Informasi Universitas Siliwangi.",
         "Mengabdi sebagai **Asisten Praktikum Laboratorium** untuk mata kuliah pemrograman web, sistem basis data, dan algoritma.",
       ],
     },

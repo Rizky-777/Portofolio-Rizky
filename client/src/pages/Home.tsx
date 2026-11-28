@@ -1199,20 +1199,18 @@ export default function Home() {
               {!prefersReducedMotion ? (
                 <SignalOrbit className="hero-orbit absolute -right-6 top-1/2 z-0 hidden h-[26rem] w-[26rem] -translate-y-1/2 lg:block opacity-40" />
               ) : null}
-              <div className="relative">
-                <div
-                  className="hero-frame absolute -bottom-3 -right-3 sm:-bottom-4 sm:-right-4 h-full w-full rounded-2xl border border-neutral-300 dark:border-neutral-700 bg-neutral-100/70 dark:bg-neutral-800/50"
-                  aria-hidden="true"
-                />
-                <img
-                  src={assetUrls.heroPhoto}
-                  alt="Portrait of Rizky Maulana Harahap"
-                  fetchPriority="high"
-                  decoding="async"
-                  className="hero-portrait relative z-10 h-[270px] w-[220px] sm:h-[335px] sm:w-[270px] lg:h-[400px] lg:w-[325px] rounded-2xl border border-neutral-300 dark:border-neutral-700 object-cover object-top shadow-lg shadow-neutral-900/10"
-                />
-                <div className="hero-artifact absolute right-2.5 top-2.5 z-20 rounded-md border border-neutral-300 dark:border-neutral-700 bg-white/95 dark:bg-neutral-900/95 px-2.5 py-1 mono-type text-[0.58rem] font-bold uppercase tracking-[0.12em] text-neutral-900 dark:text-neutral-100 shadow-sm backdrop-blur-md">
-                  AI & Engineering · 2026
+              <div className="relative p-2 sm:p-2.5 rounded-[1.35rem] border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-900 shadow-xl shadow-neutral-950/10">
+                <div className="relative overflow-hidden rounded-xl">
+                  <img
+                    src={assetUrls.heroPhoto}
+                    alt="Portrait of Rizky Maulana Harahap"
+                    fetchPriority="high"
+                    decoding="async"
+                    className="hero-portrait h-[270px] w-[220px] sm:h-[335px] sm:w-[270px] lg:h-[400px] lg:w-[325px] object-cover object-top"
+                  />
+                  <div className="hero-artifact absolute right-2.5 top-2.5 z-20 rounded-md border border-neutral-300 dark:border-neutral-700 bg-white/95 dark:bg-neutral-900/95 px-2.5 py-1 mono-type text-[0.58rem] font-bold uppercase tracking-[0.12em] text-neutral-900 dark:text-neutral-100 shadow-sm backdrop-blur-md">
+                    AI & Engineering · 2026
+                  </div>
                 </div>
               </div>
             </div>
@@ -1354,6 +1352,16 @@ export default function Home() {
                       <FileText className="h-3.5 w-3.5 text-neutral-900 dark:text-neutral-100" /> Transkrip Nilai (IPK 3.75)
                     </a>
                   )}
+                  {links.skripsiDrive && (
+                    <a
+                      href={links.skripsiDrive}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-300 dark:border-neutral-700 bg-neutral-100/80 dark:bg-neutral-800/80 px-3 py-1.5 text-xs font-semibold text-neutral-900 dark:text-neutral-100 shadow-2xs transition hover:border-neutral-900 hover:bg-white dark:hover:bg-neutral-700"
+                    >
+                      <ExternalLink className="h-3.5 w-3.5 text-neutral-900 dark:text-neutral-100" /> Skripsi S1 (Drive)
+                    </a>
+                  )}
                   {links.rekomendasiKampus && (
                     <a
                       href={links.rekomendasiKampus}
@@ -1361,7 +1369,7 @@ export default function Home() {
                       rel="noreferrer"
                       className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-300 dark:border-neutral-700 bg-neutral-100/80 dark:bg-neutral-800/80 px-3 py-1.5 text-xs font-semibold text-neutral-900 dark:text-neutral-100 shadow-2xs transition hover:border-neutral-900 hover:bg-white dark:hover:bg-neutral-700"
                     >
-                      <ExternalLink className="h-3.5 w-3.5 text-neutral-900 dark:text-neutral-100" /> Rekomendasi Kampus
+                      <ExternalLink className="h-3.5 w-3.5 text-neutral-900 dark:text-neutral-100" /> Rekomendasi Kampus MSIB (No. 2333)
                     </a>
                   )}
                   {links.docPortfolio && (

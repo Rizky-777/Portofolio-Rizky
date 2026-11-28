@@ -29,11 +29,11 @@ export const translations = {
       fieldPortrait: "FIELD PORTRAIT / 01",
       badge: "RMH-26 / AI & FULL-STACK",
       aboutText:
-        "Informatics Graduate from Universitas Siliwangi (GPA 3.75/4.00) with a strong foundation in Artificial Intelligence Engineering, Machine Learning, Deep Learning, and Full-Stack Software Development. Experienced in developing enterprise fleet monitoring with the Haversine Algorithm (PT Humala Giat Mandiri, RAD methodology), machine learning movie recommender systems published in Jurnal JITET, mobile AI diagnostics with React Native (Samsung Innovation Campus), and full-lifecycle MLOps. Strong background in Agile & RAD development, software quality assurance, cybersecurity auditing, and property data operations (Brighton Real Estate 97.86/100, Surat Rekomendasi Kerja No: 001/DM/BRBP-04/9/2025).",
+        "Information Systems Graduate from Universitas Siliwangi (GPA 3.75/4.00) with a strong foundation in Artificial Intelligence Engineering, Machine Learning, Deep Learning, and Full-Stack Software Development. Experienced in developing enterprise fleet monitoring with the Haversine Algorithm (PT Humala Giat Mandiri, RAD methodology), machine learning movie recommender systems published in Jurnal JITET, mobile AI diagnostics with React Native (Samsung Innovation Campus), and full-lifecycle MLOps. Strong background in Agile & RAD development, software quality assurance, cybersecurity auditing, and property data operations (Brighton Real Estate 97.86/100, Surat Rekomendasi Kerja No: 001/DM/BRBP-04/9/2025).",
       shortBio:
         "Developing high-impact Machine Learning models, Deep Learning architectures, and robust full-stack software systems utilizing Agile and RAD methodologies.",
       paragraphs: [
-        "Informatics Graduate from **Universitas Siliwangi (GPA 3.75/4.00)** with a core specialization in **Artificial Intelligence Engineering, Machine Learning, Deep Learning, and Full-Stack Software Development**, backed by real-world enterprise deployments and peer-reviewed research.",
+        "Information Systems Graduate from **Universitas Siliwangi (GPA 3.75/4.00)** with a core specialization in **Artificial Intelligence Engineering, Machine Learning, Deep Learning, and Full-Stack Software Development**, backed by real-world enterprise deployments and peer-reviewed research.",
         "Lead developer of **Fleet Monitoring System** at PT Humala Giat Mandiri, implementing the **Haversine Algorithm** and **500m geofencing** with Laravel 12 & Filament v3 under **Rapid Application Development (RAD)** methodology. Engineering expertise spanning **Python, TensorFlow, Scikit-learn, React Native, MLflow, Docker, and Proxmox VE**.",
         "Author of peer-reviewed scientific research published in **Jurnal JITET Universitas Lampung** (Content-Based Filtering Movie Recommender System), Samsung Innovation Campus AI cohort, and recognized with an exceptional **97.86/100 performance score and official Surat Rekomendasi Kerja** from **Brighton Real Estate**.",
       ],
@@ -53,7 +53,7 @@ export const translations = {
       },
       facts: [
         ["Location", "Bekasi, Jawa Barat, Indonesia"],
-        ["Education", "Information Systems, Universitas Siliwangi (GPA 3.75 / 4.00)"],
+        ["Education", "Information Systems Graduate, Universitas Siliwangi (GPA 3.75 / 4.00)"],
         ["Core Specialisation", "Machine Learning, Deep Learning, Full-Stack Engineering, Agile/RAD"],
         ["Status", "Open to full-time roles & high-impact projects"],
       ] as const,
@@ -64,16 +64,22 @@ export const translations = {
       copy: "The programming languages, frameworks, AI agent architectures, and cloud platforms I rely on daily to ship reliable software.",
       filters: {
         all: "All Technologies",
+        "ai-tools": "Autonomous AI & Multi-CLI",
         languages: "Languages",
         frontend: "Frontend",
         backend: "Backend & APIs",
         databases: "Databases & Storage",
         "ai-ml": "AI & Machine Learning",
-        "ai-tools": "Autonomous AI & Multi-CLI",
         devops: "Cloud & DevOps",
         tools: "Cybersecurity & Tools",
+        methodologies: "Methodologies & QA",
+        softskills: "Professional Skills",
       } as Record<string, string>,
       categories: {
+        "ai-tools": {
+          title: "Autonomous AI, Multi-CLI & Agentic Systems",
+          description: "Enterprise workflow automation, multi-CLI agent orchestration, and autonomous agentic execution frameworks.",
+        },
         languages: {
           title: "Programming Languages",
           description: "Core languages used to engineer performant, maintainable, and type-safe systems across services.",
@@ -86,25 +92,29 @@ export const translations = {
           title: "Backend Architecture",
           description: "Server runtimes, RESTful APIs, and administrative portals built for performance, security, and high reliability.",
         },
+        databases: {
+          title: "Databases & Storage",
+          description: "Relational, document, and vector databases optimized for transactional integrity, analytical querying, and semantic retrieval.",
+        },
         "ai-ml": {
           title: "AI, Machine Learning & MLOps",
           description: "Statistical modeling, computer vision, neural networks, and automated model lifecycle pipelines.",
         },
-        "ai-tools": {
-          title: "Autonomous AI, Multi-CLI & Agentic Systems",
-          description: "Enterprise workflow automation, multi-CLI agent orchestration, and autonomous agentic execution frameworks.",
-        },
-        databases: {
-          title: "Databases & Vector Stores",
-          description: "Relational, document, and vector databases optimized for transactional integrity, analytical querying, and semantic retrieval.",
-        },
         devops: {
-          title: "DevOps, Sysadmin & Cloud",
+          title: "Cloud & DevOps Infrastructure",
           description: "Cloud compute, container orchestration, hypervisors, and automated CI/CD deployment pipelines.",
         },
         tools: {
           title: "Cybersecurity, Reverse Engineering & Tools",
           description: "Security penetration testing, mobile decompilation, packet analysis, and development toolkits.",
+        },
+        methodologies: {
+          title: "Software Engineering & Metodologi Pengembangan",
+          description: "Software engineering processes, lifecycle models, and quality assurance frameworks.",
+        },
+        softskills: {
+          title: "Soft Skills & Professional Attributes",
+          description: "Core professional strengths in problem solving, analytical thinking, and team collaboration.",
         },
       } as Record<string, { title: string; description: string }>,
     },
@@ -221,11 +231,11 @@ export const translations = {
       fieldPortrait: "DOKUMENTASI REKAYASA / 01",
       badge: "RMH-26 / AI & FULL-STACK",
       aboutText:
-        "Mahasiswa S1 Sistem Informasi Universitas Siliwangi (IPK 3.75/4.00) dengan fondasi keilmuan kuat dalam Artificial Intelligence Engineering, Machine Learning, Deep Learning, dan Rekayasa Perangkat Lunak Full-Stack. Berpengalaman membangun sistem pemantauan armada dengan Algoritma Haversine (PT Humala Giat Mandiri, metodologi RAD), sistem rekomendasi film terpublikasi di Jurnal JITET, aplikasi mobile AI PlantCare (Samsung Innovation Campus), serta pipeline MLOps terintegrasi. Menguasai pengembangan berbasis Agile & RAD, penjaminan kualitas perangkat lunak (QA), audit keamanan siber, dan manajemen data properti (Brighton Real Estate 97.86/100, Surat Rekomendasi Kerja No: 001/DM/BRBP-04/9/2025).",
+        "Lulusan S1 Sistem Informasi Universitas Siliwangi (IPK 3.75/4.00) dengan fondasi keilmuan kuat dalam Artificial Intelligence Engineering, Machine Learning, Deep Learning, dan Rekayasa Perangkat Lunak Full-Stack. Berpengalaman membangun sistem pemantauan armada dengan Algoritma Haversine (PT Humala Giat Mandiri, metodologi RAD), sistem rekomendasi film terpublikasi di Jurnal JITET, aplikasi mobile AI PlantCare (Samsung Innovation Campus), serta pipeline MLOps terintegrasi. Menguasai pengembangan berbasis Agile & RAD, penjaminan kualitas perangkat lunak (QA), audit keamanan siber, dan manajemen data properti (Brighton Real Estate 97.86/100, Surat Rekomendasi Kerja No: 001/DM/BRBP-04/9/2025).",
       shortBio:
         "Mengembangkan model Machine Learning berdampak tinggi, arsitektur Deep Learning, dan sistem perangkat lunak full-stack tangguh menggunakan metodologi Agile dan RAD.",
       paragraphs: [
-        "Mahasiswa S1 Sistem Informasi di **Universitas Siliwangi (IPK 3.75/4.00)** dengan spesialisasi utama dalam **Artificial Intelligence Engineering, Machine Learning, Deep Learning, dan Rekayasa Perangkat Lunak Full-Stack**, didukung penerapan sistem industri nyata serta riset terpublikasi.",
+        "Lulusan S1 Sistem Informasi di **Universitas Siliwangi (IPK 3.75/4.00)** dengan spesialisasi utama dalam **Artificial Intelligence Engineering, Machine Learning, Deep Learning, dan Rekayasa Perangkat Lunak Full-Stack**, didukung penerapan sistem industri nyata serta riset terpublikasi.",
         "Lead developer **Fleet Monitoring System** di PT Humala Giat Mandiri, mengimplementasikan **Algoritma Haversine** dan **geofencing otomatis radius 500 meter** dengan Laravel 12 & Filament v3 menggunakan metodologi **Rapid Application Development (RAD)**. Menguasai arsitektur **Python, TensorFlow, Scikit-learn, React Native, MLflow, Docker, dan Proxmox VE**.",
         "Penulis riset ilmiah terpublikasi di **Jurnal JITET Universitas Lampung** (Sistem Rekomendasi Film Berbasis Content-Based Filtering), peserta Samsung Innovation Campus AI cohort, serta peraih nilai evaluasi kinerja luar biasa **97.86/100 dan Surat Rekomendasi Kerja resmi** dari **Brighton Real Estate**.",
       ],
@@ -256,16 +266,22 @@ export const translations = {
       copy: "Kumpulan bahasa pemrograman, framework, arsitektur agen AI, dan platform cloud yang saya gunakan dalam merancang dan mengembangkan perangkat lunak berkualitas tinggi.",
       filters: {
         all: "Semua Teknologi",
+        "ai-tools": "Autonomous AI & Multi-CLI",
         languages: "Bahasa Pemrograman",
         frontend: "Frontend",
         backend: "Backend & API",
         databases: "Basis Data & Penyimpanan",
         "ai-ml": "AI, ML & MLOps",
-        "ai-tools": "Autonomous AI & Multi-CLI",
         devops: "Cloud & DevOps",
         tools: "Cybersecurity & Tools",
+        methodologies: "Metodologi & QA",
+        softskills: "Keahlian Profesional",
       } as Record<string, string>,
       categories: {
+        "ai-tools": {
+          title: "Autonomous AI, Multi-CLI & Sistem Agentic",
+          description: "Otomasi alur kerja enterprise, orkestrasi agen multi-CLI, dan kerangka kerja eksekusi agen cerdas otonom.",
+        },
         languages: {
           title: "Bahasa Pemrograman",
           description: "Bahasa inti yang dikuasai untuk membangun logika komputasi yang efisien, aman, dan berkinerja tinggi lintas arsitektur.",
@@ -278,25 +294,29 @@ export const translations = {
           title: "Arsitektur Backend & API",
           description: "Teknologi server, perancangan RESTful API, dan portal administratif yang andal untuk integritas data dan ketersediaan tinggi.",
         },
+        databases: {
+          title: "Basis Data & Penyimpanan",
+          description: "Sistem basis data relasional, dokumen, dan vector database untuk kebutuhan transaksional serta pencarian semantik AI.",
+        },
         "ai-ml": {
           title: "AI, Machine Learning & MLOps",
           description: "Pemodelan statistik, visi komputer, neural network, dan otomatisasi siklus hidup model pembelajaran mesin.",
         },
-        "ai-tools": {
-          title: "Autonomous AI, Multi-CLI & Sistem Agentic",
-          description: "Otomasi alur kerja enterprise, orkestrasi agen multi-CLI, dan kerangka kerja eksekusi agen cerdas otonom.",
-        },
-        databases: {
-          title: "Basis Data & Vector Stores",
-          description: "Sistem basis data relasional, dokumen, dan vector database untuk kebutuhan transaksional serta pencarian semantik AI.",
-        },
         devops: {
-          title: "DevOps, Sysadmin & Cloud",
+          title: "Cloud & DevOps Infrastructure",
           description: "Komputasi awan, kontainerisasi Docker, hypervisor server, dan otomatisasi pipeline CI/CD untuk deployment yang stabil.",
         },
         tools: {
           title: "Cybersecurity, Reverse Engineering & Tools",
           description: "Pengujian penetrasi keamanan siber, dekompilasi aplikasi mobile, analisis paket jaringan, dan perangkat pengembangan.",
+        },
+        methodologies: {
+          title: "Rekayasa Perangkat Lunak & Metodologi",
+          description: "Proses rekayasa perangkat lunak, siklus hidup pengembangan (SDLC/STLC), dan kerangka penjaminan mutu QA.",
+        },
+        softskills: {
+          title: "Keahlian Profesional & Soft Skills",
+          description: "Kekuatan interpersonal, kepemimpinan tim, komunikasi teknis, dan pemecahan masalah analitis.",
         },
       } as Record<string, { title: string; description: string }>,
     },

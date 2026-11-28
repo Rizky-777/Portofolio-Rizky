@@ -999,7 +999,7 @@ export default function Creator() {
                   <strong className="font-medium text-[#0A0A0A]">
                     Strong Academic &amp; Certification Grounding:
                   </strong>{" "}
-                  Informatika graduate from Universitas Siliwangi (IPK 3.75), 18 verified Credly credentials (AWS, ISC2 Candidate, IBM SkillsBuild), Samsung Innovation Campus Batch 7 (97.00), and Test Automation University.
+                  Information Systems Graduate from Universitas Siliwangi (IPK 3.75), 18 verified Credly credentials (AWS, ISC2 Candidate, IBM SkillsBuild), Samsung Innovation Campus Batch 7 (97.00), and Test Automation University.
                 </span>
               </li>
               <li className="flex items-start gap-2.5">
