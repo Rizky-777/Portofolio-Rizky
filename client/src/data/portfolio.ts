@@ -660,45 +660,6 @@ export const otherProjects: readonly Project[] = [
       source: "https://github.com/Rizky-777/sebangku-Rizky-Maulana-Harahap",
     },
   },
-  {
-    title: "Scientific Publication (JITET Sinta 2) — Movie Recommendation System",
-    date: "2025",
-    shortDescription:
-      "Peer-reviewed scientific journal publication on Movie Recommender Systems utilizing Content-Based Filtering and TF-IDF Cosine Similarity, indexed in Sinta 2.",
-    description:
-      "**Published primary research paper in Jurnal Ilmiah Teknologi Informasi Terapan (JITET)** evaluating content-based filtering algorithms for personalized movie recommendations.\n\nEngineered TF-IDF feature extraction pipelines on metadata and computed cosine similarity metrics, demonstrating high recommendation accuracy and robust user alignment.",
-    highlights: [
-      "Authored research paper published in accredited national scientific journal JITET (Sinta 2).",
-      "Developed TF-IDF and Cosine Similarity recommendation engine on extensive film metadata.",
-      "Validated system performance with precision and user relevance metrics.",
-    ],
-    technologies: ["Python", "Machine Learning", "Scikit-Learn", "TF-IDF", "Pandas", "JITET Journal"],
-    category: "Machine Learning · Academic Research",
-    art: "/documentation/evidence-jurnal-recsys-web.png",
-    links: {
-      demo: "https://journal.eng.unila.ac.id/index.php/jitet/article/view/6577",
-      source: "https://drive.google.com/drive/folders/1HUFDBludXYBJoqlglDte06SgO3Q6Bfdq?usp=sharing",
-    },
-  },
-  {
-    title: "ID-Networkers Enterprise Networking & Cisco Routing Lab",
-    date: "2024",
-    shortDescription:
-      "Enterprise network topology simulation implementing VLANs, OSPF routing, ACL packet filtering, and DHCP snooping across virtualized environments.",
-    description:
-      "**Designed and deployed complex enterprise network architectures** with Cisco Packet Tracer and VMware/Proxmox virtual machines through ID-Networkers professional training.\n\nConfigured multi-area OSPF routing protocols, inter-VLAN trunking, access control lists (ACLs), and firewall inspection to emulate corporate network infrastructure.",
-    highlights: [
-      "Configured multi-switch VLAN segmentation and dynamic routing with OSPF and EIGRP.",
-      "Implemented security hardening: Port Security, DHCP Snooping, and IP Source Guard.",
-      "Simulated enterprise VPN tunnels and NAT/PAT translation services.",
-    ],
-    technologies: ["Cisco Packet Tracer", "Cisco IOS", "Wireshark", "VMware", "Proxmox VE"],
-    category: "Network Engineering & Sysadmin",
-    art: "/documentation/evidence-idn-pentest.png",
-    links: {
-      source: "https://github.com/Rizky-777/Tugas-Penetrasion-Testing-2-Idn-Networker_Rizky-Maulana-Harahap",
-    },
-  },
 ];
 
 export const experience = [
