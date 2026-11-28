@@ -41,7 +41,7 @@ export const documentationItems: readonly DocumentationItem[] = [
   {
     id: "hgm-sidang-skripsi",
     category: {
-      en: "Undergraduate Thesis Defense & Academic Verification",
+      en: "Graduate Thesis Defense & Academic Verification",
       id: "Ujian Sidang Skripsi S1 & Verifikasi Akademik",
     },
     title: {
@@ -368,17 +368,17 @@ export const documentationItems: readonly DocumentationItem[] = [
       id: "Keamanan Ofensif & Penetration Testing",
     },
     title: {
-      en: "Sertifikat Cyber Security Penetration Testing — ID-Networkers",
-      id: "Sertifikat Cyber Security Penetration Testing — ID-Networkers",
+      en: "Sertifikat & Repositori Tugas 1–8 Cyber Security Penetration Testing — ID-Networkers",
+      id: "Sertifikat & Repositori Tugas 1–8 Cyber Security Penetration Testing — ID-Networkers",
     },
     description: {
-      en: "Official credential for comprehensive offensive security bootcamp covering OWASP Top 10 vulnerabilities, privilege escalation, Wireshark packet capture, and network penetration testing.",
-      id: "Sertifikat resmi kelulusan bootcamp keamanan ofensif mencakup OWASP Top 10 web vulnerabilities, eskalasi privilese, analisis paket Wireshark, dan penetration testing jaringan.",
+      en: "Official credential and complete GitHub repository covering all 8 bootcamp modules: Linux hardening, OverTheWire Bandit 0–34, Nmap & Wireshark reconnaissance, MobSF mobile audit, Burp Suite, and SQLmap injection.",
+      id: "Sertifikat resmi dan repositori lengkap GitHub tugas 1–8 bootcamp keamanan siber mencakup pengerasan Linux, OverTheWire Bandit 0–34, analisis Nmap & Wireshark, audit mobile MobSF, Burp Suite, dan SQLmap injection.",
     },
     image: "/documentation/evidence-idn-pentest.png",
     date: "2026",
-    tag: "ID-Networkers",
-    link: "https://drive.google.com/file/d/1F_C8pvpTqmpOJ2jit3DYZZvqKaup8dqa/view?usp=sharing",
+    tag: "ID-Networkers (Tugas 1–8)",
+    link: "https://github.com/Rizky-777/Bootcamp-Cyber-Security-Penetration-Testing-ID-Networkers",
   },
   {
     id: "orbit-future-academy",

@@ -47,7 +47,7 @@ export const person = {
   phone: "+62 895-1985-1142",
   availability: "Open to Work",
   about:
-    "Information Systems student at Universitas Siliwangi (GPA 3.75/4.00) with a strong foundation in Artificial Intelligence Engineering, Machine Learning, Deep Learning, and Full-Stack Software Development. Experienced in developing enterprise fleet monitoring with the Haversine Algorithm (PT Humala Giat Mandiri, RAD methodology), machine learning movie recommender systems published in Jurnal JITET, mobile AI diagnostics with React Native (Samsung Innovation Campus), natural language processing sentiment analysis (LinearSVC 93.78%), and full-lifecycle MLOps Credit Scoring system with Dicoding Indonesia. Strong background in Agile & RAD development, software quality assurance, cybersecurity auditing, and property data operations (Brighton Real Estate 97.86/100, Surat Rekomendasi Kerja No: 001/DM/BRBP-04/9/2025).",
+    "Informatics Graduate from Universitas Siliwangi (GPA 3.75/4.00) with a strong foundation in Artificial Intelligence Engineering, Machine Learning, Deep Learning, and Full-Stack Software Development. Experienced in developing enterprise fleet monitoring with the Haversine Algorithm (PT Humala Giat Mandiri, RAD methodology), machine learning movie recommender systems published in Jurnal JITET, mobile AI diagnostics with React Native (Samsung Innovation Campus), natural language processing sentiment analysis (LinearSVC 93.78%), and full-lifecycle MLOps Credit Scoring system with Dicoding Indonesia. Strong background in Agile & RAD development, software quality assurance, cybersecurity auditing, and property data operations (Brighton Real Estate 97.86/100, Surat Rekomendasi Kerja No: 001/DM/BRBP-04/9/2025).",
   shortBio:
     "Developing high-impact Machine Learning models, Deep Learning architectures, and robust full-stack software systems utilizing Agile and RAD methodologies.",
 } as const;
@@ -545,22 +545,25 @@ export const otherProjects: readonly Project[] = [
     },
   },
   {
-    title: "OverTheWire Bandit & Network Security Penetration Testing Suite",
+    title: "Bootcamp Cyber Security & Penetration Testing Suite (Tugas 1–8) — ID-Networkers",
     date: "2024 – 2025",
     shortDescription:
-      "Security testing writeup and penetration toolkit covering privilege escalation, cryptography, Wireshark packet capture, Burp Suite intercept, and JADX mobile decompilation.",
+      "Comprehensive offensive security suite covering Linux hardening, OverTheWire Bandit wargame (0–34), Nmap/Wireshark packet analysis, Burp Suite, MobSF mobile APK audit, SQLmap injection, and executive audit reports.",
     description:
-      "**Documented comprehensive security research and penetration testing methodologies** spanning Linux system internals, network exploitation, and Android reverse engineering.\n\nDemonstrated practical mastery over OverTheWire Bandit challenges (Levels 0–34), packet forensic analysis with Wireshark, SQL injection mitigation with SQLmap, and mobile application static analysis with JADX.",
+      "**Documented comprehensive offensive security research and penetration testing methodologies** spanning Linux system internals, network exploitation, Android reverse engineering, and web application testing across all 8 bootcamp modules.\n\nDemonstrated practical mastery over OverTheWire Bandit challenges (Levels 0–34), packet forensic analysis with Wireshark, target enumeration with Nmap, mobile app static analysis with MobSF & JADX, web vulnerability fuzzing with Burp Suite, and SQL injection exploitation with SQLmap.",
     highlights: [
-      "Published detailed writeup covering 34 OverTheWire Bandit security levels.",
-      "Conducted Android APK decompilation and source code auditing with JADX and Apktool.",
-      "Performed API traffic interception, header manipulation, and vulnerability fuzzing with Burp Suite.",
+      "Completed and published writeups across all 8 modules (Tugas 1 s/d 8) including OverTheWire Bandit Levels 0–34.",
+      "Conducted Android APK decompilation, static code auditing, and hardcoded secrets detection with MobSF and JADX.",
+      "Performed network packet forensic analysis with Wireshark and target enumeration with Nmap.",
+      "Executed web vulnerability assessment with Burp Suite and automated SQL injection testing with SQLmap.",
+      "Formulated standardized executive penetration testing reports and CVSS remediation roadmaps.",
     ],
-    technologies: ["Linux Bash", "JADX", "Apktool", "Burp Suite", "Wireshark", "Nmap", "SQLmap", "SSH"],
+    technologies: ["Kali Linux", "Wireshark", "Nmap", "Burp Suite", "MobSF", "JADX", "SQLmap", "Linux Bash", "SSH"],
     category: "Cybersecurity & Reverse Engineering",
     art: "/documentation/evidence-idn-pentest.png",
     links: {
-      source: "https://github.com/Rizky-777/Tugas-Penetrasion-Testing-2-Idn-Networker_Rizky-Maulana-Harahap",
+      demo: "https://drive.google.com/file/d/1F_C8pvpTqmpOJ2jit3DYZZvqKaup8dqa/view?usp=sharing",
+      source: "https://github.com/Rizky-777/Bootcamp-Cyber-Security-Penetration-Testing-ID-Networkers",
     },
   },
   {
@@ -727,11 +730,11 @@ export const experience = [
   {
     type: "Academic",
     organization: "Universitas Siliwangi",
-    role: "Laboratory Teaching Assistant & Undergraduate Researcher",
+    role: "Laboratory Teaching Assistant & Graduate Researcher",
     date: "2023 – 2025",
     location: "Tasikmalaya, Jawa Barat",
     details: [
-      "Assisted laboratory sessions in Web Programming, Database Systems, and Object-Oriented Programming for 100+ undergraduate students.",
+      "Assisted laboratory sessions in Web Programming, Database Systems, and Object-Oriented Programming for 100+ students.",
       "Mentored student project teams in developing full-stack web applications and implementing SQL database normalization.",
       "Published applied machine learning research in Jurnal Ilmiah Teknologi Informasi Terapan (JITET) Sinta 2.",
     ],
@@ -775,11 +778,11 @@ export const awards = [
     "Earned professional recognition for mastering enterprise AI pipelines, cloud infrastructure concepts, and agile software development.",
   ],
   [
-    "Dean's List Honor Student (GPA 3.75 / 4.00)",
+    "Dean's List Graduate Honor (GPA 3.75 / 4.00)",
     "Academic Achievement Honors",
     "Universitas Siliwangi",
     "2022 – 2026",
-    "Maintained top-tier academic excellence in Information Systems throughout all semesters.",
+    "Maintained top-tier academic excellence in Informatics throughout all semesters.",
   ],
 ] as const;
 

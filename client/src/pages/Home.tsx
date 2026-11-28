@@ -1656,7 +1656,10 @@ export default function Home() {
                                   rel="noreferrer"
                                   className="flex-1 sm:flex-none inline-flex min-h-[38px] sm:min-h-0 items-center justify-center gap-1.5 rounded-lg border border-neutral-900 bg-neutral-950 px-3.5 py-2 sm:py-1.5 text-xs font-bold text-white shadow-xs transition hover:bg-neutral-800 dark:border-white dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200"
                                 >
-                                  {language === "en" ? "View Live Demo" : "Lihat Demo Live"} <ArrowUpRight className="h-3.5 w-3.5" />
+                                  {project.links.demo.includes("journal") || project.links.demo.includes("jitet")
+                                    ? (language === "en" ? "Journal Article (Sinta 2)" : "Artikel Jurnal (Sinta 2)")
+                                    : (language === "en" ? "View Live Demo" : "Lihat Demo Live")}{" "}
+                                  <ArrowUpRight className="h-3.5 w-3.5" />
                                 </a>
                               ) : (
                                 <a
@@ -1676,9 +1679,10 @@ export default function Home() {
                                   rel="noreferrer"
                                   title="GitHub Repository"
                                   aria-label="GitHub Repository"
-                                  className="inline-flex min-h-[38px] min-w-[38px] sm:min-h-0 sm:min-w-0 items-center justify-center gap-1 rounded-lg border border-neutral-300 bg-white px-2.5 py-2 sm:py-1.5 text-xs font-semibold text-neutral-700 shadow-xs transition hover:border-neutral-900 hover:text-black dark:border-neutral-700 dark:bg-neutral-800 dark:text-neutral-200 shrink-0"
+                                  className="inline-flex min-h-[38px] sm:min-h-0 items-center justify-center gap-1.5 rounded-lg border border-neutral-300 bg-white px-2.5 py-2 sm:py-1.5 text-xs font-semibold text-neutral-800 shadow-xs transition hover:border-neutral-900 hover:text-black dark:border-neutral-700 dark:bg-neutral-800 dark:text-neutral-200 shrink-0"
                                 >
                                   <Github className="h-3.5 w-3.5" />
+                                  <span className="text-[0.72rem] font-bold">GitHub</span>
                                 </a>
                               ) : null}
                             </div>
@@ -1876,7 +1880,9 @@ export default function Home() {
                                 rel="noreferrer"
                                 className="flex-1 sm:flex-none justify-center inline-flex items-center gap-1.5 rounded-lg bg-neutral-950 dark:bg-white px-4 py-2.5 sm:py-2 text-xs font-bold text-white dark:text-neutral-950 shadow-xs transition hover:bg-neutral-800 dark:hover:bg-neutral-200"
                               >
-                                {language === "en" ? "View Live Demo" : "Buka Demo Live"}
+                                {selectedProject.links.demo.includes("journal") || selectedProject.links.demo.includes("jitet")
+                                  ? (language === "en" ? "View Journal Paper (Sinta 2)" : "Buka Publikasi Jurnal (Sinta 2)")
+                                  : (language === "en" ? "View Live Demo" : "Buka Demo Live")}
                                 <ArrowUpRight className="h-3.5 w-3.5" />
                               </a>
                             ) : null}
