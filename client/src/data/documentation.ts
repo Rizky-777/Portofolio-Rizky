@@ -36,7 +36,7 @@ export const documentationItems: readonly DocumentationItem[] = [
     image: "/documentation/evidence-hgm-dashboard.png",
     date: "2026",
     tag: "Laravel 12 & Leaflet",
-    link: "https://skripsi-rizkymh.wasmer.app/hgm-masuk",
+    link: "https://skripsi-rizkym.wasmer.app/hgm-masuk/login",
   },
   {
     id: "hgm-sidang-skripsi",

@@ -304,7 +304,7 @@ export const featuredProjects: readonly Project[] = [
     art: "/documentation/evidence-hgm-dashboard.png",
     featured: true,
     links: {
-      demo: "https://skripsi-rizkymh.wasmer.app/hgm-masuk",
+      demo: "https://skripsi-rizkym.wasmer.app/hgm-masuk/login",
       source: "https://github.com/Rizky-777/HGM-Logistic/tree/sidang-akhir-final",
     },
   },
