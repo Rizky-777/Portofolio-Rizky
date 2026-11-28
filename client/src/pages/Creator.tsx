@@ -117,7 +117,7 @@ export default function Creator() {
   const [msgBody, setMsgBody] = useState("");
 
   useEffect(() => {
-    document.title = "Fauzi Noorsyabani — Tech Content Creator & KOL Portfolio";
+    document.title = "Rizky Maulana Harahap — AI Automation & Security Lab";
   }, []);
 
   // Continuous smooth right-to-left animation that pauses on hover / touch
@@ -191,59 +191,69 @@ export default function Creator() {
   const handleDockSubmit = (e: FormEvent) => {
     e.preventDefault();
     if (!msgName.trim() || !msgEmail.trim() || !msgBody.trim()) return;
-    const subject = encodeURIComponent(`Content Creator Collaboration — ${msgName}`);
+    const subject = encodeURIComponent(`AI & Engineering Collaboration — ${msgName}`);
     const body = encodeURIComponent(
-      `Hi Fauzi,\n\nName: ${msgName}\nEmail: ${msgEmail}\n\n${msgBody}`
+      `Hi Rizky,\n\nName: ${msgName}\nEmail: ${msgEmail}\n\n${msgBody}`
     );
     window.open(`mailto:${creatorProfile.email}?subject=${subject}&body=${body}`, "_blank");
     setDockStep("sent");
   };
 
   const introPreviews: Record<string, { title: string; badge: string; image: string }> = {
-    videotto: {
-      title: "Videotto.com (Singapore AI SaaS)",
-      badge: "5,459,233 Total Views · 10 Reels",
-      image: "/creator/image10.webp",
+    mlops: {
+      title: "Production Credit Scoring & MLOps Telemetry",
+      badge: "MLflow · Prometheus & Grafana Telemetry",
+      image: "/documentation/evidence-grafana-telemetry.png",
     },
-    iil: {
-      title: "Impact Innovator’s League 2026",
-      badge: "Official Signed KOL · Magna Partners",
-      image: "/creator/iil_image3.webp",
+    brighton: {
+      title: "Brighton Real Estate (Score 97.86)",
+      badge: "Official Recommendation No. 001/DM/BRBP-04/9/2025",
+      image: "/documentation/evidence-brighton-cert.jpg",
     },
-    indosat: {
-      title: "Indosat × Dicoding DDC 2026",
-      badge: "1st Place National · 20K+ Reach",
-      image: "/polastok-web.webp",
+    fleet: {
+      title: "PT Humala Giat Mandiri (Score 98.5/100)",
+      badge: "Fleet Monitoring & 500m Geofencing",
+      image: "/documentation/evidence-hgm-portal.png",
     },
-    google: {
-      title: "Google Student Ambassador",
-      badge: "100K+ Impressions · Top 1%",
-      image: "/documentation/collab-gsa-summit-01.webp",
+    jitet: {
+      title: "Jurnal JITET Scientific Publication (Sinta 2)",
+      badge: "Movie Recommender Systems",
+      image: "/rizky-journal.webp",
     },
-    ekraf: {
-      title: "Kemenparekraf / Badan Ekraf",
-      badge: "1st Place #MyBDDInsight · 44.7K+",
-      image: "/certificates/cert-bdd-ekraf-2025.webp",
+    samsung: {
+      title: "Samsung Innovation Campus",
+      badge: "AI & Deep Learning Certification",
+      image: "/documentation/evidence-samsung-campus.png",
     },
-    bi: {
-      title: "Bank Indonesia Bookstagram",
-      badge: "2nd Place Winner · Visual Copy",
-      image: "/documentation/achievement-bi-bookgram-juara2.webp",
+    pijak: {
+      title: "PIJAK (Pijar × IBM × Dicoding)",
+      badge: "Enterprise Artificial Intelligence",
+      image: "/documentation/evidence-pijak-grad.png",
     },
-    instagram: {
-      title: "Instagram (@fauzi.noorsyabani)",
-      badge: "5.44M+ Verified Reels Views",
-      image: "/creator/image4.webp",
+    credly: {
+      title: "Credly Verified Badges (18 Credentials)",
+      badge: "AWS, ISC2, IBM & Google Cloud",
+      image: "/certificates/aws-educate-generative-ai.webp",
     },
-    tiktok: {
-      title: "TikTok (@fauzi.noorsyabani)",
-      badge: "800+ Hours Watch Time · Up to 92.4% FYP",
-      image: "/creator/image2.webp",
+    github: {
+      title: "GitHub (@Rizky-777)",
+      badge: "Open Source AI & Production Repos",
+      image: "/documentation/evidence-mlflow-dashboard.png",
     },
     linkedin: {
-      title: "LinkedIn (@fauzinoorsyabani)",
-      badge: "Tech Case Studies & Carousels",
-      image: "/documentation/bi-looker-executive-dashboard.webp",
+      title: "LinkedIn (Rizky Maulana Harahap)",
+      badge: "AI & Machine Learning Developer",
+      image: "/rizky-portrait.webp",
+    },
+    instagram: {
+      title: "Instagram (@riskimaulan41)",
+      badge: "Tech Insights & Development Updates",
+      image: "/rizky-portrait.webp",
+    },
+    tiktok: {
+      title: "TikTok (@yaqsf)",
+      badge: "Workflow Automation & CLI Demos",
+      image: "/rizky-portrait.webp",
     },
   };
 
@@ -282,7 +292,7 @@ export default function Creator() {
             >
               <img
                 src={creatorProfile.avatar}
-                alt="Portrait of Fauzi Noorsyabani"
+                alt="Portrait of Rizky Maulana Harahap"
                 className="size-full rounded-[16px] object-cover sm:rounded-[18px]"
               />
               <span className="absolute -right-0.5 -bottom-0.5 size-3.5 rounded-full bg-[#28c840] ring-2 ring-white" />
@@ -304,28 +314,17 @@ export default function Creator() {
             className="relative mt-8 flex flex-col gap-5 text-justify text-[16px]/[1.65] text-[#0A0A0A]/65 sm:mt-10"
           >
             <p className="text-justify">
-              I’m a tech-savvy content creator, Key Opinion Leader (KOL), and AI &amp; Data Engineer
-              who turns software products and technical case studies into high-retention content across{" "}
+              I’m an AI &amp; Machine Learning Developer and Full-Stack Software Engineer who architects end-to-end autonomous agent swarms, production telemetry systems, and data pipelines. Follow my technical journey, experiments, and code across{" "}
               <a
-                href={creatorProfile.instagram}
+                href={creatorProfile.github}
                 target="_blank"
                 rel="noopener"
-                onMouseEnter={(e) => handleIntroHover("instagram", e)}
+                onMouseEnter={(e) => handleIntroHover("github", e)}
                 className="font-medium text-[#0A0A0A] underline decoration-[#0A0A0A]/30 underline-offset-[4px] transition-colors hover:decoration-[#0A0A0A]"
               >
-                Instagram
+                GitHub
               </a>
               ,{" "}
-              <a
-                href={creatorProfile.tiktok}
-                target="_blank"
-                rel="noopener"
-                onMouseEnter={(e) => handleIntroHover("tiktok", e)}
-                className="font-medium text-[#0A0A0A] underline decoration-[#0A0A0A]/30 underline-offset-[4px] transition-colors hover:decoration-[#0A0A0A]"
-              >
-                TikTok
-              </a>
-              , and{" "}
               <a
                 href={creatorProfile.linkedin}
                 target="_blank"
@@ -335,62 +334,62 @@ export default function Creator() {
               >
                 LinkedIn
               </a>
-              . In my recent UGC Creator Campaign with Singapore AI video startup{" "}
-              <Link
-                href="/creator/videotto"
-                onMouseEnter={(e) => handleIntroHover("videotto", e)}
+              , and verified credentials on{" "}
+              <a
+                href={creatorProfile.credly}
+                target="_blank"
+                rel="noopener"
+                onMouseEnter={(e) => handleIntroHover("credly", e)}
                 className="font-medium text-[#0A0A0A] underline decoration-[#0A0A0A]/30 underline-offset-[4px] transition-colors hover:decoration-[#0A0A0A]"
               >
-                Videotto.com
+                Credly
+              </a>
+              . In my capstone project for{" "}
+              <Link
+                href="/creator/fleet-telemetry"
+                onMouseEnter={(e) => handleIntroHover("fleet", e)}
+                className="font-medium text-[#0A0A0A] underline decoration-[#0A0A0A]/30 underline-offset-[4px] transition-colors hover:decoration-[#0A0A0A]"
+              >
+                PT Humala Giat Mandiri
               </Link>
-              , my 10 short-form Reels generated{" "}
-              <span className="font-medium text-[#0A0A0A]">5,459,233 verified views</span> (up to
-              99% non-follower discovery).
+              , I engineered a mission-critical Fleet Monitoring System with 500m Haversine geofencing, evaluated with an outstanding score of{" "}
+              <span className="font-medium text-[#0A0A0A]">98.5 / 100</span>.
             </p>
 
             <p className="text-justify">
-              I’m also an officially contracted KOL for{" "}
-              <Link
-                href="/creator/iil-2026"
-                onMouseEnter={(e) => handleIntroHover("iil", e)}
+              I’m also an Outstanding Intern at{" "}
+              <a
+                href="#speaking"
+                onMouseEnter={(e) => handleIntroHover("brighton", e)}
                 className="font-medium text-[#0A0A0A] underline decoration-[#0A0A0A]/30 underline-offset-[4px] transition-colors hover:decoration-[#0A0A0A]"
               >
-                Impact Innovator’s League (IIL 2026)
+                Brighton Real Estate
+              </a>{" "}
+              (Score 97.86 / 100 — Grade A+, Recommendation No. 001/DM/BRBP-04/9/2025), a published scientific researcher in{" "}
+              <Link
+                href="/creator/movie-recsys-jitet"
+                onMouseEnter={(e) => handleIntroHover("jitet", e)}
+                className="font-medium text-[#0A0A0A] underline decoration-[#0A0A0A]/30 underline-offset-[4px] transition-colors hover:decoration-[#0A0A0A]"
+              >
+                Jurnal JITET (SINTA 2 Accredited)
               </Link>{" "}
-              under Indonesia Organizations Chamber &amp; Magna Partners, a 1st Place National
-              Winner at{" "}
-              <Link
-                href="/creator/indosat-ddc"
-                onMouseEnter={(e) => handleIntroHover("indosat", e)}
+              for movie recommendation systems, an AI Engineer graduate from{" "}
+              <a
+                href="#speaking"
+                onMouseEnter={(e) => handleIntroHover("samsung", e)}
                 className="font-medium text-[#0A0A0A] underline decoration-[#0A0A0A]/30 underline-offset-[4px] transition-colors hover:decoration-[#0A0A0A]"
               >
-                Dicoding DDC × Indosat Ooredoo Hutchison
-              </Link>{" "}
-              (20K+ reach), a{" "}
-              <Link
-                href="/creator/google-gsa"
-                onMouseEnter={(e) => handleIntroHover("google", e)}
+                Samsung Innovation Campus (Batch 7, Score 97.00)
+              </a>
+              , and a full graduate of{" "}
+              <a
+                href="#speaking"
+                onMouseEnter={(e) => handleIntroHover("pijak", e)}
                 className="font-medium text-[#0A0A0A] underline decoration-[#0A0A0A]/30 underline-offset-[4px] transition-colors hover:decoration-[#0A0A0A]"
               >
-                Google Student Ambassador Campus Lead
-              </Link>{" "}
-              (100K+ reach), 1st Place Winner at{" "}
-              <Link
-                href="/creator/ekraf-bdd"
-                onMouseEnter={(e) => handleIntroHover("ekraf", e)}
-                className="font-medium text-[#0A0A0A] underline decoration-[#0A0A0A]/30 underline-offset-[4px] transition-colors hover:decoration-[#0A0A0A]"
-              >
-                Kemenparekraf #MyBDDInsight
-              </Link>{" "}
-              (44.7K+ reach), and 2nd Place Winner in{" "}
-              <Link
-                href="/creator/bank-indonesia"
-                onMouseEnter={(e) => handleIntroHover("bi", e)}
-                className="font-medium text-[#0A0A0A] underline decoration-[#0A0A0A]/30 underline-offset-[4px] transition-colors hover:decoration-[#0A0A0A]"
-              >
-                Bank Indonesia’s Bookstagram Challenge
-              </Link>
-              .
+                PIJAK (Pijar × IBM × Dicoding)
+              </a>{" "}
+              with a capstone score of 96.00.
             </p>
 
             <p className="text-justify">
@@ -399,9 +398,9 @@ export default function Creator() {
                 href="#work"
                 className="font-medium text-[#0A0A0A] underline decoration-[#0A0A0A]/30 underline-offset-[4px] transition-colors hover:decoration-[#0A0A0A]"
               >
-                brand collaboration below
+                engineering lab below
               </a>{" "}
-              to open its dedicated campaign page with all published videos &amp; analytics, or
+              to open its dedicated showcase page with technical architecture, evidence &amp; deliverables, or
               reach me directly by{" "}
               <span
                 className="relative inline-block"
@@ -415,7 +414,7 @@ export default function Creator() {
                 >
                   email
                 </button>
-                {/* Floating Copy Pill (Faiz style) */}
+                {/* Floating Copy Pill */}
                 <span
                   aria-hidden="true"
                   className={`pointer-events-none absolute bottom-[calc(100%+8px)] left-1/2 z-20 flex h-8 -translate-x-1/2 items-center gap-1.5 rounded-full bg-white px-3 text-[13px] font-medium whitespace-nowrap shadow-[0_0_1px_#0000000f,0_4px_12px_#00000024] ring-1 ring-black/10 transition-all duration-150 ${
@@ -444,27 +443,27 @@ export default function Creator() {
             <div className="mt-2 grid grid-cols-2 gap-3 rounded-2xl bg-[#f9f8f6] p-4 ring-1 ring-[#0a0a0a]/8 sm:grid-cols-4">
               <div>
                 <p className="text-[18px] font-semibold tracking-tight text-[#0A0A0A] tabular-nums">
-                  5,459,233
+                  98.5 / 100
                 </p>
-                <p className="text-[12px] text-[#0A0A0A]/60">Videotto Campaign Views</p>
+                <p className="text-[12px] text-[#0A0A0A]/60">PT HGM Evaluation</p>
               </div>
               <div>
                 <p className="text-[18px] font-semibold tracking-tight text-[#0A0A0A] tabular-nums">
-                  796,846
+                  97.86 / 100
                 </p>
-                <p className="text-[12px] text-[#0A0A0A]/60">Peak Single Reel Views</p>
+                <p className="text-[12px] text-[#0A0A0A]/60">Brighton Recommendation</p>
               </div>
               <div>
                 <p className="text-[18px] font-semibold tracking-tight text-[#0A0A0A] tabular-nums">
-                  22,500+
+                  18 Badges
                 </p>
-                <p className="text-[12px] text-[#0A0A0A]/60">Organic Interactions</p>
+                <p className="text-[12px] text-[#0A0A0A]/60">Credly Verified Wallet</p>
               </div>
               <div>
                 <p className="text-[18px] font-semibold tracking-tight text-[#0A0A0A] tabular-nums">
-                  6+ Brands
+                  4 Labs
                 </p>
-                <p className="text-[12px] text-[#0A0A0A]/60">SG · IIL · Indosat · Google</p>
+                <p className="text-[12px] text-[#0A0A0A]/60">AI · MLOps · Fleet · Security</p>
               </div>
             </div>
 
@@ -498,13 +497,13 @@ export default function Creator() {
         <section id="work" className="mt-16 scroll-mt-6 sm:mt-24">
           <div className="mx-auto flex max-w-[600px] items-center justify-between px-5 sm:px-0">
             <h2 className="text-[14px] text-[#0A0A0A]/65">
-              Selected brand collaborations (click to view videos)
+              Selected engineering labs &amp; production systems
             </h2>
             <div className="flex items-center gap-2">
               <button
                 type="button"
                 onClick={() => scrollCarousel(-1)}
-                aria-label="Previous brand collaboration"
+                aria-label="Previous engineering lab"
                 className="flex size-8 cursor-pointer items-center justify-center rounded-full text-[#0A0A0A]/65 transition-colors hover:bg-[#0a0a0a]/5 hover:text-[#0A0A0A]"
               >
                 <ChevronLeft className="size-4" />
@@ -512,7 +511,7 @@ export default function Creator() {
               <button
                 type="button"
                 onClick={() => scrollCarousel(1)}
-                aria-label="Next brand collaboration"
+                aria-label="Next engineering lab"
                 className="flex size-8 cursor-pointer items-center justify-center rounded-full text-[#0A0A0A]/65 transition-colors hover:bg-[#0a0a0a]/5 hover:text-[#0A0A0A]"
               >
                 <ChevronRight className="size-4" />
@@ -581,10 +580,10 @@ export default function Creator() {
         <section id="directory" className="mx-auto mt-16 max-w-[600px] scroll-mt-6 px-5 sm:mt-24 sm:px-0">
           <div className="flex items-center justify-between">
             <h2 className="text-[14px] text-[#0A0A0A]/65">
-              Campaign archive by brand partnership
+              Engineering archive by production lab
             </h2>
             <span className="text-[13px] text-[#0A0A0A]/65 tabular-nums">
-              6 partnerships · 15+ case studies &amp; reels
+              4 production labs · 15+ engineering modules &amp; evidence
             </span>
           </div>
 
@@ -829,7 +828,7 @@ export default function Creator() {
               rel="noopener"
               className="text-[14px] text-[#0A0A0A]/65 transition-colors hover:text-[#0A0A0A]"
             >
-              @fauzinoorsyabani
+              @Rizky-777
             </a>
           </div>
 
@@ -969,72 +968,67 @@ export default function Creator() {
           </div>
         </section>
 
-        {/* 8. MONTHLY CONTENT WORKFLOW FOR TEHC HOUSE (Tailored Value Prop Card) */}
+        {/* 8. ENGINEERING VALUE PROPOSITION */}
         <section className="mx-auto mt-16 max-w-[600px] px-5 sm:mt-24 sm:px-0">
           <div className="rounded-[22px] bg-[#f9f8f6] p-6 ring-1 ring-[#0a0a0a]/8">
             <div className="flex items-center justify-between gap-2">
               <span className="inline-flex items-center gap-1.5 rounded-full bg-[#ff6308]/12 px-2.5 py-1 text-[12px] font-medium text-[#ff6308]">
                 <Sparkles className="size-3.5" />
-                Ready for TEHC HOUSE (Part-Time · Remote)
+                Engineering Capabilities &amp; Value Proposition
               </span>
               <span className="text-[12px] text-[#0A0A0A]/50 tabular-nums">
-                LinkedIn &amp; Instagram
+                AI &amp; Full-Stack Systems
               </span>
             </div>
             <h3 className="mt-3 text-[18px] font-semibold tracking-tight text-[#0A0A0A]">
-              How I’ll Turn Your Projects &amp; Case Studies Into Viral Content
+              How I Architect Scalable Systems, Autonomous AI &amp; Robust Solutions
             </h3>
             <ul className="mt-3.5 space-y-2.5 text-justify text-[14px] leading-relaxed text-[#0A0A0A]/75">
               <li className="flex items-start gap-2.5">
                 <span className="mt-1 size-1.5 shrink-0 rounded-full bg-[#ff6308]" />
                 <span>
                   <strong className="font-medium text-[#0A0A0A]">
-                    Proven Short-Form &amp; Case Study Engine:
+                    Proven Production Systems &amp; Field Track Record:
                   </strong>{" "}
-                  5,459,233 verified views across 10 AI product Reels for Singapore’s Videotto.com + Official
-                  KOL for Impact Innovator’s League (IIL 2026) + 1st Place Winner at Indosat ×
-                  Dicoding DDC.
+                  Architected the Fleet Monitoring System for PT Humala Giat Mandiri with 500m Haversine geofencing (evaluated at 98.5/100) + Outstanding Performance at Brighton Real Estate (Score 97.86/100, Grade A+) + Published paper in Jurnal JITET (Sinta 2).
                 </span>
               </li>
               <li className="flex items-start gap-2.5">
                 <span className="mt-1 size-1.5 shrink-0 rounded-full bg-[#ff6308]" />
                 <span>
                   <strong className="font-medium text-[#0A0A0A]">
-                    Technical Fluency (No Hand-Holding Needed):
+                    Strong Academic &amp; Certification Grounding:
                   </strong>{" "}
-                  As an AI &amp; Full-Stack Engineer (S1 Information Systems, Cum Laude 3.89/4.00), I
-                  read codebases, UI flows, and engineering architectures directly to write accurate,
-                  easy-to-digest copy.
+                  Informatika graduate from Universitas Siliwangi (IPK 3.75), 18 verified Credly credentials (AWS, ISC2 Candidate, IBM SkillsBuild), Samsung Innovation Campus Batch 7 (97.00), and Test Automation University.
                 </span>
               </li>
               <li className="flex items-start gap-2.5">
                 <span className="mt-1 size-1.5 shrink-0 rounded-full bg-[#ff6308]" />
                 <span>
                   <strong className="font-medium text-[#0A0A0A]">
-                    Canva/Figma Design, Video Editing &amp; Analytics:
+                    Autonomous AI Swarms &amp; Full-Stack Fluency:
                   </strong>{" "}
-                  End-to-end execution from monthly content calendars to retention tracking (0:02
-                  hook drop-off, non-follower discovery %, and conversion leads).
+                  End-to-end execution across Laravel 12, Filament v3, Python, PyTorch, Scikit-learn, MLOps (Prometheus, Grafana, MLflow), n8n RAG, and MCP terminal automation swarms.
                 </span>
               </li>
             </ul>
             <div className="mt-5 flex flex-wrap items-center gap-3">
               <a
-                href={`mailto:${creatorProfile.email}?subject=${encodeURIComponent("Content Creator - Fauzi Noorsyabani")}`}
+                href={`mailto:${creatorProfile.email}?subject=${encodeURIComponent("Collaboration Inquiry — Rizky Maulana Harahap")}`}
                 className="inline-flex h-10 items-center gap-2 rounded-full bg-[#0A0A0A] px-4 text-[13.5px] font-medium text-white transition-transform active:scale-[0.97]"
               >
                 <Mail className="size-4" />
-                Email Fauzi
+                Email Rizky
               </a>
               <Link
-                href="/creator/videotto"
+                href="/creator/fleet-telemetry"
                 className="inline-flex h-10 items-center gap-1.5 rounded-full bg-white px-4 text-[13.5px] font-medium text-[#0A0A0A] ring-1 ring-black/12 transition-colors hover:bg-[#f2f1ef]"
               >
-                View 10 Videotto Reels
+                View Fleet Telemetry
                 <ArrowUpRight className="size-3.5 opacity-60" />
               </Link>
               <a
-                href="/Fauzi_Noorsyabani_CV.pdf"
+                href="/CV_Rizky_Maulana_Harahap_Terbaru.pdf"
                 target="_blank"
                 rel="noopener"
                 className="inline-flex h-10 items-center gap-1.5 rounded-full bg-white px-4 text-[13.5px] font-medium text-[#0A0A0A] ring-1 ring-black/12 transition-colors hover:bg-[#f2f1ef]"
@@ -1049,12 +1043,12 @@ export default function Creator() {
         {/* 9. MINIMAL FOOTER (Faiz exact footer) */}
         <footer className="mx-auto mt-20 max-w-[600px] border-t border-[#0a0a0a]/6 px-5 pt-6 text-[13px] text-[#0A0A0A]/65 tabular-nums sm:mt-[120px] sm:px-0">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span>© 2026 Fauzi Noorsyabani · @fauzi.noorsyabani</span>
+            <span>© 2026 Rizky Maulana Harahap</span>
             <Link
               href="/"
               className="underline decoration-[#0A0A0A]/30 underline-offset-[3px] hover:text-[#0A0A0A]"
             >
-              fauzinoorsyabani.web.id
+              rizkymh.my.id
             </Link>
           </div>
         </footer>
@@ -1070,12 +1064,12 @@ export default function Creator() {
               setDockOpen((v) => !v);
               setDockStep("intro");
             }}
-            aria-label="Contact Fauzi"
+            aria-label="Contact Rizky"
             className="group relative block size-11 shrink-0 cursor-pointer rounded-xl shadow-[0_4px_12px_#00000026] ring-1 ring-black/15 transition-transform active:scale-95"
           >
             <img
               src={creatorProfile.avatar}
-              alt="Fauzi Noorsyabani"
+              alt="Rizky Maulana Harahap"
               className="size-full rounded-xl object-cover"
             />
             <span className="absolute -right-0.5 -bottom-0.5 size-3 rounded-full bg-[#28c840] ring-2 ring-white" />
@@ -1085,7 +1079,7 @@ export default function Creator() {
           {dockOpen ? (
             <div
               role="group"
-              aria-label="Contact Fauzi"
+              aria-label="Contact Rizky"
               className="flex w-[min(321px,calc(100vw-88px))] flex-col rounded-[22px] bg-white shadow-[0_0_0.5px_#0003,0_18px_28px_#00000026] ring-1 ring-black/10 transition-all duration-200"
             >
               {dockStep === "intro" ? (
@@ -1101,13 +1095,13 @@ export default function Creator() {
                         {creatorProfile.name}
                       </span>
                       <span className="text-[12.5px] text-[#0A0A0A]/65">
-                        Tech Content Creator · Indonesia
+                        AI Engineer &amp; Full-Stack Developer
                       </span>
                     </div>
                   </div>
                   <span className="flex w-fit items-center gap-1.5 rounded-full bg-[#28c840]/12 px-2.5 py-[5px] text-[12.5px] font-medium text-[#1a7f2b]">
                     <span className="size-[7px] rounded-full bg-[#28c840]" />
-                    Available for new content work
+                    Available for AI &amp; Full-Stack roles
                   </span>
                   <div className="flex flex-col gap-2.5 pt-1 pb-3">
                     <button
@@ -1141,7 +1135,7 @@ export default function Creator() {
                       <ChevronLeft className="size-4" />
                       Back
                     </button>
-                    <span className="text-[14px] font-medium">Message Fauzi</span>
+                    <span className="text-[14px] font-medium">Message Rizky</span>
                     <span className="w-8" />
                   </div>
                   <label className="flex flex-col gap-1">
@@ -1230,10 +1224,21 @@ export default function Creator() {
                     href={creatorProfile.instagram}
                     target="_blank"
                     rel="noopener"
-                    title="Instagram"
+                    title="Instagram (@riskimaulan41)"
                     className="flex size-8 items-center justify-center rounded-full text-[#0A0A0A]/65 hover:bg-[#f2f1ef] hover:text-[#0A0A0A]"
                   >
                     <Instagram className="size-4" />
+                  </a>
+                  <a
+                    href={creatorProfile.tiktok}
+                    target="_blank"
+                    rel="noopener"
+                    title="TikTok (@yaqsf)"
+                    className="flex size-8 items-center justify-center rounded-full text-[#0A0A0A]/65 hover:bg-[#f2f1ef] hover:text-[#0A0A0A]"
+                  >
+                    <svg className="size-3.5 fill-current" viewBox="0 0 24 24">
+                      <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.29 0 .58.04.85.12V9.32a6.34 6.34 0 0 0-.85-.06A6.34 6.34 0 0 0 3.15 15.6a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V7.93a8.16 8.16 0 0 0 4.81 1.56V6.04a4.85 4.85 0 0 1-1.05-.25v.9z"/>
+                    </svg>
                   </a>
                   <a
                     href={creatorProfile.linkedin}
@@ -1252,6 +1257,17 @@ export default function Creator() {
                     className="flex size-8 items-center justify-center rounded-full text-[#0A0A0A]/65 hover:bg-[#f2f1ef] hover:text-[#0A0A0A]"
                   >
                     <Github className="size-4" />
+                  </a>
+                  <a
+                    href={creatorProfile.credly}
+                    target="_blank"
+                    rel="noopener"
+                    title="Credly Verified Badges"
+                    className="flex size-8 items-center justify-center rounded-full text-[#0A0A0A]/65 hover:bg-[#f2f1ef] hover:text-[#0A0A0A]"
+                  >
+                    <span className="flex size-4 items-center justify-center rounded-full bg-[#FF6B00] text-[9px] font-black text-white">
+                      C
+                    </span>
                   </a>
                 </div>
                 <button

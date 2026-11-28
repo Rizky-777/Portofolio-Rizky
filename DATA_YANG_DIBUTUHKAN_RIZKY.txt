@@ -1,0 +1,305 @@
+# ==============================================================================
+# 📋 INVENTARIS LENGKAP SEMUA KEBUTUHAN FOTO, GAMBAR & LINK PORTOFOLIO RIZKY
+# ==============================================================================
+# Dibuat khusus agar Mas Rizky tinggal mengisi / menempelkan link dan nama foto
+# tanpa perlu bolak-balik prompt.
+# 
+# PANDUAN PENGISIAN:
+# - Untuk LINK GOOGLE DRIVE: Pastikan aksesnya "Anyone with the link -> Viewer"
+# - Untuk FOTO / GAMBAR: Mas Rizky bisa download/kumpulkan fotonya, beri nama
+#   sesuai nomor di bawah ini, lalu upload / attach file-nya ke chat ini.
+# ==============================================================================
+
+================================================================================
+BAGIAN 1: FOTO PROFIL & BRANDING PERSONAL (3 Slot)
+================================================================================
+
+1. Foto Profil Utama (Hero Section - Tampilan Paling Atas Web)
+   - Status Saat Ini: Menggunakan foto portrait jas (`/rizky-hero.webp`).
+   - Kebutuhan: Apakah Anda punya foto jas formal resolusi tinggi / foto almamater Unsil yang lebih tajam?
+   - File Foto Pengganti (jika ada): C:\laragon\www\Portofolio Rizky\doc Rizky\foto Rizky
+
+2. Foto Profil "About Me" (Section 01 - Dossier Identitas)
+   - Status Saat Ini: Menggunakan copy dari foto hero (`/rizky-about.webp`).
+   - Kebutuhan: Foto portrait kerja profesional / foto semi-formal di lab/kampus.
+   - File Foto Pengganti (jika ada): C:\laragon\www\Portofolio Rizky\doc Rizky\foto Rizky
+
+3. Foto Avatar Creator Lab (/creator - AI Automation & Security Lab)
+   - Status Saat Ini: Menggunakan copy dari foto portrait (`/rizky-portrait.webp`).
+   - Kebutuhan: Foto avatar circular / squircle untuk status developer online.
+   - File Foto Pengganti (jika ada): C:\laragon\www\Portofolio Rizky\doc Rizky\foto Rizky
+
+
+================================================================================
+BAGIAN 2: FOTO & LINK 6 PROYEK UTAMA (Section 03 - Featured Projects)
+================================================================================
+
+1. Proyek 0: Rancang Bangun Fleet Monitoring PT Humala Giat Mandiri (HGM)
+   - Status Foto Saat Ini: Menggunakan screenshot UI Login Portal HGM (`evidence-hgm-portal.png`).
+   - Masalah: Tampilan login kurang memperlihatkan fitur unggulan (peta rute Leaflet, geofence Haversine 500m, dan dashboard Filament admin).
+   - FOTO YANG DIBUTUHKAN:
+     [ ] Screenshot Dashboard Peta Real-Time / Geofencing Haversine
+     [ ] Screenshot Admin Panel Filament v3 HGM
+     [ ] Foto Dokumentasi Sidang Skripsi / Presentasi di PT HGM (ada file lokal: `evidence-hgm-sidang.png`)
+   - LINK YANG DIBUTUHKAN:
+     - Demo Web Wasmer: https://skripsi-rizkymh.wasmer.app/hgm-masuk (Sudah Aktif)
+     - Link Source Code GitHub / Drive Skripsi: https://github.com/Rizky-777/HGM-Logistic/tree/sidang-akhir-final
+     - Link File foto : C:\laragon\www\Portofolio Rizky\doc Rizky\foto hgm
+
+2. Proyek 1: Publikasi Jurnal Ilmiah JITET Sinta 2 (Movie Recommender System)
+   - Status Foto Saat Ini: Screenshot judul artikel jurnal di website Unila (`/rizky-journal.webp`).
+   - FOTO YANG DIBUTUHKAN:
+     [ ] Screenshot Antarmuka Web Flask saat merekomendasikan film
+     [ ] Diagram Arsitektur Model TF-IDF & Cosine Similarity
+   - LINK YANG DIBUTUHKAN:
+     - Link Artikel Jurnal: https://journal.eng.unila.ac.id/index.php/jitet/article/view/6577 (Sudah Aktif)
+     - Link Source Code GitHub / Drive Recommender lu push ke github : C:\laragon\www\Portofolio Rizky\doc Rizky\foto publikasi jurnal dan projek\Sistem rekomendasi film
+     - foto nya di sini : C:\laragon\www\Portofolio Rizky\doc Rizky\foto publikasi jurnal dan projek
+
+3. Proyek 2: Natural Language Processing (NLP) – YouTube Sentiment Analysis
+   - Status Foto Saat Ini: Gambar grafik Confusion Matrix (`evidence-confusion-matrix.png`).
+   - FOTO YANG DIBUTUHKAN:
+     [ ] Screenshot Notebook Google Colab / Jupyter hasil training LinearSVC (93.78%)
+     [ ] Grafik Visualisasi WordCloud / Distribusi Sentimen Positif-Negatif
+   - LINK YANG DIBUTUHKAN:
+     - Link GitHub: https://github.com/Rizky-777/NLP-Sentiment-Analysis-IBM-Pijak (Sudah Aktif)
+     - Link Laporan / Dataset Google Drive: [https://drive.google.com/file/d/1H0fu_vYHM5zdO3-SLN5Br1QV6LroqTad/view?usp=sharing]
+     - tempat foto : C:\laragon\www\Portofolio Rizky\doc Rizky\nlp
+
+
+4. Proyek 3: Enterprise Credit Scoring & Production MLOps (Dicoding SMSML)
+   - Status Foto Saat Ini: Dashboard Grafana Telemetry (`evidence-grafana-telemetry.png`).
+   - FOTO YANG DIBUTUHKAN:
+     [ ] Screenshot MLflow Experiment Tracking & Model Artifacts
+     [ ] Screenshot Alerting Notification Grafana / Prometheus Exporter
+     [ ] Screenshot Pipeline GitHub Actions CI/CD passed
+   - LINK YANG DIBUTUHKAN:
+     - Link GitHub Repository Model: https://github.com/Rizky-777/Eksperimen_SML_Rizky-Maulana-Harahap (Sudah Aktif)
+     - Link GitHub Workflow CI/CD: https://github.com/Rizky-777/Workflow-CI (Sudah Aktif)
+     -link foto foto C:\laragon\www\Portofolio Rizky\doc Rizky\Tugas pijak Dicoding\sitem machine learning\SMSML_Rizky Maulana Harahap
+
+5. Proyek 4: Sistem Informasi Perpustakaan Cakrawala — UJK BNSP
+   - Status Foto Saat Ini: Screenshot tampilan katalog buku (`evidence-perpustakaan.webp`).
+   - FOTO YANG DIBUTUHKAN:
+     [ ] Screenshot Transaksi Peminjaman & Pengembalian Buku (Kalkulasi Denda Rp1.000)
+     [ ] Screenshot Login / Master Data Anggota & Buku
+     [ ] Foto Lembar Penilaian / Sertifikat UJK BNSP Junior Web Programmer
+   - LINK YANG DIBUTUHKAN:
+     - Link GitHub: https://github.com/Rizky-777/Perpustakaan-Rizky (Sudah Aktif)
+     - Link Berkas foto : C:\laragon\www\Portofolio Rizky\doc Rizky\foto perpustakaan
+
+6. Proyek 5: Sistem Informasi Presensi Karyawan Web — Sertifikasi BNSP
+   - Status Foto Saat Ini: Screenshot antarmuka dashboard presensi (`evidence-presensi.webp`).
+   - FOTO YANG DIBUTUHKAN:
+     [ ] Screenshot Rekapitulasi Kehadiran & Grafik Mingguan Chart.js
+     [ ] Screenshot Hasil Ekspor Dokumen Laporan Resmi PDF (FPDF)
+     [ ] Screenshot Form Approval Izin / Sakit / Cuti Karyawan
+   - LINK YANG DIBUTUHKAN:
+     - Link GitHub: https://github.com/Rizky-777/Aplikasi-Presensi-Karyawan-BNSP (Sudah Aktif)
+     - Link Berkas foto : C:\laragon\www\Portofolio Rizky\doc Rizky\presensi
+
+
+================================================================================
+BAGIAN 3: FOTO & LINK PROYEK ARSIP / TAMBAHAN (Table Other Projects - 12 Proyek)
+================================================================================
+*(Semua proyek di bawah ini sebelumnya belum memiliki screenshot dan link Drive-nya masih mengarah ke folder umum Maganghub)*
+
+1. Visualisasi Informasi Penyebaran Vaksinasi COVID-19 (Kemenkes RI)
+   - FOTO YANG DIBUTUHKAN: Screenshot visualisasi peta / chart Matplotlib/Plotly
+   - File Foto: [UPLOAD / NAMA FILE DI SINI] : pake foto atau buat aja yg bagus
+   - LINK DRIVE / GITHUB: https://drive.google.com/drive/folders/1vIme7WJzaAOqFzJavw2HGCftMGME3iBB?usp=sharing
+
+2. Marketplace Website Multi-Tenant (SaaS Cloud Architecture)
+   - FOTO YANG DIBUTUHKAN: Screenshot homepage marketplace UMKM / dashboard tenant
+   - File Foto: pake yg ada
+   - push ke github  C:\laragon\www\Portofolio Rizky\doc Rizky\supermarket-20261128T130909Z-1-001\supermarket
+
+3. Visualisasi Penjualan Video Game Global (Exploratory Data Analysis - Kaggle)
+   - FOTO YANG DIBUTUHKAN: Screenshot grafik penjualan per genre / platform game
+   - File Foto: pake yg ada 
+   - LINK DRIVE / GITHUB: https://drive.google.com/drive/folders/1HoJPFZtOs8fSPc6kOV2Gw_VJVbuEE8C5?usp=sharing
+
+4. Cybersecurity Analyst — CEHv12 Simulation & Penetration Testing Environment
+   - FOTO YANG DIBUTUHKAN: Screenshot terminal Kali Linux / Nmap / Wireshark packet capture
+   - File Foto: nggak ada pake yg ada aja 
+   - LINK DRIVE / GITHUB: https://docs.google.com/document/d/1x4AMjPwvigkpPJOYdpkXjlxQ34oTgVPY/edit?usp=drive_link&ouid=111151647072207250167&rtpof=true&sd=true
+
+5. Virtualization & Server Deployment with Proxmox VE
+   - FOTO YANG DIBUTUHKAN: Screenshot dashboard web GUI Proxmox VE & VM Ubuntu
+   - File Foto: C:\laragon\www\Portofolio Rizky\doc Rizky\promox
+   - LINK DRIVE / GITHUB: https://drive.google.com/file/d/1F_5YOyOQ3dJYsbgZvo8cigSDMq_-Q-XX/view?usp=drive_link
+
+6. LAN & WLAN Infrastructure Design for 4-Floor Building (Cisco Packet Tracer)
+   - FOTO YANG DIBUTUHKAN: Screenshot skema topologi jaringan Cisco Packet Tracer gedung 4 lantai
+   - File Foto: C:\laragon\www\Portofolio Rizky\doc Rizky\topologi jaringan
+   - LINK DRIVE / GITHUB: https://drive.google.com/file/d/1JH-ZrEp7easSDM8QoLd6k91tUUbELolo/view?usp=sharing
+
+7. OverTheWire Bandit & Network Security Penetration Testing Suite (ID-Networkers)
+   - FOTO YANG DIBUTUHKAN: Screenshot writeup Bandit / terminal SSH / audit JADX APK
+   - File Foto: C:\laragon\www\Portofolio Rizky\doc Rizky\Idn networker\foto
+   - Link GitHub: https://github.com/Rizky-777/Tugas-Penetrasion-Testing-2-Idn-Networker_Rizky-Maulana-Harahap (Sudah Aktif)
+   - push ke github penetrasion testing 2 : C:\laragon\www\Portofolio Rizky\doc Rizky\Idn networker
+
+8. AI Research Assistant with Multi-Agent RAG & Data Analytics (n8n)
+   - FOTO YANG DIBUTUHKAN: Screenshot canvas workflow n8n & integrasi vector Qdrant
+   - File Foto: C:\laragon\www\Portofolio Rizky\doc Rizky\foto n8n
+   - Link GitHub: https://github.com/Rizky-777/Project-Ai-researsch-Rag-Dan-Data-Analist (Sudah Aktif)
+
+9. Enterprise AI Office Automation — Google Drive & Sheets Integration (n8n)
+   - FOTO YANG DIBUTUHKAN: Screenshot alur n8n node Google Drive ke Google Sheets
+   - File Foto: C:\laragon\www\Portofolio Rizky\doc Rizky\foto n8n
+   - Link GitHub: https://github.com/Rizky-777/Project-N8N-Google-drive-dan-sheet (Sudah Aktif)
+
+10. Deep Learning Convolutional Neural Network — Image Classification
+    - FOTO YANG DIBUTUHKAN: Screenshot grafik akurasi model CNN TensorFlow / sampel gambar
+    - File Foto: C:\laragon\www\Portofolio Rizky\doc Rizky\animal
+    - Link GitHub: https://github.com/Rizky-777/Projek-Deep-Learning-Klasifikasi-Gambar- (Sudah Aktif)
+    - link colab : https://drive.google.com/file/d/178uZzFpfxhrtc5myfgnwYVenwHydT8yb/view?usp=sharing
+11. Banking Customer Segmentation & Classification (Clustering K-Means)
+    - FOTO YANG DIBUTUHKAN: Screenshot grafik cluster scatter plot / elbow method
+    - File Foto: C:\laragon\www\Portofolio Rizky\doc Rizky\klastering dan klasifikasi
+    - Link GitHub: https://github.com/Rizky-777/Proyek-Clustering-Classification-Pijak (Sudah Aktif)
+    - link clustering colab : https://drive.google.com/file/d/1-9p2KJyLAcfDtcx_K8lj33rC0aBBSWiF/view?usp=sharing
+    - link klasifikasi colab : https://drive.google.com/file/d/1T0d6ClzUHBOWuPLcgqAT2BX207W4j4bU/view?usp=sharing
+12. DevOps Infrastructure & Server Deployment — PT Sebangku Jaya Abadi
+    - FOTO YANG DIBUTUHKAN: Screenshot Docker containers / docker-compose / terminal server
+    - File Foto: C:\laragon\www\Portofolio Rizky\doc Rizky\sebangku
+    - Link GitHub: https://github.com/Rizky-777/sebangku-Rizky-Maulana-Harahap (Sudah Aktif)
+
+
+================================================================================
+BAGIAN 4: FOTO & LINK PROYEK LAB HALAMAN CREATOR (/creator)
+================================================================================
+*(Di halaman /creator, sebelumnya gambar kartu-kartunya rusak/tertukar karena meminjam gambar Grafana dan MLflow dari proyek lain. Berikut yang sebenarnya dibutuhkan)*
+
+1. Lab 1: Autonomous Multi-Agent Orchestration with Hermes & Claude Code
+   - Masalah Saat Ini: Masih salah pakai screenshot Grafana!
+   - FOTO YANG DIBUTUHKAN: Screenshot terminal saat Claude Code CLI / Hermes Agent berjalan mengeksekusi multi-agent task.
+   - File Foto: [UPLOAD / NAMA FILE DI SINI]
+   - Link Demo / Repo: [TEMPEL LINK DI SINI]
+   ini nggak ada project nya
+
+2. Lab 2: Browser Automation & Web Traversal via Stagehand & Browser-Use
+   - Masalah Saat Ini: Masih salah pakai screenshot Grafana!
+   - FOTO YANG DIBUTUHKAN: Screenshot terminal / browser saat Browser-Use / Stagehand mengendalikan web otomatis.
+   - File Foto: [UPLOAD / NAMA FILE DI SINI]
+   - Link Demo / Repo: [TEMPEL LINK DI SINI]
+   - ini nggak ada project nya 
+
+3. Lab 3: Self-Hosted Obsidian PKM & Zettelkasten Knowledge Architecture
+   - Masalah Saat Ini: Masih salah pakai screenshot MLflow!
+   - FOTO YANG DIBUTUHKAN: Screenshot tampilan visual Graph View Obsidian (jaring-jaring node ilmu pengetahuan).
+   - File Foto: [UPLOAD / NAMA FILE DI SINI]
+   - Link Vault / Dokumentasi: [TEMPEL LINK DI SINI]
+   - ini nggak ada project nya
+4. Lab 4: End-to-End Enterprise Deep Research Pipeline with Qdrant Vector DB
+   - Masalah Saat Ini: Masih salah pakai screenshot Confusion Matrix!
+   - FOTO YANG DIBUTUHKAN: Screenshot visual workflow n8n + dashboard vector Qdrant.
+   - File Foto: [UPLOAD / NAMA FILE DI SINI]
+   - Link Workflow / Repo: [TEMPEL LINK DI SINI]
+   - ini nggak ada project nya 
+
+
+
+================================================================================
+BAGIAN 5: FOTO & LINK SERTIFIKAT COVERFLOW (Section 04 - 19 Sertifikat)
+================================================================================
+*(Pastikan link Google Drive langsung ke FILE PDF / FOTO spesifiknya, bukan ke folder Maganghub)*
+
+1. Surat Rekomendasi Kerja & Evaluasi 97.86/100 (Brighton Real Estate)
+   - Status Foto: Sudah ada scan fisik lembar evaluasi (`brighton-internship.jpg`).
+   - File Foto Asli Lebih HD (jika ada): C:\laragon\www\Portofolio Rizky\doc Rizky\Brightoon
+   - LINK GOOGLE DRIVE rekomendasi kerja : https://drive.google.com/file/d/1MxibRl5NqOGUtlBOk7PK_lxEAmTDRd_A/view?usp=sharing
+   - lembar penilian : https://drive.google.com/drive/folders/1kFm66j6w05O_eX5W3-57H6J-m7g28Nl4?usp=sharing
+   -surat keterangan sudah selesai magang : https://drive.google.com/file/d/11V9YDOMEcRJEWqwHdSnH9HSsvssDHmNG/view?usp=sharing
+2. Test Automation & Quality Engineering Specialization (TAU Applitools)
+   - Status Foto: Sudah ada (`cert-tau-automation.jpg`).
+   - Link Verifikasi Resmi: https://testautomationu.applitools.com/certificate/?id=343b439d (Sudah Aktif)
+   - LINK GOOGLE DRIVE FILE PDF LENGKAP 6 HALAMAN: [TEMPEL LINK JIKA ADA]
+
+3. Samsung Innovation Campus Batch 7 (No: 1454/SEIN-CC-SIC7/CP/Mahasiswa/2025-2026)
+   - Status Foto: Sudah ada hasil crop PDF (`cert-samsung-ai.webp`).
+   - File Foto / Scan Asli Lebih Jernih: C:\laragon\www\Portofolio Rizky\doc Rizky\samsung
+   - LINK GOOGLE DRIVE FILE PDF ASLI: https://drive.google.com/file/d/1Pujt1tn8vDDk3oxP3yrgFo_AzgrYdXdZ/view?usp=sharing
+
+4. Program PIJAK AI Engineer — Lulus Penuh Capstone 96 (No: PIJAK/GRAD/XXVI-07/APC313D6Y0022)
+   - Status Foto: Sudah ada hasil crop kelulusan (`cert-dicoding-pijak-grad.webp`).
+   - File Foto / Scan Asli Lebih Jernih: C:\laragon\www\Portofolio Rizky\doc Rizky\Tugas pijak Dicoding\foto
+   - LINK GOOGLE DRIVE FILE PDF ASLI: https://drive.google.com/file/d/1-Xo_686e8yIMQ3uIX2_c_sqO7DOLp82m/view?usp=sharing
+
+5. Orbit Future Academy — Digital Transformation & Climate Tech (Dr.-Ing. Ilham Habibie)
+   - Status Foto: Sudah ada render sertifikat resmi (`cert-orbit-digital-transformation.webp`).
+   - LINK GOOGLE DRIVE FILE PDF ASLI: [TEMPEL LINK FILE PDF LANGSUNG]
+   - udemy nggak ada 
+6. AWS Educate — Introduction to Generative AI
+   - Status Foto: Badge Credly resmi sudah aktif (`aws-educate-generative-ai.webp`).
+   - Link Kredensial Credly: https://www.credly.com/badges/89003619-0b25-47eb-a42b-42fe05123f8a/public_url (Sudah Aktif)
+
+7. ISC2 Candidate — Certified in Cybersecurity
+   - Status Foto: Badge Credly resmi sudah aktif (`cert-isc2-cybersecurity.webp`).
+   - Link Kredensial Credly: https://www.credly.com/badges/0b78d3b8-c59f-4937-bb5a-4f78b65aa8c6/public_url (Sudah Aktif)
+
+8. IBM SkillsBuild: Career Management Essentials & AI Ethics
+   - Status Foto: Badge Credly resmi sudah aktif (`cert-ibm-skillsbuild.webp`).
+   - Link Kredensial Credly: https://www.credly.com/badges/d1703236-4bb4-4ade-9f00-65956fc1c3d6/public_url (Sudah Aktif)
+
+9. Dicoding: Membangun Sistem Machine Learning (Production MLOps)
+   - Status Foto & Link: Canvas Dicoding Resmi `MEPJOGLKLZ3V` (Sudah Aktif & Valid)
+
+10. Dicoding: Belajar Dasar Git dengan GitHub
+    - Status Foto & Link: Canvas Dicoding Resmi `0LZ0YQ85NX65` (Sudah Aktif & Valid)
+
+11. Dicoding: Memulai Pemrograman dengan Python
+    - Status Foto & Link: Canvas Dicoding Resmi `0LZ05KVONX65` (Sudah Aktif & Valid)
+
+12. Dicoding: Belajar Machine Learning untuk Pemula
+    - Status Foto & Link: Canvas Dicoding Resmi `81P2O700NZOY` (Sudah Aktif & Valid)
+
+13. Dicoding: Belajar Fundamental Deep Learning
+    - Status Foto & Link: Canvas Dicoding Resmi `L4PQ9QGD2PO1` (Sudah Aktif & Valid)
+
+14. Dicoding: Belajar Dasar AI
+    - Status Foto & Link: Canvas Dicoding Resmi `RVZK0LQ0OZD5` (Sudah Aktif & Valid)
+
+15. Dicoding: Pengenalan ke Logika Pemrograman (Programming Logic 101)
+    - Status Foto & Link: Canvas Dicoding Resmi `QLZ99R03MZ5D` (Sudah Aktif & Valid)
+
+16. Dicoding: Memulai Dasar Pemrograman untuk Menjadi Pengembang Software
+    - Status Foto & Link: Canvas Dicoding Resmi `72ZDJ730LZYW` (Sudah Aktif & Valid)
+
+17. Cyber Security Penetration Testing Bootcamp — ID-Networkers
+    - STATUS FOTO: BELUM ADA GAMBARNYA!
+    - File Foto / Scan PDF Sertifikat IDN: C:\laragon\www\Portofolio Rizky\doc Rizky\Idn networker\foto sertifikat
+    - LINK DRIVE / LINK VERIFIKASI IDN: https://drive.google.com/file/d/1F_C8pvpTqmpOJ2jit3DYZZvqKaup8dqa/view?usp=sharing
+
+18. Coding Camp powered by DBS Foundation (Surat Rekomendasi Resmi)
+    - STATUS FOTO: BELUM ADA GAMBARNYA!
+    - File Foto / Scan Dokumen Rekomendasi DBS: [UPLOAD FOTO / SCAN KE CHAT INI]
+    - LINK GOOGLE DRIVE FILE PDF DBS: [TEMPEL LINK DI SINI]
+    ini nggak usah 
+
+19. Kursus Sertifikasi Udemy (Jika Ingin Ditampilkan)
+    - A. Complete Python Bootcamp from Zero to Hero in Python (Udemy 2025)
+      Foto / Link: [UPLOAD FOTO / TEMPEL LINK]
+    - B. Ultimate Ethical Hacking from Zero to Hero (Udemy 2024)
+      Foto / Link: [UPLOAD FOTO / TEMPEL LINK]
+    - C. Rest API Testing Automation: Rest Assured + Postman (Udemy 2023)
+      Foto / Link: [UPLOAD FOTO / TEMPEL LINK]
+      ini nggak ada 
+20 mendin ganti ini : C:\laragon\www\Portofolio Rizky\doc Rizky\Sertifikat Orbit
+   link drive : https://drive.google.com/drive/folders/1YPUC5ujR1qQ-dhA2WQUp8FbOxh1ve_H5?usp=sharing
+21 : mending ganti ini juga : C:\laragon\www\Portofolio Rizky\doc Rizky\dicoding ibm
+link drive : https://drive.google.com/drive/folders/1nIno0Hsg2MJAh6_x9tlJMllm9ZudXha4?usp=drive_link
+================================================================================
+BAGIAN 6: BERKAS SPESIFIK DARI FOLDER "KEBUTUHAN MAGANGHUB" ANDA
+================================================================================
+*(Sebutkan file apa saja yang ada di dalam folder tersebut yang ingin Anda tautkan di web, agar kami buatkan tombol langsung per file)*
+
+Berkas 1:
+- Nama Dokumen: [Misal: Transkrip Akademik Resmi IPK 3.75]
+- LINK GOOGLE DRIVE FILE LANGSUNG: https://drive.google.com/file/d/1vATIkWLxIdXDE3hnHuvX9mGM9M-fCsXk/view?usp=sharing
+
+Berkas 2:
+- Nama Dokumen: rekomendasi kampus
+- LINK GOOGLE DRIVE FILE : https://drive.google.com/file/d/1seXW0DvkZgJe7aqGIT1wRrvxO-MBUnEk/view?usp=sharing
+

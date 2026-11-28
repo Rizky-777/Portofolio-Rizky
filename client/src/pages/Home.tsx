@@ -13,13 +13,16 @@ import {
   ChevronLeft,
   ChevronRight,
   Code2,
+  Globe,
   FileText,
   ExternalLink,
   Github,
+  Instagram,
   Linkedin,
   Mail,
   MapPin,
   Menu,
+  MessageCircle,
   Pause,
   Play,
   Send,
@@ -175,14 +178,14 @@ function PendingAction({
 
 function SignalStream({ className = "", tone = "dark" }: { className?: string; tone?: "dark" | "light" }) {
   const signals = [
-    "DATA WAREHOUSE & STAR SCHEMA ARCHITECTURE",
-    "DATA SCIENCE & PREDICTIVE ANALYTICS",
-    "MACHINE LEARNING & SEISMIC RISK PREDICTION",
-    "LLM INTEGRATION & RAG PIPELINE ORCHESTRATION",
-    "BUSINESS INTELLIGENCE & LOOKER STUDIO",
-    "BNSP CERTIFIED ICT PROJECT MANAGER",
-    "FULL STACK AI & DATA ENGINEERING",
-    "ETL / ELT PIPELINES & DECISION SUPPORT SYSTEMS",
+    "AI & MACHINE LEARNING ENGINEERING",
+    "DEEP LEARNING VISION & NLP MLOps PIPELINE",
+    "FULL-STACK SYSTEMS & FLEET MONITORING (HAVERSINE)",
+    "MULTI-AGENT SWARMS & MULTI-CLI ORCHESTRATION",
+    "BNSP CERTIFIED JUNIOR WEB PROGRAMMER",
+    "CYBERSECURITY, PENETRATION TESTING & REVERSE ENGINEERING",
+    "AGILE & RAPID APPLICATION DEVELOPMENT (RAD)",
+    "HIGH-PERFORMANCE ALGORITHMIC MODELING",
   ];
   const track = [...signals, ...signals];
   return (
@@ -362,36 +365,27 @@ function DocumentationShowcase({
 
   const t = translations[language];
 
-  // Duplicate items for infinite seamless scroll
-  const streamItems = useMemo(() => [...documentationItems, ...documentationItems], []);
-
   // Drag-to-scroll handlers
   const onMouseDown = (e: React.MouseEvent<HTMLDivElement>) => {
-    isDragging.current = true;
+    isDragging.current = false;
     startX.current = e.pageX - (trackRef.current?.offsetLeft ?? 0);
     scrollLeft.current = trackRef.current?.scrollLeft ?? 0;
-    if (trackRef.current) {
-      trackRef.current.style.animationPlayState = "paused";
-      trackRef.current.style.cursor = "grabbing";
-    }
   };
 
   const onMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
-    if (!isDragging.current || !trackRef.current) return;
-    e.preventDefault();
+    if (!trackRef.current || e.buttons !== 1) return;
     const x = e.pageX - (trackRef.current.offsetLeft ?? 0);
-    const walk = (x - startX.current) * 1.5;
+    const walk = x - startX.current;
+    if (Math.abs(walk) > 5) {
+      isDragging.current = true;
+    }
     trackRef.current.scrollLeft = scrollLeft.current - walk;
   };
 
   const onMouseUp = () => {
-    if (trackRef.current) {
-      trackRef.current.style.animationPlayState = "";
-      trackRef.current.style.cursor = "grab";
-    }
     setTimeout(() => {
       isDragging.current = false;
-    }, 120);
+    }, 100);
   };
 
   // Touch drag support
@@ -401,7 +395,7 @@ function DocumentationShowcase({
   const onTouchStart = (e: React.TouchEvent<HTMLDivElement>) => {
     touchStartX.current = e.touches[0].pageX;
     touchScrollLeft.current = trackRef.current?.scrollLeft ?? 0;
-    if (trackRef.current) trackRef.current.style.animationPlayState = "paused";
+    isDragging.current = false;
   };
 
   const onTouchMove = (e: React.TouchEvent<HTMLDivElement>) => {
@@ -414,10 +408,9 @@ function DocumentationShowcase({
   };
 
   const onTouchEnd = () => {
-    if (trackRef.current) trackRef.current.style.animationPlayState = "";
     setTimeout(() => {
       isDragging.current = false;
-    }, 120);
+    }, 100);
   };
 
   return (
@@ -425,7 +418,7 @@ function DocumentationShowcase({
       id="documentation"
       className="scroll-mt-28 bg-neutral-50/60 dark:bg-neutral-950 border-b border-neutral-300 dark:border-neutral-800 py-16 sm:py-20 text-neutral-950 dark:text-neutral-50 overflow-hidden"
     >
-      <div className="mx-auto max-w-4xl lg:max-w-[1200px] px-4 sm:px-6 lg:px-8 mb-8 reveal">
+      <div className="mx-auto max-w-5xl lg:max-w-[1140px] xl:max-w-[1200px] px-4 sm:px-6 lg:px-8 mb-8 reveal">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-neutral-300 dark:border-neutral-800 pb-6">
           <div>
             <SectionHeading
@@ -435,15 +428,15 @@ function DocumentationShowcase({
               copy={t.documentation.copy}
             />
           </div>
-          <div className="flex items-center gap-1.5 shrink-0">
+          <div className="flex items-center gap-2 shrink-0">
             <button
               type="button"
               onClick={() => {
                 if (trackRef.current) {
-                  trackRef.current.scrollBy({ left: -300, behavior: "smooth" });
+                  trackRef.current.scrollBy({ left: -340, behavior: "smooth" });
                 }
               }}
-              className="flex h-8 w-8 items-center justify-center rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-900 text-neutral-800 dark:text-neutral-200 shadow-xs hover:bg-neutral-100 dark:hover:bg-neutral-800 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 dark:focus-visible:ring-neutral-400"
+              className="flex h-9 w-9 items-center justify-center rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-900 text-neutral-800 dark:text-neutral-200 shadow-xs hover:bg-neutral-100 dark:hover:bg-neutral-800 transition active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 dark:focus-visible:ring-neutral-400"
               aria-label="Scroll left"
             >
               <ChevronLeft className="h-4 w-4" />
@@ -452,10 +445,10 @@ function DocumentationShowcase({
               type="button"
               onClick={() => {
                 if (trackRef.current) {
-                  trackRef.current.scrollBy({ left: 300, behavior: "smooth" });
+                  trackRef.current.scrollBy({ left: 340, behavior: "smooth" });
                 }
               }}
-              className="flex h-8 w-8 items-center justify-center rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-900 text-neutral-800 dark:text-neutral-200 shadow-xs hover:bg-neutral-100 dark:hover:bg-neutral-800 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 dark:focus-visible:ring-neutral-400"
+              className="flex h-9 w-9 items-center justify-center rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-900 text-neutral-800 dark:text-neutral-200 shadow-xs hover:bg-neutral-100 dark:hover:bg-neutral-800 transition active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 dark:focus-visible:ring-neutral-400"
               aria-label="Scroll right"
             >
               <ChevronRight className="h-4 w-4" />
@@ -468,26 +461,27 @@ function DocumentationShowcase({
         </p>
       </div>
 
-      {/* Auto-sliding track — drag to scroll, no pause on hover */}
-      <div
-        ref={trackRef}
-        className={`doc-stream-container doc-stream-track py-3 cursor-grab select-none overflow-x-auto scrollbar-none ${prefersReducedMotion ? "is-paused" : ""}`}
-        tabIndex={0}
-        aria-label="Auto-sliding documentation cards carousel"
-        onMouseDown={onMouseDown}
-        onMouseMove={onMouseMove}
-        onMouseUp={onMouseUp}
-        onMouseLeave={onMouseUp}
-        onTouchStart={onTouchStart}
-        onTouchMove={onTouchMove}
-        onTouchEnd={onTouchEnd}
-      >
-        {streamItems.map((item, idx) => (
-          <article
-            key={`${item.id}-${idx}`}
-            onClick={() => !isDragging.current && setSelectedItem(item)}
-            className="group relative flex w-[240px] sm:w-[290px] flex-col overflow-hidden rounded-xl border border-neutral-300 dark:border-neutral-800 bg-white dark:bg-neutral-900 shadow-xs hover:shadow-xl hover:border-neutral-950 dark:hover:border-neutral-600 transition-all duration-300 shrink-0 cursor-pointer text-left"
-          >
+      {/* Clean Interactive Carousel Slider */}
+      <div className="mx-auto max-w-5xl lg:max-w-[1140px] xl:max-w-[1200px] px-4 sm:px-6 lg:px-8">
+        <div
+          ref={trackRef}
+          className="flex gap-4 sm:gap-6 py-4 overflow-x-auto scroll-smooth snap-x snap-mandatory cursor-grab active:cursor-grabbing select-none no-scrollbar"
+          tabIndex={0}
+          aria-label="Documentation cards carousel"
+          onMouseDown={onMouseDown}
+          onMouseMove={onMouseMove}
+          onMouseUp={onMouseUp}
+          onMouseLeave={onMouseUp}
+          onTouchStart={onTouchStart}
+          onTouchMove={onTouchMove}
+          onTouchEnd={onTouchEnd}
+        >
+          {documentationItems.map((item, idx) => (
+            <article
+              key={`${item.id}-${idx}`}
+              onClick={() => !isDragging.current && setSelectedItem(item)}
+              className="group relative flex w-[280px] sm:w-[320px] shrink-0 snap-start flex-col overflow-hidden rounded-xl border border-neutral-300 dark:border-neutral-800 bg-white dark:bg-neutral-900 shadow-xs hover:shadow-xl hover:border-neutral-950 dark:hover:border-neutral-600 transition-all duration-300 cursor-pointer text-left"
+            >
             {/* Image Preview Box */}
             <div className="relative h-36 sm:h-40 w-full overflow-hidden border-b border-neutral-300 dark:border-neutral-800 bg-neutral-100 dark:bg-neutral-950 flex items-center justify-center p-2">
               <img
@@ -534,6 +528,7 @@ function DocumentationShowcase({
             </div>
           </article>
         ))}
+        </div>
       </div>
 
       {/* Lightbox Dialog Modal */}
@@ -565,12 +560,23 @@ function DocumentationShowcase({
             </div>
             <div className="mt-4 flex items-center justify-between border-t border-neutral-200 pt-3 dark:border-neutral-800">
               <a
-                href={selectedItem.image}
+                href={selectedItem.link || selectedItem.image}
                 target="_blank"
                 rel="noreferrer"
                 className="mono-type inline-flex items-center gap-1.5 text-xs font-bold text-neutral-900 hover:underline dark:text-neutral-100"
               >
-                {language === "en" ? "Open Full File" : "Buka Berkas Asli"} <ExternalLink className="h-3.5 w-3.5" />
+                {selectedItem.link && selectedItem.link.includes("github.com")
+                  ? language === "en"
+                    ? "View GitHub Repository"
+                    : "Buka Repositori GitHub"
+                  : selectedItem.link && selectedItem.link.includes("drive.google.com")
+                  ? language === "en"
+                    ? "Open Document in Google Drive"
+                    : "Buka Berkas di Google Drive"
+                  : language === "en"
+                  ? "Open Full File"
+                  : "Buka Berkas Asli"}{" "}
+                <ExternalLink className="h-3.5 w-3.5" />
               </a>
               <button
                 type="button"
@@ -589,31 +595,31 @@ function DocumentationShowcase({
 
 const heroRoles = [
   {
-    title: "Data Engineer",
+    title: "AI Engineer",
     sub: {
-      en: "Data Pipelines, Warehousing & Modeling",
-      id: "Pipeline Data, Warehouse & Pemodelan Data",
+      en: "Autonomous Multi-Agent Swarms & Applied AI",
+      id: "Swarm Agen Multi-Agen Otonom & AI Terapan",
     },
   },
   {
-    title: "Data Analyst",
+    title: "Full-Stack Software Developer",
     sub: {
-      en: "Analytics & Business Intelligence",
-      id: "Analitik Data & Kecerdasan Bisnis",
+      en: "Laravel 12, React, TypeScript & Fast APIs",
+      id: "Laravel 12, React, TypeScript & API Skalabel",
     },
   },
   {
-    title: "Full Stack AI Engineer",
+    title: "Fleet Tracking Architect",
     sub: {
-      en: "Applied AI & Modern Web Architecture",
-      id: "Sistem AI Terapan & Arsitektur Web",
+      en: "Haversine Geofencing & Logistics Telemetry",
+      id: "Geofencing Haversine & Telemetri Armada",
     },
   },
   {
-    title: "Google Student Ambassador",
+    title: "Autonomous Agent Specialist",
     sub: {
-      en: "AI Adoption & Campus Outreach",
-      id: "Edukasi AI & Komunitas Kampus",
+      en: "Hermes Agent, MCP, Multi-CLI & n8n Swarms",
+      id: "Hermes Agent, MCP, Multi-CLI & Swarm n8n",
     },
   },
 ] as const;
@@ -710,27 +716,7 @@ export default function Home() {
   const isNavigatingRef = useRef(false);
   const navTimerRef = useRef<number | null>(null);
 
-  // Looker Studio Dashboard views selector for the featured project
-  const [dashboardView, setDashboardView] = useState<"executive" | "detail" | "trend">("executive");
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
-
-  const dashboardViews = {
-    executive: {
-      src: assetUrls.dashboardExecutive,
-      title: t.projects.views.executive.title,
-      desc: t.projects.views.executive.desc,
-    },
-    detail: {
-      src: assetUrls.dashboardDetail,
-      title: t.projects.views.detail.title,
-      desc: t.projects.views.detail.desc,
-    },
-    trend: {
-      src: assetUrls.dashboardTrend,
-      title: t.projects.views.trend.title,
-      desc: t.projects.views.trend.desc,
-    },
-  } as const;
 
   useEffect(() => {
     const timer = window.setTimeout(() => setHeroReady(true), 60);
@@ -869,7 +855,7 @@ export default function Home() {
     const subject = encodeURIComponent(`[Portfolio] ${form.subject}`);
     const body = encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\n\n${form.message}`);
     setFormState("success");
-    setAnnouncement("Your email client will open with the message prepared for Fauzi.");
+    setAnnouncement("Your email client will open with the message prepared for Rizky.");
     window.location.href = `mailto:${person.email}?subject=${subject}&body=${body}`;
   };
 
@@ -885,10 +871,10 @@ export default function Home() {
         {announcement}
       </p>
 
-      {/* Floating Pill Top Navigation — Apple Liquid Glass */}
+      {/* Floating Pill Top Navigation — Signal Liquid Glass */}
       <header className="fixed top-3 sm:top-5 inset-x-0 z-50 flex flex-col items-center px-4 sm:px-6 pointer-events-none transition-all duration-300">
         <div
-          className={`nav-surface apple-glass-pill pointer-events-auto flex w-full max-w-4xl lg:max-w-[1000px] items-center justify-between rounded-full transition-all duration-300 px-3.5 sm:px-5 py-2 sm:py-2.5 ${
+          className={`nav-surface signal-glass-pill pointer-events-auto flex w-full max-w-5xl lg:max-w-[1140px] xl:max-w-[1240px] items-center justify-between rounded-full transition-all duration-300 px-3.5 sm:px-5 py-2 sm:py-2.5 ${
             scrolled ? "is-scrolled" : ""
           }`}
         >
@@ -896,7 +882,7 @@ export default function Home() {
           <button
             onClick={() => scrollTo("top")}
             type="button"
-            aria-label="Go to top of Fauzi Noorsyabani portfolio"
+            aria-label="Go to top of Rizky Maulana Harahap portfolio"
             className="group flex items-center gap-2.5 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 dark:focus-visible:ring-white pr-2"
           >
             <span className="relative flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center overflow-hidden rounded-full border border-white/70 bg-white/50 shadow-xs dark:border-white/10 dark:bg-white/10 backdrop-blur-md">
@@ -913,8 +899,8 @@ export default function Home() {
               <i className="absolute bottom-0.5 right-0.5 h-2 w-2 rounded-full border border-white bg-emerald-500 shadow-[0_0_6px_#10b981]" />
             </span>
             <span className="mono-type grid text-left text-[0.6rem] sm:text-[0.62rem] font-bold leading-[1.15] tracking-[0.14em] text-neutral-950 dark:text-white">
-              <span>FAUZI</span>
-              <span className="text-[0.52rem] text-neutral-500 dark:text-neutral-400">NOORSYABANI</span>
+              <span>RIZKY</span>
+              <span className="text-[0.52rem] text-neutral-500 dark:text-neutral-400">MAULANA HARAHAP</span>
             </span>
           </button>
 
@@ -962,7 +948,7 @@ export default function Home() {
               type="button"
               aria-label={language === "en" ? "Ganti ke Bahasa Indonesia" : "Switch to English"}
               title={language === "en" ? "Ganti ke Bahasa Indonesia" : "Switch to English"}
-              className="apple-glass-subtle group relative flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-full text-neutral-700 transition hover:scale-105 active:scale-95 dark:text-neutral-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900"
+              className="signal-glass-subtle group relative flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-full text-neutral-700 transition hover:scale-105 active:scale-95 dark:text-neutral-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900"
             >
               {language === "en" ? (
                 <UKFlagIcon className="h-5 w-5 sm:h-5.5 sm:w-5.5 transition-transform duration-200 group-hover:scale-110" />
@@ -975,7 +961,7 @@ export default function Home() {
               onClick={handleThemeToggle}
               type="button"
               aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
-              className="apple-glass-subtle theme-toggle group relative flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-full text-neutral-700 transition hover:text-neutral-950 dark:text-neutral-300 dark:hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900"
+              className="signal-glass-subtle theme-toggle group relative flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-full text-neutral-700 transition hover:text-neutral-950 dark:text-neutral-300 dark:hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900"
             >
               <Sun
                 className={`absolute h-4 w-4 transition duration-300 ${
@@ -1000,7 +986,7 @@ export default function Home() {
               aria-expanded={menuOpen}
               aria-controls="mobile-navigation"
               type="button"
-              className="apple-glass-subtle rounded-full p-2 text-neutral-900 hover:bg-neutral-100 dark:text-white dark:hover:bg-neutral-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 lg:hidden"
+              className="signal-glass-subtle rounded-full p-2 text-neutral-900 hover:bg-neutral-100 dark:text-white dark:hover:bg-neutral-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 lg:hidden"
             >
               <span className="sr-only">{menuOpen ? "Close" : "Open"} navigation menu</span>
               {menuOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
@@ -1011,7 +997,7 @@ export default function Home() {
         {/* Floating Mobile Navigation Dropdown */}
         <div
           id="mobile-navigation"
-          className={`apple-glass-pill pointer-events-auto mt-2 w-full max-w-4xl lg:max-w-[1000px] overflow-hidden rounded-2xl transition-all duration-300 lg:hidden ${
+          className={`signal-glass-pill pointer-events-auto mt-2 w-full max-w-5xl lg:max-w-[1140px] xl:max-w-[1240px] overflow-hidden rounded-2xl transition-all duration-300 lg:hidden ${
             menuOpen ? "max-h-[85vh] opacity-100 p-4" : "max-h-0 opacity-0 p-0 border-transparent pointer-events-none"
           }`}
         >
@@ -1061,7 +1047,7 @@ export default function Home() {
               type="button"
               className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-neutral-950 px-4 py-3.5 text-xs font-bold text-white shadow-xs transition hover:bg-neutral-800 dark:bg-white dark:text-neutral-950"
             >
-              {t.header.contactBtn} Fauzi <ArrowUpRight className="h-4 w-4" />
+              {t.header.contactBtn} Rizky <ArrowUpRight className="h-4 w-4" />
             </button>
           </nav>
         </div>
@@ -1090,14 +1076,14 @@ export default function Home() {
             className="hero-identity-stamp pointer-events-none absolute right-[8%] top-[12%] z-0 hidden h-72 w-72 object-contain opacity-[0.05] lg:block"
           />
 
-          <div className="relative mx-auto grid max-w-4xl lg:max-w-[1000px] gap-8 px-4 pt-2 pb-8 sm:px-6 sm:pt-4 sm:pb-12 lg:grid-cols-[1.15fr_.85fr] lg:gap-12 lg:px-8 lg:pt-6 lg:pb-14">
+          <div className="relative mx-auto grid max-w-5xl lg:max-w-[1140px] xl:max-w-[1240px] gap-8 px-4 pt-4 pb-10 sm:px-6 sm:pt-6 sm:pb-14 lg:grid-cols-[1.25fr_.75fr] lg:gap-14 lg:px-8 lg:pt-8 lg:pb-16">
             <div className="flex flex-col justify-center pt-0">
               <p className="hero-sequence hero-sequence--2 display-type text-xl font-medium tracking-[-0.035em] text-neutral-600 sm:text-2xl">
                 {t.hero.greeting}
               </p>
-              <h1 className="hero-sequence hero-sequence--3 display-type mt-1 max-w-3xl text-3xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-[4.5rem] font-bold leading-[1.0] tracking-[-0.05em] text-neutral-950">
-                Fauzi<br />
-                <span className="text-neutral-950">Noorsyabani.</span>
+              <h1 className="hero-sequence hero-sequence--3 display-type mt-2 max-w-3xl text-4xl sm:text-6xl md:text-7xl lg:text-7xl xl:text-[4.75rem] font-bold leading-[1.0] tracking-[-0.05em] text-neutral-950">
+                Rizky<br />
+                <span className="text-neutral-950 whitespace-normal sm:whitespace-nowrap">Maulana Harahap.</span>
               </h1>
               <HeroRoleTicker language={language} prefersReducedMotion={prefersReducedMotion} />
               <p className="hero-sequence hero-sequence--5 mt-5 max-w-xl text-base leading-8 text-neutral-700 sm:text-lg">
@@ -1130,6 +1116,17 @@ export default function Home() {
                 >
                   {t.hero.exploreBtn} <ArrowDown className="h-4 w-4" />
                 </button>
+                {links.transkrip ? (
+                  <a
+                    href={links.transkrip}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center justify-center gap-2 rounded-lg border border-neutral-300 bg-white px-4 py-3.5 text-sm font-bold text-neutral-800 shadow-xs transition hover:border-neutral-900 hover:bg-neutral-50 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900"
+                  >
+                    <FileText className="h-4 w-4 text-neutral-900" />
+                    {language === "en" ? "Transcript (GPA 3.75)" : "Transkrip Nilai (IPK 3.75)"}
+                  </a>
+                ) : null}
               </div>
               {/* Social Channels — Placed in close proximity to CTA buttons */}
               <div className="hero-sequence hero-sequence--7 mt-6 flex flex-wrap items-center gap-x-5 gap-y-2.5 text-xs sm:text-sm font-medium text-neutral-700">
@@ -1159,6 +1156,28 @@ export default function Home() {
                     className="inline-flex items-center gap-1.5 text-neutral-700 transition hover:text-black"
                   />
                 )}
+                {links.instagram ? (
+                  <a
+                    href={links.instagram}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1.5 transition hover:text-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900"
+                  >
+                    <Instagram className="h-4 w-4 text-[#E4405F]" /> Instagram
+                  </a>
+                ) : null}
+                {links.tiktok ? (
+                  <a
+                    href={links.tiktok}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1.5 transition hover:text-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900"
+                  >
+                    <svg className="h-4 w-4 shrink-0 fill-current text-neutral-900" viewBox="0 0 24 24">
+                      <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.04-.1z" />
+                    </svg> TikTok
+                  </a>
+                ) : null}
                 <a
                   href={links.email}
                   className="inline-flex items-center gap-1.5 transition hover:text-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900"
@@ -1166,12 +1185,12 @@ export default function Home() {
                   <Mail className="h-4 w-4 text-neutral-900" /> Email
                 </a>
                 <a
-                  href={links.medium}
+                  href={links.portfolio}
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-1.5 transition hover:text-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900"
                 >
-                  <MediumIcon className="h-4 w-4 text-neutral-900" /> Medium
+                  <FileText className="h-4 w-4 text-neutral-900" /> Doc Portofolio
                 </a>
               </div>
             </div>
@@ -1187,13 +1206,13 @@ export default function Home() {
                 />
                 <img
                   src={assetUrls.heroPhoto}
-                  alt="Portrait of Fauzi Noorsyabani"
+                  alt="Portrait of Rizky Maulana Harahap"
                   fetchPriority="high"
                   decoding="async"
                   className="hero-portrait relative z-10 h-[270px] w-[220px] sm:h-[335px] sm:w-[270px] lg:h-[400px] lg:w-[325px] rounded-2xl border border-neutral-300 dark:border-neutral-700 object-cover object-top shadow-lg shadow-neutral-900/10"
                 />
                 <div className="hero-artifact absolute right-2.5 top-2.5 z-20 rounded-md border border-neutral-300 dark:border-neutral-700 bg-white/95 dark:bg-neutral-900/95 px-2.5 py-1 mono-type text-[0.58rem] font-bold uppercase tracking-[0.12em] text-neutral-900 dark:text-neutral-100 shadow-sm backdrop-blur-md">
-                  Data & AI · 2026
+                  AI & Engineering · 2026
                 </div>
               </div>
             </div>
@@ -1212,7 +1231,7 @@ export default function Home() {
 
         {/* Section 01: About */}
         <section id="about" className="scroll-mt-28 bg-neutral-50/50 dark:bg-neutral-950 border-b border-neutral-300 dark:border-neutral-800 px-4 py-20 sm:px-6 sm:py-24 lg:px-8 lg:py-28 text-neutral-950 dark:text-neutral-50">
-          <div className="mx-auto max-w-4xl lg:max-w-[1000px] reveal">
+          <div className="mx-auto max-w-5xl lg:max-w-[1140px] xl:max-w-[1240px] reveal">
             <SectionHeading
               index="01"
               kicker={t.about.kicker}
@@ -1224,11 +1243,11 @@ export default function Home() {
                   {t.about.fieldPortrait}
                 </div>
                 <div className="absolute left-5 top-5 z-10 flex items-center gap-2 mono-type text-[0.54rem] font-bold tracking-[0.12em] text-neutral-950">
-                  <img src={assetUrls.logo} alt="" aria-hidden="true" className="h-6 w-6" /> FN / IDENTITY PLATE
+                  <img src={assetUrls.logo} alt="" aria-hidden="true" className="h-6 w-6" /> RMH / IDENTITY PLATE
                 </div>
                 <img
                   src={assetUrls.aboutPhoto}
-                  alt="Portrait of Fauzi Noorsyabani"
+                  alt="Portrait of Rizky Maulana Harahap"
                   loading="lazy"
                   decoding="async"
                   className="relative z-[1] aspect-[4/5] w-full rounded-xl border border-neutral-300 object-cover object-[50%_20%]"
@@ -1254,6 +1273,108 @@ export default function Home() {
                     </p>
                   ))}
                 </div>
+
+                {/* Social Profiles & Channel Links directly in Section 01: About */}
+                <div className="mt-8 pt-6 border-t border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center gap-2.5">
+                  <span className="mono-type text-[0.62rem] font-bold uppercase tracking-[0.14em] text-neutral-500 dark:text-neutral-400 mr-1.5">
+                    Channels:
+                  </span>
+                  {links.instagram && (
+                    <a
+                      href={links.instagram}
+                      target="_blank"
+                      rel="noreferrer"
+                      aria-label="Instagram"
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-900 px-3 py-1.5 text-xs font-semibold text-neutral-900 dark:text-neutral-100 shadow-2xs transition hover:border-neutral-900 dark:hover:border-neutral-400 hover:scale-105 active:scale-95"
+                    >
+                      <Instagram className="h-3.5 w-3.5 text-[#E4405F]" /> Instagram
+                    </a>
+                  )}
+                  {links.tiktok && (
+                    <a
+                      href={links.tiktok}
+                      target="_blank"
+                      rel="noreferrer"
+                      aria-label="TikTok"
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-900 px-3 py-1.5 text-xs font-semibold text-neutral-900 dark:text-neutral-100 shadow-2xs transition hover:border-neutral-900 dark:hover:border-neutral-400 hover:scale-105 active:scale-95"
+                    >
+                      <svg className="h-3.5 w-3.5 fill-current" viewBox="0 0 24 24">
+                        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.04-.1z" />
+                      </svg>
+                      TikTok
+                    </a>
+                  )}
+                  {links.linkedin && (
+                    <a
+                      href={links.linkedin}
+                      target="_blank"
+                      rel="noreferrer"
+                      aria-label="LinkedIn"
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-900 px-3 py-1.5 text-xs font-semibold text-neutral-900 dark:text-neutral-100 shadow-2xs transition hover:border-neutral-900 dark:hover:border-neutral-400 hover:scale-105 active:scale-95"
+                    >
+                      <Linkedin className="h-3.5 w-3.5 text-[#0A66C2]" /> LinkedIn
+                    </a>
+                  )}
+                  {links.github && (
+                    <a
+                      href={links.github}
+                      target="_blank"
+                      rel="noreferrer"
+                      aria-label="GitHub"
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-900 px-3 py-1.5 text-xs font-semibold text-neutral-900 dark:text-neutral-100 shadow-2xs transition hover:border-neutral-900 dark:hover:border-neutral-400 hover:scale-105 active:scale-95"
+                    >
+                      <Github className="h-3.5 w-3.5" /> GitHub
+                    </a>
+                  )}
+                  {links.whatsapp && (
+                    <a
+                      href={links.whatsapp}
+                      target="_blank"
+                      rel="noreferrer"
+                      aria-label="WhatsApp"
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-900 px-3 py-1.5 text-xs font-semibold text-neutral-900 dark:text-neutral-100 shadow-2xs transition hover:border-neutral-900 dark:hover:border-neutral-400 hover:scale-105 active:scale-95"
+                    >
+                      <MessageCircle className="h-3.5 w-3.5 text-[#25D366]" /> WhatsApp
+                    </a>
+                  )}
+                </div>
+
+                {/* Academic & Verification Documents for Maganghub / Recruiters */}
+                <div className="mt-4 pt-4 border-t border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center gap-2">
+                  <span className="mono-type text-[0.62rem] font-bold uppercase tracking-[0.14em] text-neutral-500 dark:text-neutral-400 mr-1.5">
+                    Maganghub / Berkas:
+                  </span>
+                  {links.transkrip && (
+                    <a
+                      href={links.transkrip}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-300 dark:border-neutral-700 bg-neutral-100/80 dark:bg-neutral-800/80 px-3 py-1.5 text-xs font-semibold text-neutral-900 dark:text-neutral-100 shadow-2xs transition hover:border-neutral-900 hover:bg-white dark:hover:bg-neutral-700"
+                    >
+                      <FileText className="h-3.5 w-3.5 text-neutral-900 dark:text-neutral-100" /> Transkrip Nilai (IPK 3.75)
+                    </a>
+                  )}
+                  {links.rekomendasiKampus && (
+                    <a
+                      href={links.rekomendasiKampus}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-300 dark:border-neutral-700 bg-neutral-100/80 dark:bg-neutral-800/80 px-3 py-1.5 text-xs font-semibold text-neutral-900 dark:text-neutral-100 shadow-2xs transition hover:border-neutral-900 hover:bg-white dark:hover:bg-neutral-700"
+                    >
+                      <ExternalLink className="h-3.5 w-3.5 text-neutral-900 dark:text-neutral-100" /> Rekomendasi Kampus
+                    </a>
+                  )}
+                  {links.docPortfolio && (
+                    <a
+                      href={links.docPortfolio}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-300 dark:border-neutral-700 bg-neutral-100/80 dark:bg-neutral-800/80 px-3 py-1.5 text-xs font-semibold text-neutral-900 dark:text-neutral-100 shadow-2xs transition hover:border-neutral-900 hover:bg-white dark:hover:bg-neutral-700"
+                    >
+                      <FileText className="h-3.5 w-3.5 text-neutral-900 dark:text-neutral-100" /> Doc Portofolio
+                    </a>
+                  )}
+                </div>
               </div>
             </div>
             <dl className="mt-14 grid gap-px overflow-hidden rounded-xl border border-neutral-300 bg-neutral-300 sm:grid-cols-2 lg:grid-cols-4 shadow-xs">
@@ -1273,7 +1394,7 @@ export default function Home() {
 
         {/* Section 02: Tech Stacks & Tools (Categorized with Interactive Filters & Hover Tooltips) */}
         <section id="stack" className="scroll-mt-28 bg-white border-b border-neutral-300 px-4 py-20 sm:px-6 sm:py-24 lg:px-8 lg:py-28 dark:bg-neutral-950 dark:border-neutral-800">
-          <div className="mx-auto max-w-4xl lg:max-w-[1000px] reveal">
+          <div className="mx-auto max-w-5xl lg:max-w-[1140px] xl:max-w-[1240px] reveal">
             <SectionHeading
               index="02"
               kicker={t.techStack.kicker}
@@ -1375,7 +1496,7 @@ export default function Home() {
           {!prefersReducedMotion ? (
             <SignalOrbit reverse className="project-orbit absolute -right-24 top-24 z-0 hidden h-80 w-80 opacity-60 lg:block" />
           ) : null}
-          <div className="relative z-10 mx-auto max-w-4xl lg:max-w-[1000px] reveal">
+          <div className="relative z-10 mx-auto max-w-5xl lg:max-w-[1140px] xl:max-w-[1240px] reveal">
             <SectionHeading
               index="03"
               kicker={t.projects.kicker}
@@ -1386,9 +1507,7 @@ export default function Home() {
             {/* Unified 2-Column Projects Showcase — Compact Cards with Interactive Detail View */}
             <div className="mt-8 grid gap-6 md:grid-cols-2">
               {featuredProjects.map((project, index) => {
-                const isAcademicDW = project.title.includes("Academic Capacity");
                 const isPrivate = Boolean(project.isPrivate);
-                const currentArt = isAcademicDW ? dashboardViews[dashboardView].src : project.art;
                 const primaryCategory = project.category.split("·")[0]?.trim() || project.category;
                 const visibleTechs = project.technologies.slice(0, 4);
                 const extraTechCount = Math.max(0, project.technologies.length - 4);
@@ -1415,65 +1534,12 @@ export default function Home() {
 
                     {/* Visual Media Header — Full-Bleed Edge-to-Edge with Hover Detail Overlay */}
                     <div className="relative border-b border-neutral-200 dark:border-neutral-800 bg-neutral-100 dark:bg-neutral-900 overflow-hidden">
-                      {isAcademicDW ? (
-                        <div className="flex flex-col">
-                          {/* Mini Titlebar with View Switcher */}
-                          <div
-                            className="relative z-20 flex flex-wrap items-center justify-between gap-2 border-b border-neutral-200 dark:border-neutral-800 bg-neutral-100/95 dark:bg-neutral-900/95 px-3.5 py-2"
-                            onClick={(e) => e.stopPropagation()}
-                          >
-                            <div className="flex items-center gap-1.5">
-                              <span className="h-2 w-2 rounded-full bg-red-400" />
-                              <span className="h-2 w-2 rounded-full bg-amber-400" />
-                              <span className="h-2 w-2 rounded-full bg-emerald-400" />
-                              <span className="mono-type ml-1 text-[0.58rem] font-bold text-neutral-700 dark:text-neutral-300">
-                                Looker Studio
-                              </span>
-                            </div>
-                            <div className="flex items-center gap-1">
-                              {(["executive", "detail", "trend"] as const).map((key) => (
-                                <button
-                                  key={key}
-                                  type="button"
-                                  onClick={() => setDashboardView(key)}
-                                  className={`rounded px-2.5 py-1 sm:px-2 sm:py-0.5 mono-type text-[0.6rem] sm:text-[0.55rem] font-bold transition ${
-                                    dashboardView === key
-                                      ? "bg-neutral-950 text-white shadow-xs dark:bg-white dark:text-neutral-950"
-                                      : "bg-white text-neutral-600 hover:bg-neutral-200/80 border border-neutral-300 dark:bg-neutral-800 dark:text-neutral-300 dark:border-neutral-700"
-                                  }`}
-                                >
-                                  {key === "executive" ? "Executive" : key === "detail" ? "Detail" : "Trend"}
-                                </button>
-                              ))}
-                            </div>
-                          </div>
-                          {/* Screenshot Container — Full-Bleed */}
-                          <div className="relative h-48 sm:h-52 w-full overflow-hidden bg-white dark:bg-neutral-950">
-                            <img
-                              src={currentArt}
-                              alt={dashboardViews[dashboardView].desc}
-                              className="block h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
-                              loading="lazy"
-                              decoding="async"
-                            />
-                            {/* Bottom-Only Soft Shade + Centered Enlarged View Details Button — Visible on mobile & on desktop hover */}
-                            <div className="pointer-events-none absolute inset-x-0 bottom-0 z-10 h-20 bg-gradient-to-t from-neutral-950/40 via-neutral-950/15 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
-                            <div className="pointer-events-none absolute inset-0 z-20 flex items-center justify-center opacity-0 transition-all duration-300 group-hover:opacity-100">
-                              <span className="mono-type inline-flex items-center gap-2 rounded-full border border-white/30 dark:border-white/25 bg-neutral-950/50 dark:bg-black/55 px-5 py-2.5 text-[0.78rem] font-bold uppercase tracking-[0.16em] text-white shadow-xl backdrop-blur-md transition-transform duration-300 scale-95 group-hover:scale-100">
-                                <Code2 className="h-4 w-4 text-sky-400" />
-                                {language === "en" ? "View Details" : "Lihat Detail"}
-                              </span>
-                            </div>
-                          </div>
-                        </div>
-                      ) : project.art ? (
+                      {project.art ? (
                         <div className="relative h-48 sm:h-52 w-full overflow-hidden bg-white dark:bg-neutral-950">
                           <img
                             src={project.art}
                             alt={project.title}
-                            className={`block h-full w-full transition-transform duration-500 group-hover:scale-[1.03] ${
-                              project.art === assetUrls.airQuality ? "object-fill" : "object-cover object-top"
-                            }`}
+                            className="block h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
                             loading="lazy"
                             decoding="async"
                           />
@@ -1649,8 +1715,7 @@ export default function Home() {
               <Dialog open={Boolean(selectedProject)} onOpenChange={(open) => !open && setSelectedProject(null)}>
                 <DialogContent className="max-w-3xl lg:max-w-4xl max-h-[88vh] overflow-y-auto rounded-2xl border border-neutral-300 dark:border-neutral-800 bg-white dark:bg-neutral-900 p-0 text-neutral-950 dark:text-white shadow-2xl">
                   {(() => {
-                    const isModalAcademicDW = selectedProject.title.includes("Academic Capacity");
-                    const modalArt = isModalAcademicDW ? dashboardViews[dashboardView].src : selectedProject.art;
+                    const modalArt = selectedProject.art;
                     const statusLabel = selectedProject.links?.demo
                       ? language === "en"
                         ? "Live Production"
@@ -1691,29 +1756,6 @@ export default function Home() {
                         {/* Visual Preview Banner inside Modal */}
                         {modalArt ? (
                           <div className="relative border-b border-neutral-200 dark:border-neutral-800 bg-neutral-100 dark:bg-neutral-950">
-                            {isModalAcademicDW ? (
-                              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-neutral-200 dark:border-neutral-800 bg-white/90 dark:bg-neutral-900/90 px-3.5 py-2 sm:px-4">
-                                <span className="mono-type text-[0.6rem] font-bold uppercase tracking-[0.12em] text-neutral-600 dark:text-neutral-400 truncate max-w-[190px] sm:max-w-none">
-                                  Looker Studio <span className="hidden sm:inline">— {dashboardViews[dashboardView].title}</span>
-                                </span>
-                                <div className="flex items-center gap-1">
-                                  {(["executive", "detail", "trend"] as const).map((key) => (
-                                    <button
-                                      key={key}
-                                      type="button"
-                                      onClick={() => setDashboardView(key)}
-                                      className={`rounded px-2.5 py-1 sm:py-0.5 mono-type text-[0.62rem] sm:text-[0.58rem] font-bold transition ${
-                                        dashboardView === key
-                                          ? "bg-neutral-950 text-white shadow-xs dark:bg-white dark:text-neutral-950"
-                                          : "bg-white text-neutral-600 hover:bg-neutral-200/80 border border-neutral-300 dark:bg-neutral-800 dark:text-neutral-300 dark:border-neutral-700"
-                                      }`}
-                                    >
-                                      {key === "executive" ? "Executive" : key === "detail" ? "Detail" : "Trend"}
-                                    </button>
-                                  ))}
-                                </div>
-                              </div>
-                            ) : null}
                             <div className="relative max-h-[240px] sm:max-h-[340px] w-full overflow-hidden flex items-center justify-center bg-neutral-50 dark:bg-neutral-950">
                               <img
                                 src={modalArt}
@@ -1849,11 +1891,11 @@ export default function Home() {
 
             {/* Other Projects Index Table (when otherProjects has entries) */}
             {otherProjects.length > 0 ? (
-              <div className="mt-16 border-t border-neutral-300 pt-7">
+              <div className="mt-16 border-t border-neutral-300 dark:border-neutral-800 pt-7">
                 <div className="flex items-end justify-between gap-5">
                   <div>
                     <p className="section-kicker">{t.projects.otherKicker}</p>
-                    <h3 className="display-type mt-3 text-2xl font-bold tracking-[-0.05em] text-neutral-950">
+                    <h3 className="display-type mt-3 text-2xl font-bold tracking-[-0.05em] text-neutral-950 dark:text-neutral-50">
                       {t.projects.otherTitle}
                     </h3>
                   </div>
@@ -1861,33 +1903,146 @@ export default function Home() {
                     {t.projects.otherCount}
                   </span>
                 </div>
-                <div className="mt-7 border-y border-neutral-300">
+                <div className="mt-7 border-y border-neutral-300 dark:border-neutral-800">
                   {otherProjects.map((project, index) => (
                     <article
                       key={project.title}
-                      className={`motion-index-row grid gap-4 py-6 transition hover:bg-neutral-100/70 md:grid-cols-[3.4rem_minmax(0,1fr)_minmax(0,1.15fr)] md:gap-7 ${
-                        index !== otherProjects.length - 1 ? "border-b border-neutral-300" : ""
+                      className={`motion-index-row grid gap-5 py-6 transition hover:bg-neutral-100/60 dark:hover:bg-neutral-900/40 lg:grid-cols-[2.5rem_13rem_minmax(0,1.1fr)_minmax(0,1.2fr)] lg:gap-6 items-start ${
+                        index !== otherProjects.length - 1 ? "border-b border-neutral-300 dark:border-neutral-800" : ""
                       }`}
                     >
-                      <p className="mono-type text-[0.58rem] font-bold tracking-[0.12em] text-neutral-950">
+                      {/* Column 1: Index Number */}
+                      <p className="mono-type text-[0.65rem] font-bold tracking-[0.12em] text-neutral-950 dark:text-neutral-300 pt-1">
                         {String(index + 1).padStart(2, "0")}
                       </p>
+
+                      {/* Column 2: Crisp Artifact Thumbnail with Click-to-Preview Lightbox Modal */}
+                      <div className="w-full">
+                        {project.art ? (
+                          <div
+                            onClick={() => setSelectedProject(project)}
+                            className="group/thumb relative aspect-[16/10] w-full max-w-[240px] cursor-pointer overflow-hidden rounded-lg border border-neutral-300 dark:border-neutral-700 bg-neutral-100 dark:bg-neutral-900 shadow-2xs transition duration-200 hover:border-neutral-900 dark:hover:border-neutral-200 hover:shadow-md"
+                            title={language === "en" ? "Click to inspect artifact & full dossier" : "Klik untuk inspeksi bukti artefak & dossier lengkap"}
+                            role="button"
+                            tabIndex={0}
+                            onKeyDown={(e) => {
+                              if (e.key === "Enter" || e.key === " ") {
+                                e.preventDefault();
+                                setSelectedProject(project);
+                              }
+                            }}
+                          >
+                            <img
+                              src={project.art}
+                              alt={project.title}
+                              className="h-full w-full object-cover object-top transition duration-300 group-hover/thumb:scale-105"
+                              loading="lazy"
+                            />
+                            <div className="absolute inset-0 flex items-center justify-center bg-black/40 opacity-0 backdrop-blur-[1.5px] transition duration-200 group-hover/thumb:opacity-100">
+                              <span className="mono-type inline-flex items-center gap-1 rounded bg-white/95 px-2 py-1 text-[0.6rem] font-bold text-neutral-950 shadow-sm">
+                                <Maximize2 className="h-3 w-3" /> Preview
+                              </span>
+                            </div>
+                          </div>
+                        ) : null}
+                      </div>
+
+                      {/* Column 3: Meta, Title, and Direct Action Links */}
                       <div>
-                        <p className="mono-type text-[0.58rem] font-semibold uppercase tracking-[0.12em] text-neutral-500">
-                          {project.date}
-                        </p>
-                        <h4 className="display-type mt-2 text-xl font-bold tracking-[-0.045em] text-neutral-950">
+                        <div className="flex flex-wrap items-center gap-2">
+                          <p className="mono-type text-[0.58rem] font-semibold uppercase tracking-[0.12em] text-neutral-500">
+                            {project.date}
+                          </p>
+                          <span className="mono-type rounded border border-neutral-200 dark:border-neutral-800 bg-neutral-100 dark:bg-neutral-800 px-2 py-0.5 text-[0.55rem] font-bold uppercase tracking-[0.08em] text-neutral-700 dark:text-neutral-300">
+                            {project.category}
+                          </span>
+                        </div>
+                        <h4
+                          onClick={() => setSelectedProject(project)}
+                          className="display-type mt-2 text-lg sm:text-xl font-bold tracking-[-0.04em] text-neutral-950 dark:text-white cursor-pointer hover:underline decoration-neutral-400 underline-offset-4 transition"
+                          title={language === "en" ? "Click to view full project dossier" : "Klik untuk melihat dossier proyek lengkap"}
+                        >
                           {project.title}
                         </h4>
-                        <p className="mt-2 mono-type text-[0.57rem] uppercase tracking-[0.08em] text-neutral-500">
-                          {project.category}
-                        </p>
+
+                        {/* Direct Action Links Bar */}
+                        <div className="mt-3 flex flex-wrap items-center gap-1.5">
+                          {project.links?.source ? (
+                            <a
+                              href={project.links.source}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="inline-flex items-center gap-1 rounded border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-800 px-2 py-1 text-[0.65rem] font-semibold text-neutral-800 dark:text-neutral-200 shadow-2xs transition hover:border-neutral-900 hover:text-neutral-950 dark:hover:border-neutral-400 dark:hover:text-white"
+                            >
+                              {project.links.source.includes("github.com") ? (
+                                <>
+                                  <Github className="h-3 w-3 shrink-0" />
+                                  <span>GitHub</span>
+                                </>
+                              ) : project.links.source.includes("docs.google.com") ? (
+                                <>
+                                  <FileText className="h-3 w-3 shrink-0 text-blue-600" />
+                                  <span>Doc Laporan</span>
+                                </>
+                              ) : (
+                                <>
+                                  <ExternalLink className="h-3 w-3 shrink-0 text-amber-600" />
+                                  <span>Drive</span>
+                                </>
+                              )}
+                              <ArrowUpRight className="h-2.5 w-2.5 shrink-0 text-neutral-400" />
+                            </a>
+                          ) : null}
+
+                          {project.links?.demo ? (
+                            <a
+                              href={project.links.demo}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="inline-flex items-center gap-1 rounded border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-800 px-2 py-1 text-[0.65rem] font-semibold text-neutral-800 dark:text-neutral-200 shadow-2xs transition hover:border-neutral-900 hover:text-neutral-950 dark:hover:border-neutral-400 dark:hover:text-white"
+                            >
+                              {project.links.demo.includes("journal.eng.unila.ac.id") ? (
+                                <>
+                                  <FileText className="h-3 w-3 shrink-0 text-emerald-600" />
+                                  <span>Jurnal JITET</span>
+                                </>
+                              ) : project.links.demo.includes("drive.google.com") ? (
+                                <>
+                                  <ExternalLink className="h-3 w-3 shrink-0 text-blue-600" />
+                                  <span>Colab</span>
+                                </>
+                              ) : (
+                                <>
+                                  <Globe className="h-3 w-3 shrink-0 text-emerald-600" />
+                                  <span>Demo</span>
+                                </>
+                              )}
+                              <ArrowUpRight className="h-2.5 w-2.5 shrink-0 text-neutral-400" />
+                            </a>
+                          ) : null}
+
+                          <button
+                            type="button"
+                            onClick={() => setSelectedProject(project)}
+                            className="inline-flex items-center gap-1 rounded border border-neutral-200 dark:border-neutral-800 bg-neutral-100 dark:bg-neutral-800 px-2 py-1 text-[0.65rem] font-medium text-neutral-700 dark:text-neutral-300 transition hover:bg-neutral-200 dark:hover:bg-neutral-700 hover:text-neutral-950 dark:hover:text-white"
+                          >
+                            <Maximize2 className="h-2.5 w-2.5 text-neutral-500" />
+                            <span>{language === "en" ? "Dossier" : "Bukti"}</span>
+                          </button>
+                        </div>
                       </div>
+
+                      {/* Column 4: Description & Technologies */}
                       <div>
-                        <p className="text-sm leading-6 text-neutral-700">{project.description}</p>
-                        <div className="mt-4 flex flex-wrap gap-1.5">
+                        <p className="text-xs sm:text-sm leading-6 text-neutral-700 dark:text-neutral-300">
+                          {project.description}
+                        </p>
+                        <div className="mt-3 flex flex-wrap gap-1">
                           {project.technologies.map((tech) => (
-                            <span key={tech} className="rounded border border-neutral-300 bg-white px-2 py-0.5 text-[0.65rem] font-medium text-neutral-800 shadow-2xs">
+                            <span
+                              key={tech}
+                              className="rounded border border-neutral-200 dark:border-neutral-700 bg-white dark:bg-neutral-800 px-1.5 py-0.5 text-[0.62rem] font-medium text-neutral-700 dark:text-neutral-300 shadow-2xs"
+                            >
                               {tech}
                             </span>
                           ))}
@@ -1903,7 +2058,7 @@ export default function Home() {
 
         {/* Section 04: Credentials & Certifications */}
         <section id="credentials" className="scroll-mt-28 overflow-hidden bg-white dark:bg-neutral-950 border-b border-neutral-300 dark:border-neutral-800 px-4 py-20 sm:px-6 sm:py-24 lg:px-8 lg:py-28 text-neutral-950 dark:text-neutral-50">
-          <div className="mx-auto max-w-4xl lg:max-w-[1000px] reveal">
+          <div className="mx-auto max-w-5xl lg:max-w-[1140px] xl:max-w-[1240px] reveal">
             <SectionHeading
               index="04"
               kicker={t.credentials.kicker}
@@ -1915,29 +2070,29 @@ export default function Home() {
             <CertificateCoverflow items={certifications} viewLabel={t.credentials.viewBtn} />
           </div>
 
-          {/* Credly Verified Badge Wallet Callout */}
+          {/* Verified Drive Credentials Callout */}
           <div className="mx-auto mt-10 max-w-2xl px-4 text-center reveal">
             <div className="inline-flex flex-col sm:flex-row items-center justify-between gap-4 rounded-2xl border border-neutral-300 dark:border-neutral-800 bg-neutral-50/70 dark:bg-neutral-900/60 p-4 sm:px-6 sm:py-3.5 backdrop-blur-md shadow-xs w-full">
               <div className="flex items-center gap-3 text-left">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-orange-600 text-white font-bold text-sm shadow-xs">
-                  C
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-blue-600 text-white font-bold text-sm shadow-xs">
+                  V
                 </span>
                 <div>
                   <p className="text-xs sm:text-sm font-bold text-neutral-950 dark:text-white">
-                    {language === "en" ? "Credly Verified Badge Wallet" : "Dompet Lencana Terverifikasi Credly"}
+                    {language === "en" ? "Verified Credentials & Evaluation Vault" : "Berkas Evaluasi & Sertifikat Terverifikasi"}
                   </p>
                   <p className="mono-type text-[0.62rem] text-neutral-500 dark:text-neutral-400">
-                    {language === "en" ? "18 Verified Badges · Google Cloud, AWS, IBM & Microsoft" : "18 Lencana Terverifikasi · Google Cloud, AWS, IBM & Microsoft"}
+                    {language === "en" ? "Brighton 97.86, Samsung, IBM, AWS & ID-Networkers" : "Brighton 97.86, Samsung, IBM, AWS & ID-Networkers"}
                   </p>
                 </div>
               </div>
               <a
-                href="https://www.credly.com/users/fauzi-noor-syabani"
+                href="https://drive.google.com/drive/folders/185Jw8Q0Qj0kfeEG_cDtzcrApM7g_je_Q?usp=sharing"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-neutral-950 dark:bg-white px-4 py-2 text-xs font-bold text-white dark:text-neutral-950 shadow-xs transition hover:bg-neutral-800 dark:hover:bg-neutral-200"
               >
-                {language === "en" ? "View All 18 Badges on Credly" : "Lihat Semua 18 Lencana di Credly"} <ExternalLink className="h-3.5 w-3.5" />
+                {language === "en" ? "Access Drive Vault" : "Akses Berkas Drive"} <ExternalLink className="h-3.5 w-3.5" />
               </a>
             </div>
           </div>
@@ -1952,7 +2107,7 @@ export default function Home() {
           id="experience"
           className="scroll-mt-28 bg-white dark:bg-neutral-950 border-b border-neutral-300 dark:border-neutral-800 px-4 py-20 sm:px-6 sm:py-24 lg:px-8 lg:py-28 text-neutral-950 dark:text-neutral-50"
         >
-          <div className="mx-auto max-w-4xl lg:max-w-[1000px] reveal">
+          <div className="mx-auto max-w-5xl lg:max-w-[1140px] xl:max-w-[1240px] reveal">
             <SectionHeading
               index="05"
               kicker={t.experience.kicker}
@@ -2021,10 +2176,10 @@ export default function Home() {
             aria-hidden="true"
           >
             <span className="display-type text-[18vw] sm:text-[17vw] lg:text-[15.5vw] font-normal tracking-tight text-neutral-950/[0.038] dark:text-white/[0.045] leading-none whitespace-nowrap">
-              Fauzi
+              RIZKY
             </span>
             <span className="display-type text-[16vw] sm:text-[15vw] lg:text-[14.2vw] font-normal tracking-tight text-neutral-950/[0.038] dark:text-white/[0.045] leading-none whitespace-nowrap">
-              Noorsyabani
+              MAULANA HARAHAP
             </span>
           </div>
 
@@ -2034,7 +2189,7 @@ export default function Home() {
               <div className="h-24 w-24 sm:h-28 sm:w-28 rounded-full overflow-hidden ring-4 ring-white dark:ring-neutral-900 shadow-lg shadow-neutral-900/10 dark:shadow-black/40">
                 <img
                   src={assetUrls.aboutPhoto}
-                  alt="Fauzi Noorsyabani"
+                  alt="Rizky Maulana Harahap"
                   className="h-full w-full object-cover object-top"
                   loading="lazy"
                   decoding="async"
@@ -2098,10 +2253,10 @@ export default function Home() {
       {/* Footer — Gede Arya inspired minimalist bar */}
       <footer className="border-t border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950 px-4 py-8 text-neutral-700 dark:text-neutral-300 sm:px-6 lg:px-8">
         <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-6 sm:flex-row">
-          {/* Left: I'm Fauzi — Let's build together */}
+          {/* Left: I'm Rizky — Let's build together */}
           <div className="flex items-center gap-3">
             <span className="text-sm font-medium text-neutral-900 dark:text-neutral-100">
-              {language === "en" ? "I'm Fauzi" : "Saya Fauzi"}
+              {language === "en" ? "I'm Rizky" : "Saya Rizky"}
             </span>
             <span className="h-px w-6 sm:w-8 bg-neutral-300 dark:bg-neutral-700" aria-hidden="true" />
             <span className="text-sm text-neutral-500 dark:text-neutral-400">
@@ -2109,16 +2264,17 @@ export default function Home() {
             </span>
           </div>
 
-          {/* Center: Social links (Medium, Email, LinkedIn, GitHub) */}
+          {/* Center: Social links (Portfolio, Email, LinkedIn, GitHub) */}
           <div className="flex items-center gap-5 text-neutral-700 dark:text-neutral-300">
             <a
-              href={links.medium}
+              href={links.portfolio}
               target="_blank"
               rel="noreferrer"
-              aria-label="Medium"
+              aria-label="Doc Portofolio"
+              title="Doc Portofolio"
               className="transition hover:text-neutral-950 dark:hover:text-white hover:scale-110 active:scale-95"
             >
-              <MediumIcon className="h-4 w-4 sm:h-4.5 sm:w-4.5" />
+              <FileText className="h-4 w-4 sm:h-4.5 sm:w-4.5" />
             </a>
             <a
               href={links.email}
@@ -2145,6 +2301,40 @@ export default function Home() {
             >
               <Github className="h-4 w-4 sm:h-4.5 sm:w-4.5" />
             </a>
+            <a
+              href={links.instagram}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Instagram"
+              title="Instagram (@riskimaulan41)"
+              className="transition hover:text-[#E4405F] dark:hover:text-[#E4405F] hover:scale-110 active:scale-95"
+            >
+              <Instagram className="h-4 w-4 sm:h-4.5 sm:w-4.5" />
+            </a>
+            <a
+              href={links.tiktok}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="TikTok"
+              title="TikTok (@yaqsf)"
+              className="transition hover:text-neutral-950 dark:hover:text-white hover:scale-110 active:scale-95 flex items-center justify-center"
+            >
+              <svg className="h-4 w-4 sm:h-4.5 sm:w-4.5 fill-current" viewBox="0 0 24 24">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.29 0 .58.04.85.12V9.32a6.34 6.34 0 0 0-.85-.06A6.34 6.34 0 0 0 3.15 15.6a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V7.93a8.16 8.16 0 0 0 4.81 1.56V6.04a4.85 4.85 0 0 1-1.05-.25v.9z"/>
+              </svg>
+            </a>
+            <a
+              href={links.credly}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Credly Badges"
+              className="transition hover:text-[#FF6B00] dark:hover:text-[#FF6B00] hover:scale-110 active:scale-95 flex items-center justify-center font-bold text-xs"
+              title="Credly Verified Badges"
+            >
+              <span className="flex h-4 w-4 items-center justify-center rounded-full bg-[#FF6B00] text-white text-[0.6rem] font-black">
+                C
+              </span>
+            </a>
           </div>
 
           {/* Right: Back to Top */}
@@ -2160,7 +2350,7 @@ export default function Home() {
 
         {/* Subtle sub-footer rights */}
         <div className="mx-auto mt-6 flex max-w-5xl flex-col items-center justify-between gap-2 border-t border-neutral-100 dark:border-neutral-900 pt-4 text-[0.68rem] text-neutral-400 dark:text-neutral-600 sm:flex-row">
-          <p>© {new Date().getFullYear()} Fauzi Noorsyabani. {t.footer.rights}</p>
+          <p>© {new Date().getFullYear()} Rizky Maulana Harahap. {t.footer.rights}</p>
           <p className="mono-type text-[0.58rem] uppercase tracking-[0.1em]">Signal Ledger / portfolio v1.0</p>
         </div>
       </footer>
@@ -2172,7 +2362,7 @@ export default function Home() {
             <div className="relative z-10">
               <DialogHeader>
                 <p className="mono-type text-[0.58rem] font-bold uppercase tracking-[0.14em] text-neutral-500">
-                  {language === "en" ? "FN / Networking channel" : "FN / Kanal Jaringan"}
+                  {language === "en" ? "RMH / Networking channel" : "RMH / Kanal Jaringan"}
                 </p>
                 <DialogTitle className="display-type mt-1 text-lg sm:text-xl font-bold tracking-tight text-neutral-950 dark:text-white leading-tight">
                   {language === "en" ? "Open a conversation." : "Buka percakapan."}
@@ -2185,7 +2375,7 @@ export default function Home() {
               </DialogHeader>
 
               {/* Direct channels in dialog */}
-              <div className="mt-3 grid grid-cols-2 gap-2">
+              <div className="mt-3 grid grid-cols-2 sm:grid-cols-3 gap-2">
                 <a
                   href={links.email}
                   className="flex items-center gap-2 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-neutral-50 dark:bg-neutral-800/60 px-3 py-1.5 text-xs font-semibold text-neutral-900 dark:text-white transition hover:border-neutral-900 hover:bg-neutral-100 dark:hover:bg-neutral-800"
@@ -2201,6 +2391,46 @@ export default function Home() {
                 >
                   <Linkedin className="h-3.5 w-3.5 shrink-0" />
                   <span className="truncate">LinkedIn</span>
+                </a>
+                <a
+                  href={links.credly}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex items-center gap-2 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-neutral-50 dark:bg-neutral-800/60 px-3 py-1.5 text-xs font-semibold text-neutral-900 dark:text-white transition hover:border-neutral-900 hover:bg-neutral-100 dark:hover:bg-neutral-800"
+                >
+                  <span className="flex h-3.5 w-3.5 items-center justify-center rounded-full bg-[#FF6B00] text-white text-[0.5rem] font-black shrink-0">
+                    C
+                  </span>
+                  <span className="truncate">Credly</span>
+                </a>
+                <a
+                  href={links.github}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex items-center gap-2 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-neutral-50 dark:bg-neutral-800/60 px-3 py-1.5 text-xs font-semibold text-neutral-900 dark:text-white transition hover:border-neutral-900 hover:bg-neutral-100 dark:hover:bg-neutral-800"
+                >
+                  <Github className="h-3.5 w-3.5 shrink-0" />
+                  <span className="truncate">GitHub</span>
+                </a>
+                <a
+                  href={links.instagram}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex items-center gap-2 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-neutral-50 dark:bg-neutral-800/60 px-3 py-1.5 text-xs font-semibold text-neutral-900 dark:text-white transition hover:border-neutral-900 hover:bg-neutral-100 dark:hover:bg-neutral-800"
+                >
+                  <Instagram className="h-3.5 w-3.5 shrink-0 text-[#E4405F]" />
+                  <span className="truncate">Instagram</span>
+                </a>
+                <a
+                  href={links.tiktok}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex items-center gap-2 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-neutral-50 dark:bg-neutral-800/60 px-3 py-1.5 text-xs font-semibold text-neutral-900 dark:text-white transition hover:border-neutral-900 hover:bg-neutral-100 dark:hover:bg-neutral-800"
+                >
+                  <svg className="h-3.5 w-3.5 shrink-0 fill-current" viewBox="0 0 24 24">
+                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.29 0 .58.04.85.12V9.32a6.34 6.34 0 0 0-.85-.06A6.34 6.34 0 0 0 3.15 15.6a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V7.93a8.16 8.16 0 0 0 4.81 1.56V6.04a4.85 4.85 0 0 1-1.05-.25v.9z"/>
+                  </svg>
+                  <span className="truncate">TikTok</span>
                 </a>
               </div>
 
@@ -2252,7 +2482,7 @@ export default function Home() {
                   <textarea
                     value={form.message}
                     onChange={(e) => setForm((v) => ({ ...v, message: e.target.value }))}
-                    rows={2.5}
+                    rows={3}
                     className="w-full resize-y rounded-md border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-800 px-2.5 py-1.5 text-xs text-neutral-950 dark:text-white placeholder:text-neutral-400 focus:border-neutral-950 dark:focus:border-white focus:outline-none focus:ring-1 focus:ring-neutral-950"
                     placeholder={t.contact.formMessagePlaceholder}
                   />

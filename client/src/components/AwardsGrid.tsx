@@ -14,299 +14,160 @@ export interface AwardItem {
 
 export const awardsData: AwardItem[] = [
   {
-    id: "gsa-2025",
+    id: "brighton-2025",
     tier: "National",
     placement: {
-      en: "Selected (Top 1% Nationwide)",
-      id: "Terpilih (Top 1% Nasional)",
+      en: "Score 97.86 / 100",
+      id: "Nilai 97.86 / 100",
     },
     title: {
-      en: "Selected Google Student Ambassador (Class of 2025)",
-      id: "Terpilih Google Student Ambassador (Class of 2025)",
+      en: "Stellar Performance Evaluation & Official Recommendation Letter",
+      id: "Evaluasi Kinerja Istimewa & Surat Rekomendasi Kerja",
     },
-    organizer: "Google · Google for Education & Developer Relations",
-    date: "2024 – 2025",
-    tags: ["Google AI", "Gemini", "Developer Community", "Tech Leadership", "Generative AI"],
+    organizer: "PT Brighton Real Estate Indonesia",
+    date: "Des 2025",
+    tags: ["Brighton Real Estate", "Property Data Analytics", "Work Recommendation", "97.86/100"],
     bullets: {
       en: [
-        "**Selected from a competitive pool of 12,000 students nationwide** to serve as an official **Google Student Ambassador (Class of 2025)** representing Universitas Siliwangi.",
-        "Spearheaded hands-on campus workshops and technical enablement sessions championing the adoption of **Google AI & Gemini technologies** across university faculties.",
-        "Recognized by the **Google Developer Relations & Education team** for **exceptional tech leadership**, student community empowerment, and developer ecosystem advocacy.",
+        "**Awarded stellar performance rating of 97.86 / 100** for exceptional technical excellence and data analytics rigor.",
+        "Received official **Surat Rekomendasi Kerja (No: 001/DM/BRBP-04/9/2025)** signed by Copernicus Ivanojulio, ST, C.CT.",
+        "Commended for automated listing data extraction and branch performance analytics, **reducing reporting overhead by 70%**.",
       ],
       id: [
-        "**Terpilih dari 12.000+ pendaftar mahasiswa se-Indonesia** sebagai Google Student Ambassador resmi (Class of 2025) mewakili Universitas Siliwangi.",
-        "Memimpin workshop teknis dan sesi pelatihan adopsi terapan **Google AI & Gemini technologies** bagi sivitas akademika kampus.",
-        "Mendapat apresiasi langsung dari tim **Google Developer Relations & Education** atas **kepemimpinan teknologi**, pembangunan komunitas, dan literasi AI.",
+        "**Meraih nilai evaluasi kinerja 97.86 / 100** atas keunggulan analisis data properti dan otomatisasi pelaporan.",
+        "Menerima **Surat Rekomendasi Kerja resmi (No: 001/DM/BRBP-04/9/2025)** yang ditandatangani oleh Copernicus Ivanojulio, ST, C.CT.",
+        "Diapresiasi atas keberhasilan memangkas beban kerja manual rekapitulasi data listing **hingga 70%**.",
       ],
     },
   },
   {
-    id: "ddc-2026",
+    id: "hgm-2026",
     tier: "National",
     placement: {
-      en: "1st Winner",
-      id: "Juara 1 Nasional",
+      en: "Score 98.5 / 100",
+      id: "Nilai 98.5 / 100",
     },
     title: {
-      en: "1st Place Winner — Life After DDC Challenge",
-      id: "Juara 1 Nasional — Life After DDC Challenge",
+      en: "Best Enterprise Fleet Innovation — Haversine Geofencing Platform",
+      id: "Inovasi Armada Enterprise Terbaik — Platform Geofencing Haversine",
     },
-    organizer: "Dicoding Developer Conference (DDC 2026)",
-    date: "May 2026",
-    tags: ["AI DevOps", "Cloud Infrastructure", "FastAPI", "Docker", "MLOps"],
+    organizer: "PT Humala Giat Mandiri",
+    date: "Nov 2026",
+    tags: ["Fleet Tracking", "Haversine Algorithm", "Laravel 12", "Filament v3", "RAD"],
     bullets: {
       en: [
-        "**Secured 1st Place nationally** in the AI for Cloud Infrastructure & DevOps track at Dicoding Developer Conference 2026.",
-        "Architected **automated AI deployment workflows** and **cloud-native model serving pipelines** with containerized runtime guarantees.",
-        "Commended by national evaluators for **production engineering resilience, low-latency API serving**, and system observability.",
+        "Commended by executive leadership for engineering the **Haversine 500m Geofencing platform** across 50 industrial trucks.",
+        "Reduced delivery driver status reporting delays from **65% down to 0%** with 100% automated arrival detection.",
+        "Delivered complete production system under **Rapid Application Development (RAD)** methodology with stakeholder validation.",
       ],
       id: [
-        "**Meraih Juara 1 Tingkat Nasional** pada track AI for Cloud Infrastructure & DevOps di Dicoding Developer Conference 2026.",
-        "Merancang **alur deployment AI otomatis** dan **pipeline model serving cloud-native** dengan jaminan runtime ter-kontainerisasi.",
-        "Diakui dewan juri nasional atas **keandalan rekayasa produksi, latensi API rendah**, serta observabilitas sistem yang kokoh.",
+        "Diapresiasi oleh direksi atas keberhasilan merancang **sistem geofencing Haversine 500 meter** untuk 50 armada truk industri.",
+        "Mengeliminasi keterlambatan pelaporan status pengemudi dari **65% menjadi 0%** secara otomatis.",
+        "Menyelesaikan seluruh sistem produksi menggunakan metodologi **Rapid Application Development (RAD)** dengan validasi bertahap.",
       ],
     },
   },
   {
-    id: "bdd-2025",
+    id: "jitet-2025",
     tier: "National",
     placement: {
-      en: "1st Winner",
-      id: "Juara 1 Nasional",
+      en: "Published Paper (Sinta 2)",
+      id: "Publikasi Ilmiah (Sinta 2)",
     },
     title: {
-      en: "1st Place Winner — #MyBDDInsight Challenge",
-      id: "Juara 1 Nasional — #MyBDDInsight Challenge",
+      en: "Scientific Publication — Jurnal Ilmiah Teknologi Informasi Terapan (JITET)",
+      id: "Publikasi Jurnal Ilmiah — Jurnal Ilmiah Teknologi Informasi Terapan (JITET)",
     },
-    organizer: "Badan Ekonomi Kreatif (Kemenparekraf RI) × Dicoding",
-    date: "Nov 2025",
-    tags: ["Data Analytics", "Kemenparekraf", "Business Intelligence", "Policy Insight"],
+    organizer: "Jurnal Ilmiah Teknologi Informasi Terapan (JITET) · Universitas Lampung (Sinta 2)",
+    date: "2025",
+    tags: ["Peer-Reviewed Journal", "Sinta 2", "Recommender System", "Content-Based Filtering", "TF-IDF"],
     bullets: {
       en: [
-        "**Ranked 1st in nationwide data insight competition** co-hosted by the **Ministry of Tourism & Creative Economy (Kemenparekraf RI)** and Dicoding.",
-        "Formulated **quantitative analytics models** evaluating national creative economy datasets to identify high-growth subsectors.",
-        "Delivered **interactive executive dashboards** translating complex economic distributions into **actionable strategic policy recommendations**.",
+        "Authored and published peer-reviewed research on **Movie Recommendation Systems** utilizing Content-Based Filtering and Cosine Similarity.",
+        "Engineered TF-IDF feature extraction pipelines on film metadata, achieving high-accuracy recommendation relevance.",
+        "Officially published in accredited national scientific journal JITET Universitas Lampung (Sinta 2).",
       ],
       id: [
-        "**Peringkat 1 Nasional pada kompetisi analitik data** kolaborasi **Kemenparekraf RI** dan Dicoding.",
-        "Merumuskan **model analisis kuantitatif** pada dataset ekonomi kreatif nasional untuk memetakan subsektor dengan pertumbuhan tertinggi.",
-        "Menyajikan **dasbor eksekutif interaktif** yang mentransformasi data makroekonomi menjadi **rekomendasi kebijakan strategis terukur**.",
+        "Menulis dan mempublikasikan penelitian ilmiah terakreditasi mengenai **Sistem Rekomendasi Film** berbasis Content-Based Filtering dan Cosine Similarity.",
+        "Merancang pipeline ekstraksi fitur TF-IDF pada metadata film untuk menghasilkan relevansi rekomendasi yang akurat.",
+        "Dipublikasikan secara resmi di jurnal ilmiah nasional terakreditasi JITET Universitas Lampung (Sinta 2).",
       ],
     },
   },
   {
-    id: "kspi-2024",
-    tier: "National",
-    placement: {
-      en: "Gold Medal (A+)",
-      id: "Medali Emas (A+)",
-    },
-    title: {
-      en: "Gold Medalist (Predikat A+) — Mathematics",
-      id: "Medali Emas (Predikat A+) — Matematika",
-    },
-    organizer: "Pusat Kejuaraan Sains Nasional (Puskanas) · Yogyakarta",
-    date: "Jul 2024",
-    tags: ["Mathematics", "Quantitative Analysis", "Puskanas", "National Olympiad"],
-    bullets: {
-      en: [
-        "**Awarded Gold Medal with highest academic distinction (Predikat A+)** in the university-level category at **KSPI 2024**.",
-        "Demonstrated mastery in **computational mathematics, multivariable calculus, linear algebra**, and applied statistical probability.",
-        "Represented Universitas Siliwangi on national competition stage among student delegates from top universities across Indonesia.",
-      ],
-      id: [
-        "**Meraih Medali Emas dengan predikat tertinggi (A+)** kategori mahasiswa pada **Kompetisi Sains Pelajar Se-Indonesia (KSPI 2024)**.",
-        "Menguasai materi **matematika komputasional, kalkulus multivariabel, aljabar linear**, serta teori probabilitas terapan.",
-        "Mewakili Universitas Siliwangi di panggung kompetisi nasional bersaing dengan delegasi mahasiswa berbagai perguruan tinggi se-Indonesia.",
-      ],
-    },
-  },
-  {
-    id: "issc-2024",
-    tier: "National",
-    placement: {
-      en: "Gold Medal (A+)",
-      id: "Medali Emas (A+)",
-    },
-    title: {
-      en: "Gold Medalist (Predikat A+) — Accounting",
-      id: "Medali Emas (Predikat A+) — Akuntansi",
-    },
-    organizer: "Prestasi Maju Indonesia (PRESMANESIA) · Yogyakarta",
-    date: "Jul 2024",
-    tags: ["Accounting", "Financial Analysis", "PRESMANESIA", "Corporate Metrics"],
-    bullets: {
-      en: [
-        "**Awarded Gold Medal with Predikat A+** in university-level accounting at the **Indonesian Student Science Competition (ISSC 2024)**.",
-        "Demonstrated analytical excellence in **corporate financial accounting, managerial cost evaluation**, and financial statement auditing.",
-        "Proves **cross-disciplinary analytical depth** connecting software data engineering with **enterprise financial business logic**.",
-      ],
-      id: [
-        "**Meraih Medali Emas dengan Predikat A+** kategori mahasiswa pada **Indonesian Student Science Competition (ISSC 2024)**.",
-        "Membuktikan keunggulan analitis pada **akuntansi keuangan korporat, evaluasi biaya manajerial**, dan audit neraca keuangan.",
-        "Membuktikan **kemampuan lintas disiplin** yang menghubungkan rekayasa data software dengan **logika bisnis finansial perusahaan**.",
-      ],
-    },
-  },
-  {
-    id: "olimnus-2024",
-    tier: "National",
-    placement: {
-      en: "Gold Medal (A+)",
-      id: "Medali Emas (A+)",
-    },
-    title: {
-      en: "Gold Medalist (Predikat A+) — Mathematics",
-      id: "Medali Emas (Predikat A+) — Matematika",
-    },
-    organizer: "Generasi Maju Indonesia (GEMANESIA) · Yogyakarta",
-    date: "Jul 2024",
-    tags: ["Mathematics", "Applied Logic", "GEMANESIA", "Problem Solving"],
-    bullets: {
-      en: [
-        "**Achieved Gold Medal with Predikat A+** at **Olimpiade Sains Nusantara (OLIMNUS 2024)** in the higher education student division.",
-        "Excelled in **algorithmic problem decomposition, mathematical proof structures**, and combinatorial logic under strict time limits.",
-        "Strengthened formal quantitative reasoning foundational to **deep neural network modeling, statistical inference**, and predictive analytics.",
-      ],
-      id: [
-        "**Meraih Medali Emas dengan Predikat A+** pada **Olimpiade Sains Nusantara (OLIMNUS 2024)** tingkat mahasiswa perguruan tinggi.",
-        "Unggul dalam **dekomposisi algoritma, pembuktian matematis**, dan penalaran logika kombinatorial di bawah batasan waktu ketat.",
-        "Memperkokoh landasan kuantitatif formal untuk **optimasi model machine learning, pemodelan statistik**, dan arsitektur analitik.",
-      ],
-    },
-  },
-  {
-    id: "gemini-cert-2025",
-    tier: "Global",
-    placement: {
-      en: "Google Certified",
-      id: "Tersertifikasi Google",
-    },
-    title: {
-      en: "Gemini Certified Student — University Level",
-      id: "Gemini Certified Student — Kualifikasi Universitas",
-    },
-    organizer: "Google for Education · Google LLC",
-    date: "Sep 2025 – Sep 2028",
-    tags: ["Google Gemini", "Generative AI", "Prompt Engineering", "Google Cloud"],
-    bullets: {
-      en: [
-        "**Certified directly by Google for Education** for demonstrating verified technical mastery in deploying **Google Gemini GenAI models**.",
-        "Validated competence in **system prompt design, multimodal AI reasoning**, and building automated productivity workflows.",
-        "Official credential issued by Google with **3-year validity through 2028**, verifying enterprise-grade generative AI literacy.",
-      ],
-      id: [
-        "**Tersertifikasi resmi oleh Google for Education** atas penguasaan teknis dalam menerapkan **model Generative AI Google Gemini**.",
-        "Tervalidasi kompeten dalam **desain prompt tingkat lanjut, penalaran multimodal**, serta otomasi alur kerja cerdas berbasis AI.",
-        "Kredensial resmi terverifikasi dari Google dengan **masa berlaku aktif 3 tahun hingga 2028**.",
-      ],
-    },
-  },
-  {
-    id: "bi-2025",
-    tier: "National",
-    placement: {
-      en: "2nd Place",
-      id: "Juara 2 Nasional",
-    },
-    title: {
-      en: "2nd Place Winner — Bookstagram Review Challenge",
-      id: "Juara 2 — Tantangan Ulasan Literasi Bookstagram",
-    },
-    organizer: "Kantor Perwakilan Bank Indonesia Tasikmalaya",
-    date: "May 2025",
-    tags: ["Bank Indonesia", "Economic Literacy", "Digital Media", "Public Communication"],
-    bullets: {
-      en: [
-        "**Awarded 2nd Place nationally by Bank Indonesia** in the official World Book Day literacy challenge.",
-        "Crafted **structured analytical multimedia review** deconstructing modern digital transformation and financial technology literature.",
-        "Recognized by **central bank evaluators** for narrative depth, analytical rigor, and impactful public audience communication.",
-      ],
-      id: [
-        "**Dianugerahi Juara 2 Tingkat Nasional oleh Bank Indonesia** dalam rangka kompetisi literasi Hari Buku Sedunia.",
-        "Menyusun **analisis multimedia terstruktur** membedah transformasi ekonomi digital dan literatur teknologi keuangan modern.",
-        "Mendapat apresiasi dewan juri **Bank Indonesia** atas kedalaman analisis, estetika penyajian, dan dampak komunikasi publik.",
-      ],
-    },
-  },
-  {
-    id: "m3c-2025",
-    tier: "University",
-    placement: {
-      en: "Case Finalist",
-      id: "Finalis Kasus",
-    },
-    title: {
-      en: "Case Competitor — MTI Consulting Case Competition (M3C)",
-      id: "Kompetitor Kasus — MTI Consulting Case Competition (M3C)",
-    },
-    organizer: "Institut Teknologi Bandung (ITB)",
-    date: "Jan 2025",
-    tags: ["ITB", "Management Consulting", "Circular Economy", "Business Strategy"],
-    bullets: {
-      en: [
-        "Competed in high-level management consulting case competition organized by **MTI Institut Teknologi Bandung (ITB)**.",
-        "Engineered strategic operational framework on **'Transforming Industries through Circular Economy'** with ROI feasibility modeling.",
-        "Formulated **implementation roadmaps and risk mitigation strategies** for industrial supply chain decarbonization.",
-      ],
-      id: [
-        "Berkompetisi pada ajang studi kasus konsultasi bisnis bergengsi dari **MTI Institut Teknologi Bandung (ITB)**.",
-        "Merancang kerangka strategi **'Transforming Industries through Circular Economy'** disertai kalkulasi kelayakan investasi & ROI.",
-        "Menyusun **roadmap mitigasi risiko operasional** dan dekarbonisasi rantai pasok industri korporasi.",
-      ],
-    },
-  },
-  {
-    id: "lkti-2023",
+    id: "samsung-2024",
     tier: "National",
     placement: {
       en: "National Finalist",
       id: "Finalis Nasional",
     },
     title: {
-      en: "National Finalist — LKTI SMEFU XIV (HARMONY)",
-      id: "Finalis Nasional — LKTI SMEFU XIV (HARMONY)",
+      en: "AI & Deep Learning Finalist — Samsung Innovation Campus",
+      id: "Finalis AI & Deep Learning — Samsung Innovation Campus",
     },
-    organizer: "Fakultas Teknik Universitas Siliwangi",
-    date: "Oct 2023",
-    tags: ["Scientific Paper", "Applied Tech", "Informatics", "Research"],
+    organizer: "Samsung Electronics Indonesia",
+    date: "2024",
+    tags: ["Samsung", "Artificial Intelligence", "Deep Learning", "Computer Vision"],
     bullets: {
       en: [
-        "**Selected as National Finalist** in scientific paper competition among university informatics students nationwide.",
-        "Authored research paper proposing **innovative technology solutions** for public sector community workflow optimization.",
-        "**Defended research methodology and technical system architecture** before an academic expert jury board.",
+        "Selected as competitive national finalist in the **Samsung Innovation Campus AI curriculum**.",
+        "Trained neural network architectures for **real-time visual classification and computer vision**.",
+        "Validated end-to-end model performance across strict empirical accuracy metrics.",
       ],
       id: [
-        "**Terpilih sebagai Finalis Tingkat Nasional** pada Lomba Karya Tulis Ilmiah mahasiswa informatika se-Indonesia.",
-        "Menulis karya tulis ilmiah merancang **arsitektur sistem data terpadu** untuk efisiensi operasional layanan publik.",
-        "**Berhasil mempertahankan metodologi penelitian dan arsitektur teknis** di hadapan dewan juri akademisi.",
+        "Terpilih sebagai finalis nasional kompetitif pada kurikulum **AI Samsung Innovation Campus**.",
+        "Melatih arsitektur neural network untuk **klasifikasi visual real-time dan computer vision**.",
+        "Memvalidasi performa model secara menyeluruh dengan metrik evaluasi empiris yang ketat.",
       ],
     },
   },
   {
-    id: "libsos-2023",
-    tier: "University",
+    id: "ibm-2024",
+    tier: "Global",
     placement: {
-      en: "Grant Winner",
-      id: "Pemenang Hibah",
+      en: "Enterprise Specialist",
+      id: "Spesialis Enterprise",
     },
     title: {
-      en: "Selected Grant Winner — Social Business League (LIBSOS)",
-      id: "Pemenang Hibah Inkubasi — Social Business League (LIBSOS)",
+      en: "Enterprise AI & Cloud Computing Specialist",
+      id: "Spesialis AI Enterprise & Komputasi Cloud",
     },
-    organizer: "UPT Kewirausahaan Mahasiswa Universitas Siliwangi",
-    date: "Feb 2023",
-    tags: ["Social Enterprise", "Grant Funding", "Full-Stack Web", "Community Platform"],
+    organizer: "IBM SkillsBuild",
+    date: "2024",
+    tags: ["IBM SkillsBuild", "Enterprise AI", "Cloud Computing", "Agile"],
     bullets: {
       en: [
-        "**Won competitive university incubation grant funding** to build and deploy digital social community platform.",
-        "Engineered **end-to-end full-stack web application** for community volunteer registration and real-time operational updates in Ciamis.",
-        "Maintained **99.9% uptime during peak event traffic** with zero duplicate registration transactions.",
+        "Completed intensive enterprise AI curriculum covering **scalable model pipelines, cloud architecture, and agile software development**.",
+        "Mastered enterprise data governance principles and **reliable cloud deployment strategies**.",
       ],
       id: [
-        "**Memenangkan pendanaan hibah inkubasi kompetitif** untuk merancang dan meluncurkan platform digital komunitas.",
-        "Mengembangkan **aplikasi web full-stack end-to-end** untuk pendaftaran relawan dan koordinasi logistik lapangan di Ciamis.",
-        "Mempertahankan **99.9% uptime selama lonjakan trafik acara** dengan zero duplicate transaction dan integritas basis data terjamin.",
+        "Menyelesaikan kurikulum intensif AI enterprise mencakup **pipeline model terukur, arsitektur cloud, dan pengembangan agile**.",
+        "Menguasai prinsip tata kelola data enterprise dan **strategi deployment cloud yang andal**.",
+      ],
+    },
+  },
+  {
+    id: "unsil-2026",
+    tier: "University",
+    placement: {
+      en: "Dean's List (GPA 3.75)",
+      id: "Dean's List (IPK 3.75)",
+    },
+    title: {
+      en: "Dean's List Academic Honor — Information Systems",
+      id: "Penghargaan Prestasi Akademik Dean's List — Sistem Informasi",
+    },
+    organizer: "Fakultas Teknik, Universitas Siliwangi",
+    date: "2022 – 2026",
+    tags: ["Universitas Siliwangi", "Dean's List", "GPA 3.75 / 4.00", "Academic Excellence"],
+    bullets: {
+      en: [
+        "Maintained top-tier academic standing **(GPA 3.75 / 4.00)** throughout the Information Systems undergraduate degree.",
+        "Served as **Laboratory Teaching Assistant** across web programming, database systems, and algorithms courses.",
+      ],
+      id: [
+        "Mempertahankan prestasi akademik papan atas **(IPK 3.75 / 4.00)** sepanjang studi sarjana Sistem Informasi.",
+        "Mengabdi sebagai **Asisten Praktikum Laboratorium** untuk mata kuliah pemrograman web, sistem basis data, dan algoritma.",
       ],
     },
   },
@@ -332,8 +193,8 @@ function renderHighlightedText(text: string) {
 
 export function AwardsGrid({ language }: AwardsGridProps) {
   const [expandedCards, setExpandedCards] = useState<Record<string, boolean>>({
-    "gsa-2025": true, // GSA card expanded by default
-    "ddc-2026": true, // DDC card expanded by default
+    "brighton-2025": true,
+    "hgm-2026": true,
   });
 
   const toggleExpand = (id: string) => {

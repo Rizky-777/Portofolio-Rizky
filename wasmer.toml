@@ -1,0 +1,12 @@
+[package]
+name = "rizky-maulana-harahap-portfolio"
+version = "1.0.0"
+description = "Signal Ledger Portfolio of Rizky Maulana Harahap — AI Engineer & Full-Stack Developer"
+
+[[fs]]
+mount = "/public"
+host = "dist/public"
+
+[site]
+fs = "/public"
+error_page = "index.html"

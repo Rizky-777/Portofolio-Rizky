@@ -18,8 +18,12 @@ async function startServer() {
 
   app.use(express.static(staticPath));
 
-  // Handle client-side routing - serve index.html for all routes
-  app.get("*", (_req, res) => {
+  // Handle client-side routing - serve index.html for routes without asset extensions
+  app.get("*", (req, res) => {
+    const ext = path.extname(req.path).toLowerCase();
+    if (ext && ext !== ".html") {
+      return res.status(404).send("Not found");
+    }
     res.sendFile(path.join(staticPath, "index.html"));
   });
 

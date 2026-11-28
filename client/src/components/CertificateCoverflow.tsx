@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ArrowUpRight, ChevronLeft, ChevronRight } from "lucide-react";
+import { TechIcon } from "./TechIcon";
 
 export interface CoverflowCertificate {
   readonly name: string;
@@ -242,6 +243,41 @@ export function CertificateCoverflow({
         >
           <ChevronRight className="h-5 w-5" />
         </button>
+      </div>
+
+      {/* Credly Verified Badge Wallet Banner */}
+      <div className="mt-8 mx-auto max-w-4xl rounded-2xl border border-neutral-300 dark:border-neutral-800 bg-white dark:bg-neutral-900 p-4 sm:p-5 shadow-xs flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="flex items-center gap-3.5 text-left w-full sm:w-auto">
+          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#FF6B00] text-white font-black text-xl shadow-xs">
+            <TechIcon name="credly" className="h-6 w-6 text-white" />
+          </div>
+          <div>
+            <h4 className="display-type text-sm sm:text-base font-bold text-neutral-950 dark:text-white leading-snug">
+              Credly Verified Badge Wallet
+            </h4>
+            <p className="mono-type text-[0.68rem] sm:text-xs text-neutral-500 dark:text-neutral-400">
+              18 Verified Badges · Google Cloud, AWS, IBM &amp; Microsoft
+            </p>
+          </div>
+        </div>
+        <div className="flex flex-wrap items-center gap-2.5 w-full sm:w-auto">
+          <a
+            href="https://www.credly.com/badges/d1703236-4bb4-4ade-9f00-65956fc1c3d6/public_url"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex flex-1 sm:flex-initial items-center justify-center gap-1.5 rounded-full border border-neutral-300 dark:border-neutral-700 bg-neutral-100 dark:bg-neutral-800 px-4 py-2.5 text-xs sm:text-sm font-semibold text-neutral-900 dark:text-neutral-100 shadow-2xs hover:bg-neutral-200 dark:hover:bg-neutral-700 transition active:scale-95"
+          >
+            Public Badge <ArrowUpRight className="h-3.5 w-3.5" />
+          </a>
+          <a
+            href="https://www.credly.com/users/rizky-maulana-harahap"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex flex-1 sm:flex-initial items-center justify-center gap-2 rounded-full bg-neutral-950 dark:bg-white px-5 py-2.5 text-xs sm:text-sm font-bold text-white dark:text-neutral-950 shadow-xs hover:bg-neutral-800 dark:hover:bg-neutral-200 transition active:scale-95"
+          >
+            View All 18 Badges on Credly <ArrowUpRight className="h-4 w-4" />
+          </a>
+        </div>
       </div>
     </div>
   );

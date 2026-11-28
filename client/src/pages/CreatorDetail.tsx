@@ -23,7 +23,7 @@ import {
 export default function CreatorDetail() {
   const [, paramsCreator] = useRoute("/creator/:slug");
   const [, paramsContent] = useRoute("/content/:slug");
-  const slug = paramsCreator?.slug ?? paramsContent?.slug ?? "videotto";
+  const slug = paramsCreator?.slug ?? paramsContent?.slug ?? "fleet-telemetry";
 
   const brand: CreatorBrand =
     creatorBrands.find((b) => b.slug === slug) ?? creatorBrands[0];
@@ -34,7 +34,7 @@ export default function CreatorDetail() {
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" as ScrollBehavior });
-    document.title = `${brand.shortName} — Campaign Case Study | Fauzi Noorsyabani`;
+    document.title = `${brand.shortName} — Showcase | Rizky Maulana Harahap`;
     setContentFilter("All");
   }, [brand.shortName, slug]);
 
@@ -452,7 +452,7 @@ export default function CreatorDetail() {
         {/* Footer */}
         <footer className="mx-auto mt-20 max-w-[600px] border-t border-[#0a0a0a]/6 px-5 pt-6 text-[13px] text-[#0A0A0A]/65 tabular-nums sm:px-0">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span>© 2026 Fauzi Noorsyabani · @fauzi.noorsyabani</span>
+            <span>© 2026 Rizky Maulana Harahap</span>
             <Link
               href="/creator"
               className="underline decoration-[#0A0A0A]/30 underline-offset-[3px] hover:text-[#0A0A0A]"

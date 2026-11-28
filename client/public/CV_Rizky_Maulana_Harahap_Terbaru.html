@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>CV — Rizky Maulana Harahap</title>
+<style>
+  @page {
+    size: A4;
+    margin: 5.5mm 8mm 5.5mm 8mm;
+  }
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    font-family: 'Arial', 'Helvetica Neue', Helvetica, sans-serif;
+    color: #111111;
+    background: #ffffff;
+    font-size: 8.3pt;
+    line-height: 1.18;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    width: 100%;
+    max-width: 194mm;
+    margin: 0 auto;
+    background: #fff;
+  }
+
+  /* Header */
+  .header {
+    text-align: center;
+    margin-bottom: 2px;
+  }
+  .name {
+    font-size: 15pt;
+    font-weight: bold;
+    letter-spacing: 1.2px;
+    color: #000000;
+    margin-bottom: 1px;
+    text-transform: uppercase;
+  }
+  .title {
+    font-size: 8.6pt;
+    font-weight: bold;
+    letter-spacing: 0.6px;
+    color: #1a1a1a;
+    margin-bottom: 1.5px;
+  }
+  .contact-line {
+    font-size: 8.0pt;
+    color: #222222;
+    margin-bottom: 1px;
+  }
+  .links-line {
+    font-size: 7.9pt;
+    color: #222222;
+  }
+  .header-divider {
+    border-bottom: 1.2px solid #000000;
+    margin-top: 2.5px;
+    margin-bottom: 2.5px;
+  }
+
+  /* Section */
+  .section-title {
+    font-size: 8.8pt;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    color: #000000;
+    text-transform: uppercase;
+    margin-top: 2.5px;
+    margin-bottom: 0.5px;
+  }
+  .section-divider {
+    border-bottom: 0.8px solid #333333;
+    margin-bottom: 2px;
+  }
+
+  /* Summary */
+  .summary-text {
+    font-size: 8.0pt;
+    line-height: 1.17;
+    text-align: justify;
+    text-justify: inter-word;
+    color: #111111;
+    margin-bottom: 2.5px;
+  }
+
+  /* Entry */
+  .entry {
+    margin-bottom: 2px;
+  }
+  .entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 8.2pt;
+    margin-bottom: 0.5px;
+  }
+  .entry-header .org {
+    font-weight: bold;
+  }
+  .entry-header .date-loc {
+    font-style: italic;
+    font-size: 8.0pt;
+    text-align: right;
+  }
+  .entry-role {
+    font-size: 8.1pt;
+    font-weight: bold;
+    font-style: italic;
+    margin-bottom: 0.5px;
+  }
+
+  /* Bullet lists */
+  ul.bullets {
+    margin: 0;
+    padding-left: 12px;
+    list-style-type: disc;
+  }
+  ul.bullets li {
+    font-size: 8.0pt;
+    line-height: 1.16;
+    margin-bottom: 1px;
+    text-align: justify;
+    text-justify: inter-word;
+  }
+
+  /* 2-Column Grid for Prestasi & Sertifikasi */
+  .two-col-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 12px;
+    row-gap: 1.5px;
+    margin-bottom: 2px;
+  }
+  .grid-item {
+    font-size: 7.9pt;
+    line-height: 1.15;
+    text-align: justify;
+    text-justify: inter-word;
+  }
+
+  /* Skills blocks */
+  .skill-block {
+    font-size: 7.9pt;
+    line-height: 1.16;
+    margin-bottom: 1.5px;
+    text-align: justify;
+    text-justify: inter-word;
+  }
+  .skill-block b {
+    font-weight: bold;
+  }
+
+  /* Page break */
+  .page-break {
+    page-break-before: always;
+    break-before: page;
+  }
+</style>
+</head>
+<body>
+
+<!-- ==================== HALAMAN 1 ==================== -->
+<div class="page">
+  <div class="header">
+    <div class="name">RIZKY MAULANA HARAHAP</div>
+    <div class="title">AI & MACHINE LEARNING DEVELOPER • FULL-STACK SOFTWARE ENGINEER</div>
+    <div class="contact-line">Kabupaten Bekasi, Jawa Barat, Indonesia • +62 895-1985-1142 • 227007098@student.unsil.ac.id</div>
+    <div class="links-line">linkedin.com/in/rizky-maulana-harahap-6198342a0 • github.com/Rizky-777 • credly.com/users/rizky-maulana-harahap • rizkymh.my.id</div>
+  </div>
+  <div class="header-divider"></div>
+
+  <!-- RINGKASAN PROFESIONAL -->
+  <div class="section-title">RINGKASAN PROFESIONAL</div>
+  <div class="section-divider"></div>
+  <div class="summary-text">
+    Mahasiswa S1 Sistem Informasi dari <b>Universitas Siliwangi (IPK 3.75 / 4.00)</b> dengan keahlian mendalam pada <b>Artificial Intelligence Engineering, Machine Learning, Deep Learning, dan Rekayasa Perangkat Lunak Full-Stack</b>. Terbiasa menerapkan metodologi pengembangan modern seperti <b>Agile, Scrum, dan Rapid Application Development (RAD)</b> serta standar <b>SDLC/STLC dan Software Quality Assurance (QA)</b> untuk membangun solusi teknologi yang andal, teruji, dan siap produksi. Berpengalaman langsung memimpin perancangan sistem produksi—mulai dari <b>Rancang Bangun Fleet Monitoring System dengan Algoritma Haversine & Geofencing otomatis di PT Humala Giat Mandiri (Skripsi S1)</b> menggunakan metode <b>RAD</b>, perancangan model <b>Deep Learning Computer Vision (akurasi >96%)</b> dan <b>MLOps pipeline terintegrasi</b> bersama <b>IBM SkillsBuild</b>, publikasi riset ilmiah sistem rekomendasi berbasis <i>Content-Based Filtering</i> (Cosine Similarity & TF-IDF) pada <b>Jurnal Ilmiah JITET Universitas Lampung</b>, pengembangan model <b>NLP YouTube Sentiment Analysis (akurasi 93.78%)</b>, sistem <b>Credit Scoring & MLOps Pipeline</b> bersama <b>Dicoding Indonesia</b>, hingga audit penetrasi siber dan sistem administrasi (Proxmox VE & Cisco). Memiliki predikat kinerja istimewa (<b>Nilai 97.86 / 100</b> serta Surat Rekomendasi Kerja resmi dari <b>Brighton Real Estate</b>) yang didukung kemampuan <i>analytical thinking</i>, <i>problem solving</i>, kepemimpinan tim, dan integritas tinggi.
+  </div>
+
+  <!-- PENGALAMAN REKAYASA & KERJA PROFESIONAL -->
+  <div class="section-title">PENGALAMAN REKAYASA & KERJA PROFESIONAL</div>
+  <div class="section-divider"></div>
+
+  <!-- Exp 1: HGM Logistic (Skripsi) -->
+  <div class="entry">
+    <div class="entry-header">
+      <span class="org">PT Humala Giat Mandiri (Angkutan Darat & Distribusi Logistik Industri)</span>
+      <span class="date-loc">Mei 2026 – Nov 2026 | Bekasi, Jawa Barat</span>
+    </div>
+    <div class="entry-role">Software Engineer & Lead System Developer (Skripsi Riset Industri S1)</div>
+    <ul class="bullets">
+      <li>Merancang dan membangun <b>Fleet Monitoring System</b> berbasis web secara <i>end-to-end</i> menggunakan <b>Laravel 12, Filament v3, dan MySQL</b> untuk pemantauan <i>real-time</i> 10–15 unit armada truk harian PT Humala Giat Mandiri.</li>
+      <li>Mengimplementasikan <b>Algoritma Haversine</b> untuk deteksi batas virtual <b>geofencing otomatis (radius 500 meter)</b> pada area tujuan klien, memangkas tingkat keterlambatan pelaporan supir dari <b>40%–65% menjadi 0%</b> tanpa intervensi manual.</li>
+      <li>Mengintegrasikan pelacakan koordinat GPS via <b>HTML5 Geolocation API</b>, visualisasi rute interaktif dengan <b>Leaflet Maps</b>, serta otomatisasi arsip surat jalan dan bukti muat visual digital berbasis dokumen PDF.</li>
+      <li>Menyelesaikan perancangan dan pengujian sistem pada cakupan 50 unit armada dengan metodologi <b>Rapid Application Development (RAD)</b> hingga serah terima sistem kepada manajemen operasional perusahaan (Evaluasi 98.5 / 100).</li>
+    </ul>
+  </div>
+
+  <!-- Exp 2: Pijak x IBM SkillsBuild -->
+  <div class="entry">
+    <div class="entry-header">
+      <span class="org">Pijak × IBM SkillsBuild (Career Preparation Program PJK-GM041)</span>
+      <span class="date-loc">Feb 2026 – Jul 2026 | Jakarta Selatan / Remote</span>
+    </div>
+    <div class="entry-role">AI Engineering Cohort & Lead MLOps Engineer</div>
+    <ul class="bullets">
+      <li>Menyelesaikan <b>900+ jam pelatihan terstruktur</b> bidang Machine Learning, Deep Learning, Computer Vision, Natural Language Processing (NLP), dan otomatisasi <i>pipeline</i> MLOps berstandar industri.</li>
+      <li>Melatih model Deep Learning klasifikasi visual dengan dataset berskala besar (3.000 citra) mencapai <b>akurasi >96%</b>, serta membangun modul NLP analisis sentimen multibahasa (LinearSVC & TF-IDF) dengan <b>akurasi 93.78%</b>.</li>
+      <li>Mengembangkan dan mengotomatisasi arsitektur <b>MLOps siklus penuh</b> menggunakan <b>MLflow Autolog</b> untuk <i>experiment tracking</i>, CI/CD <b>GitHub Actions & GitLab CI</b>, serta pemantauan metrik <i>real-time</i> dengan <b>Prometheus & Grafana</b>.</li>
+    </ul>
+  </div>
+
+  <!-- Exp 3: Samsung Innovation Campus -->
+  <div class="entry">
+    <div class="entry-header">
+      <span class="org">Samsung Electronics Indonesia (Samsung Innovation Campus Batch 7)</span>
+      <span class="date-loc">Agu 2025 – Jan 2026 | Indonesia / Remote</span>
+    </div>
+    <div class="entry-role">Cohort Participant & Mobile Software Developer</div>
+    <ul class="bullets">
+      <li>Terpilih dalam program intensif Samsung Innovation Campus; menuntaskan 300+ jam pelatihan mencakup <b>Coding & Programming, Algoritma, Kecerdasan Buatan (AI)</b>, dan metodologi perancangan produk terapan.</li>
+      <li>Memimpin pengembangan aplikasi <i>mobile</i> <b>PlantCare</b> menggunakan <b>React Native (TypeScript)</b> dengan integrasi <b>Google Gemini AI API</b> untuk analisis kesehatan daun dan estimasi jadwal penyiraman otomatis.</li>
+      <li>Membangun arsitektur <i>backend microservices</i> berperforma tinggi menggunakan <b>Encore.ts</b> dengan basis data relasional <b>PostgreSQL</b> yang andal melayani data telemetri secara <i>real-time</i>.</li>
+    </ul>
+  </div>
+
+  <!-- Exp 4: Brighton Real Estate -->
+  <div class="entry">
+    <div class="entry-header">
+      <span class="org">Brighton Real Estate (Brighton Paradise Bisnis Unit PD 04)</span>
+      <span class="date-loc">Jun 2025 – Sep 2025 | Denpasar / Remote</span>
+    </div>
+    <div class="entry-role">Intern Data Manager & Digital Operations</div>
+    <ul class="bullets">
+      <li>Mencapai <b>Nilai Evaluasi Kinerja 97.86 / 100</b> (Predikat Sangat Memuaskan / A+) dengan <b>Skor Sempurna 100</b> pada Penguasaan Materi Pekerjaan, Inisiatif Kerja, serta Kerjasama Tim & Komunikasi.</li>
+      <li>Mendapatkan <b>Surat Rekomendasi Kerja Resmi (No: 001/DM/BRBP-04/9/2025)</b> dari Business Manager atas integritas, dedikasi, kualitas kerja, dan loyalitas tinggi selama bertugas.</li>
+      <li>Mengelola pemrosesan dan konversi data properti mentah ke format siap publikasi pada aplikasi Brighton Apps secara konsisten melampaui target harian.</li>
+    </ul>
+  </div>
+
+  <!-- Exp 5: ID-Networkers -->
+  <div class="entry">
+    <div class="entry-header">
+      <span class="org">ID-Networkers (PT Integrasi Data Nusantara)</span>
+      <span class="date-loc">Jan 2026 – Feb 2026 | Jakarta / Remote</span>
+    </div>
+    <div class="entry-role">Cyber Security & Penetration Testing Specialist</div>
+    <ul class="bullets">
+      <li>Melakukan pengujian penetrasi keamanan aplikasi web berbasis standar <b>OWASP Top 10</b> (SQL Injection, XSS, CSRF, IDOR).</li>
+      <li>Menjalankan audit keamanan aplikasi Android melalui dekompilasi <i>bytecode</i> menggunakan <b>JADX dan Apktool</b> serta <i>traffic interception</i> via <b>Burp Suite</b>.</li>
+      <li>Menganalisis komunikasi paket data jaringan menggunakan <b>Wireshark dan Nmap</b> serta menyusun laporan rekomendasi remediasi celah keamanan.</li>
+    </ul>
+  </div>
+
+  <!-- Exp 6: Epson & PLN -->
+  <div class="entry">
+    <div class="entry-header">
+      <span class="org">PT Epson Indonesia & PT PLN (Persero)</span>
+      <span class="date-loc">2019 – 2020 | Bekasi, Jawa Barat</span>
+    </div>
+    <div class="entry-role">Intern Technical Support & Electrical Infrastructure</div>
+    <ul class="bullets">
+      <li>Melakukan pemeliharaan preventif mesin industri presisi di PT Epson Indonesia serta inspeksi keselamatan instalasi distribusi daya listrik tegangan rendah di PT PLN (Persero).</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ==================== HALAMAN 2 ==================== -->
+<div class="page-break"></div>
+<div class="page">
+
+  <!-- PROYEK PILIHAN -->
+  <div class="section-title">PROYEK REKAYASA PERANGKAT LUNAK & SISTEM AI / ML PILIHAN</div>
+  <div class="section-divider"></div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <span class="org">Fleet Monitoring System & Geofencing Real-Time — PT Humala Giat Mandiri (Skripsi S1)</span>
+      <span class="date-loc">Mei 2026 – Nov 2026</span>
+    </div>
+    <ul class="bullets">
+      <li>Membangun platform pemantauan armada logistik terintegrasi (<b>Laravel 12, Filament v3, MySQL</b>) menggunakan metodologi <b>RAD</b>; menerapkan formula <b>Algoritma Haversine</b> untuk <i>geofencing</i> radius 500m yang memperbarui status perjalanan armada secara otomatis dan memangkas keterlambatan pelaporan supir dari 65% ke 0%.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <span class="org">Deep Learning Vision Classification & NLP MLOps Pipeline — Pijak × IBM SkillsBuild</span>
+      <span class="date-loc">Feb 2026 – Jul 2026</span>
+    </div>
+    <ul class="bullets">
+      <li>Merancang model Deep Learning Convolutional Neural Network (CNN) pada 3.000+ citra mencapai <b>akurasi >96%</b>, membangun modul NLP analisis sentimen multibahasa (LinearSVC & TF-IDF) dengan <b>akurasi 93.78%</b>, serta mengotomatisasi siklus MLOps menggunakan <b>MLflow Autolog</b> dan pemantauan metrik via <b>Prometheus & Grafana</b>.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <span class="org">Sistem Informasi Presensi & Manajemen Kehadiran Karyawan — Sertifikasi Kompetensi BNSP Universitas Siliwangi</span>
+      <span class="date-loc">Agu 2026 – Sep 2026</span>
+    </div>
+    <ul class="bullets">
+      <li>Merancang sistem presensi karyawan berbasis jam server dengan deteksi status kehadiran dan keterlambatan <i>real-time</i> (<b>PHP, MySQL, Tailwind CSS</b>), modul pengajuan dan <i>approval</i> cuti/sakit bertingkat, visualisasi grafik analitik via <b>Chart.js</b>, serta <i>engine</i> ekspor laporan rekapitulasi kehadiran resmi ke format PDF menggunakan library <b>FPDF</b>.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <span class="org">Sistem Informasi Perpustakaan "Cakrawala" — Sertifikasi Kompetensi BNSP Universitas Siliwangi</span>
+      <span class="date-loc">Agu 2026 – Sep 2026</span>
+    </div>
+    <ul class="bullets">
+      <li>Membangun aplikasi manajemen sirkulasi perpustakaan berbasis web (<b>PHP, MySQL PDO, Bootstrap 5</b>) dengan arsitektur modular dan standar keamanan session serta enkripsi <b>password_hash()</b>.</li>
+      <li>Mengembangkan modul CRUD master data buku dan anggota dengan validasi stok <i>real-time</i>, logika transaksi peminjaman & pengembalian buku dengan algoritma kalkulasi denda keterlambatan otomatis (Rp1.000/hari), serta laporan transaksi dinamis.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <span class="org">Credit Scoring System & Production MLOps Pipeline — Membangun Sistem Machine Learning (Dicoding)</span>
+      <span class="date-loc">Mei 2026 – Jun 2026</span>
+    </div>
+    <ul class="bullets">
+      <li>Membangun sistem prediksi kelayakan kredit nasabah (<i>Creditworthiness</i>) menggunakan <b>Random Forest Classifier</b>; mengotomatisasi <i>experiment tracking</i>, parameter tuning, dan artefak model via <b>MLflow Autolog</b>.</li>
+      <li>Mengintegrasikan pipeline CI/CD otomatis via <b>GitHub Actions</b> serta merancang <i>custom exporter</i> <b>Prometheus</b> untuk memantau 5 metrik operasional (latensi inferensi, total request, error rate, CPU & RAM).</li>
+      <li>Mengonfigurasi dashboard telemetri dan sistem <i>alerting</i> otomatis pada <b>Grafana</b> untuk deteksi anomali performa model secara <i>real-time</i>.</li>
+    </ul>
+  </div>
+
+  <!-- PENDIDIKAN FORMAL -->
+  <div class="section-title">PENDIDIKAN FORMAL</div>
+  <div class="section-divider"></div>
+
+  <div class="entry" style="margin-bottom: 2px;">
+    <div class="entry-header">
+      <span class="org">Universitas Siliwangi — Sarjana Sistem Informasi (S.Kom)</span>
+      <span class="date-loc">Agu 2022 – Sekarang | Tasikmalaya, Jawa Barat</span>
+    </div>
+    <div class="summary-text" style="margin-bottom: 2px;">
+      <b>IPK: 3.75 / 4.00</b> • Fokus Keilmuan: Rekayasa Perangkat Lunak, Pemrograman Web & Mobile, Basis Data, Cloud Computing, Machine Learning, Keamanan Sistem Informasi, Metodologi Agile & RAD, Desain UI/UX.
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <span class="org">SMK Karya Guna Bhakti 1 Bekasi — Teknik Elektronika Industri</span>
+      <span class="date-loc">Agu 2019 – Jun 2021 | Bekasi, Jawa Barat</span>
+    </div>
+    <div class="summary-text" style="margin-bottom: 3px;">
+      <b>Nilai Akhir Ijazah: 83.21 / 100</b> • Fokus Keilmuan: Sistem Kendali Otomatis, Pemrograman Mikroprosesor, Instrumentasi Elektronika, Rancang Bangun Rangkaian Digital & Perangkat Keras.
+    </div>
+  </div>
+
+  <!-- PELATIHAN & PENGEMBANGAN TALENTA TERSTRUKTUR -->
+  <div class="section-title">PELATIHAN & PENGEMBANGAN TALENTA TERSTRUKTUR</div>
+  <div class="section-divider"></div>
+  <ul class="bullets" style="margin-bottom: 3.5px;">
+    <li><b>Samsung Innovation Campus Batch 7 (Samsung Electronics Indonesia, 2025–2026):</b> Pelatihan intensif Coding, Mobile App Development, Kecerdasan Buatan (AI), dan Capstone Project.</li>
+    <li><b>Pijak × IBM SkillsBuild — AI Engineer (Dicoding Indonesia, 2026):</b> 900+ jam pelatihan terstruktur Machine Learning, Deep Learning, Computer Vision, NLP, dan MLOps Production Pipeline.</li>
+    <li><b>AWS re/Start Graduate (Amazon Web Services, 2025):</b> Program komputasi awan global berfokus pada infrastruktur AWS Cloud, arsitektur Linux/Ubuntu, jaringan, dan keamanan.</li>
+    <li><b>ID-Networkers Cyber Security Bootcamp (2026):</b> Pengujian penetrasi aplikasi web (OWASP Top 10), Android Penetration Testing (JADX & Apktool), dan pengerasan keamanan server.</li>
+    <li><b>Membangun Sistem Machine Learning (Dicoding Indonesia, 2026):</b> End-to-end MLOps pipeline, MLflow tracking, CI/CD GitHub Actions, Prometheus, & Grafana monitoring.</li>
+    <li><b>Test Automation & QA Engineering (Test Automation University / Applitools, 2024):</b> Arsitektur pengujian otomatis, framework Mocha, Chai assertion, Appium, dan Web Locators.</li>
+  </ul>
+
+  <!-- PRESTASI & PENGHARGAAN KOMPETITIF (2-COLUMN GRID) -->
+  <div class="section-title">PRESTASI & PENGHARGAAN KOMPETITIF</div>
+  <div class="section-divider"></div>
+  <div class="two-col-grid">
+    <div class="grid-item">• <b>Digitalisasi Logistik Industri</b> — Sukses mengimplementasikan Haversine Geofencing di PT Humala Giat Mandiri (Mei – Nov 2026)</div>
+    <div class="grid-item">• <b>Surat Rekomendasi Kerja & Evaluasi 97.86/100</b> — Predikat Sangat Memuaskan (Nilai 100 Inisiatif & Teknis) Brighton Paradise (2025)</div>
+    <div class="grid-item">• <b>Publikasi Karya Ilmiah</b> — Sistem Rekomendasi ML di Jurnal Ilmiah JITET Universitas Lampung (2025)</div>
+    <div class="grid-item">• <b>Top Cohort Samsung Innovation Campus</b> — Platform Mobile PlantCare (Samsung Electronics Indonesia, 2025–2026)</div>
+    <div class="grid-item">• <b>High-Accuracy Deep Learning Modeling</b> — Akurasi >96% Klasifikasi Computer Vision (Pijak × IBM SkillsBuild, 2026)</div>
+    <div class="grid-item">• <b>Prestasi Akademik</b> — IPK 3.75 / 4.00 Program Studi S1 Sistem Informasi Universitas Siliwangi</div>
+  </div>
+
+  <!-- SERTIFIKASI RESMI (2-COLUMN GRID) -->
+  <div class="section-title">SERTIFIKASI RESMI</div>
+  <div class="section-divider"></div>
+  <div class="two-col-grid">
+    <div class="grid-item">• <b>Samsung Innovation Campus Batch 7</b> — Samsung Electronics Indonesia (2025–2026)</div>
+    <div class="grid-item">• <b>AI Engineer Program (900+ Jam)</b> — Pijak × IBM SkillsBuild (2026)</div>
+    <div class="grid-item">• <b>AWS re/Start Graduate</b> — Amazon Web Services (2025)</div>
+    <div class="grid-item">• <b>Cyber Security Penetration Testing</b> — ID-Networkers (2026)</div>
+    <div class="grid-item">• <b>Membangun Sistem Machine Learning</b> — Dicoding Indonesia (2026)</div>
+    <div class="grid-item">• <b>Test Automation & QA Engineering</b> — Test Automation University (2024)</div>
+  </div>
+
+  <!-- KEAHLIAN TEKNIS, METODOLOGI & SOFT SKILLS -->
+  <div class="section-title">KEAHLIAN TEKNIS, METODOLOGI & SOFT SKILLS</div>
+  <div class="section-divider"></div>
+  <div class="skill-block">
+    <b>AI Business Automation, Multi-CLI & Agentic Systems:</b> Multi-Agent Swarms, Multi-CLI Orchestration (Claude Code CLI, Aider, OpenHands, Goose, AGY CLI), Model Context Protocol (MCP Servers & Tools), Autonomous Browser Automation (Browser-Use, Stagehand, Playwright AI), OpenClaw (Autonomous Gateway & Browser Scraping), n8n (Advanced Workflows & Webhooks), Hermes Agent, Ponytail, Obsidian (AI PKM & Knowledge Vaults), Deep Research Workflows, LlamaParse, Vector Databases (Qdrant, Pinecone RAG), Google Workspace & Sheets API, Notion API.
+  </div>
+  <div class="skill-block">
+    <b>Cybersecurity, Reverse Engineering & Sysadmin:</b> Reverse Engineering (JADX & Apktool APK Decompilation, Network Protocol & API Reverse Engineering), Penetration Testing (Burp Suite, Nmap, Wireshark, SQLmap, BloodHound, Impacket), Proxmox VE, VMware, Linux/Ubuntu Server (CLI & Permissions), Windows Server, Metasploitable 2, Cisco Packet Tracer (Subnetting, Switching).
+  </div>
+  <div class="skill-block">
+    <b>AI, Machine Learning & MLOps:</b> Algoritma Haversine, Geofencing Otomatis, Machine Learning, Deep Learning, Natural Language Processing (NLP), Computer Vision, Scikit-learn, TF-IDF, PyTorch, Pandas, NumPy, MLOps (MLflow Autolog, CI/CD GitHub Actions & GitLab CI), Prometheus, Grafana, Google Gemini AI API, OpenAI API.
+  </div>
+  <div class="skill-block">
+    <b>Software, Web & Cloud Engineering:</b> React Native (Cross-Platform Mobile), React, Next.js, Vue.js, Laravel 12, Filament v3, Django, Flask, Encore.ts, TypeScript, JavaScript, HTML5/CSS3, Tailwind CSS, Leaflet Maps, Geolocation API, AWS Cloud (re/Start Graduate), PostgreSQL, MySQL, Docker, Postman, Rest Assured (API QA Testing), Power BI, Rapid Application Development (RAD).
+  </div>
+  <div class="skill-block">
+    <b>Software Engineering & Metodologi Pengembangan:</b> Agile Development, Scrum Methodology, Rapid Application Development (RAD), Software Development Life Cycle (SDLC), Software Testing Life Cycle (STLC), Software Quality Assurance (QA), Unit & Integration Testing, Requirements Engineering, Analisis & Desain UI/UX, Git & GitHub Version Control.
+  </div>
+  <div class="skill-block">
+    <b>Soft Skills & Profesionalisme:</b> Analytical Thinking, Problem Solving, Critical Thinking, Attention to Detail, Time Management, Teamwork & Collaboration, Leadership, Effective Communication, Technical Documentation, Adaptability.
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,24 +1,15 @@
-# Update Tasks
+# Migration Tasks — Rizky Maulana Harahap Portfolio
 
-- [x] Locate or obtain the final resume PDF and verified GitHub profile URL.
-- [x] Connect the verified resume and GitHub destinations to the portfolio actions.
-- [x] Add an accessible navigation theme toggle with polished light and dark treatments.
-- [x] Slow and enrich the continuous motion system while enlarging the signal-stream typography.
-- [x] Verify responsive behavior, save the update, and synchronize the completed revision to GitHub.
-- [x] Reposition the portfolio as Full Stack AI Engineer and verify professional continuous signal-stream and orbit motion across responsive layouts.
-- [x] Implement and verify the approved senior product-design motion system, including hero choreography, evidence motion, responsive navigation feedback, and reduced-motion support.
-- [x] Upload the supplied professional portrait to the project’s managed asset storage.
-- [x] Replace the hero and About placeholders with the responsive portrait treatment.
-- [x] Add a detailed README covering setup, visual system, content configuration, assets, placeholders, testing, and publication.
-- [x] Verify the updated page at desktop and mobile sizes, then save a checkpoint.
-
-## Current Interaction Revision
-
-- [x] Replace the rounded theme control with a minimal moon/sun icon and shift it slightly right in the navigation.
-- [x] Add smooth theme transition animation while preserving the saved user preference.
-- [x] Add an accessible email and LinkedIn networking modal opened from the header Contact action.
-- [x] Verify responsive interactions and save the completed update.
-
-- [x] Remove the rounded theme-icon cover and place the moon/sun glyph immediately beside the Contact button.
-
-- [x] Remove the bottom-right floating Contact button while keeping the navigation Contact and networking modal paths.
+- [x] Complete overhaul of `client/src/data/portfolio.ts` with 100% Rizky Maulana Harahap credentials, academic data (IPK 3.74), Brighton Real Estate (97.86), PT Humala Giat Mandiri (98.5), and Jurnal JITER.
+- [x] Enforce Zero-Leak Rule: strictly 0 occurrences of "Apple" and 0 occurrences of "IoT" across all source files and data.
+- [x] Rewrite `client/src/data/translations.ts` in English & Bahasa Indonesia with zero Fauzi/FN references and full RMH metadata.
+- [x] Update `client/index.html` title and SEO meta tags to Rizky Maulana Harahap.
+- [x] Refactor `TechIcon.tsx` with bespoke theme-adaptive SVGs for Hermes Agent, Claude Code, Aider, OpenHands, Goose, MCP, Browser-Use, Stagehand, OpenClaw, n8n, Obsidian, Ponytail, Laravel 12, Filament v3, Reverse Engineering (JADX, Apktool, Burp Suite, Wireshark), Proxmox VE, and RAD.
+- [x] Refactor `Home.tsx` replacing all FN monograms with **RMH**, giant watermark with **RIZKY / MAULANA HARAHAP**, and fixing Credly to Google Drive Credentials Vault.
+- [x] Refactor `AwardsGrid.tsx` with 6 verified honors (Brighton 97.86, PT HGM 98.5, JITER paper, Samsung AI, IBM SkillsBuild, Unsil Dean's List).
+- [x] Refactor `creator.ts`, `Creator.tsx`, and `CreatorDetail.tsx` into **AI Automation & Security Lab** showcases (`hermes-orchestration`, `n8n-deep-research`, `fleet-telemetry`, `security-audit-lab`).
+- [x] Configure production deployment files: `vercel.json` (with SPA rewrites and PDF headers) and `wasmer.toml`.
+- [x] Protect `server/index.ts` against returning HTML for missing static assets (.js, .css, .pdf, .webp).
+- [x] Create automated audit script `scripts/test_portfolio_migration.ps1` and verify 100% PASS (19/19 checks).
+- [x] Verify complete TypeScript typecheck (`tsc --noEmit`) with 0 errors.
+- [x] Build production bundle (`npm run build`) with exit code 0.
