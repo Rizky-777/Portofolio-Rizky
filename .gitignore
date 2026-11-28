@@ -112,13 +112,6 @@ temp/
 client/public/__manus__/version.json
 .project-config.json
 
-# Local raw image and document sources
-doc-fauzi/*
-!doc-fauzi/project/
-doc-fauzi/project/*
-!doc-fauzi/project/business intelligence/
-!doc-fauzi/project/air-quality/
-
 # User raw documents and scratch assets (excluded from Git & Vercel)
 doc Rizky/
 "doc Rizky/"
