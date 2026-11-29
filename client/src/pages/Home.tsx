@@ -1245,23 +1245,31 @@ export default function Home() {
               title={t.about.title}
             />
             <div className="mt-14 grid gap-10 lg:grid-cols-[.88fr_1.12fr] lg:gap-20">
-              <div className="portrait-dossier relative overflow-hidden rounded-[1.4rem] border border-neutral-300 bg-white p-4 sm:p-7 md:p-9 signal-shadow">
-                <div className="absolute right-4 sm:right-5 top-4 sm:top-5 z-10 mono-type text-[0.52rem] sm:text-[0.58rem] font-semibold tracking-[0.13em] text-neutral-500">
-                  {t.about.fieldPortrait}
+              <div className="portrait-dossier relative overflow-hidden rounded-[1.4rem] border border-neutral-300 dark:border-neutral-800 bg-white dark:bg-neutral-900 p-3.5 sm:p-5 md:p-6 signal-shadow">
+                {/* Identity header placed cleanly ABOVE the photo */}
+                <div className="mb-3 flex items-center justify-between">
+                  <div className="flex items-center gap-2 mono-type text-[0.54rem] sm:text-[0.58rem] font-bold tracking-[0.12em] text-neutral-950 dark:text-white">
+                    <img src={assetUrls.logo} alt="" aria-hidden="true" className="h-5 w-5 sm:h-5.5 sm:w-5.5 rounded border border-neutral-200 dark:border-neutral-700 shadow-xs" />
+                    <span>RMH / IDENTITY PLATE</span>
+                  </div>
+                  <div className="mono-type text-[0.52rem] sm:text-[0.56rem] font-semibold tracking-[0.13em] text-neutral-500 dark:text-neutral-400">
+                    {t.about.fieldPortrait}
+                  </div>
                 </div>
-                <div className="absolute left-4 sm:left-5 top-4 sm:top-5 z-10 flex items-center gap-2 mono-type text-[0.52rem] sm:text-[0.54rem] font-bold tracking-[0.12em] text-neutral-950">
-                  <img src={assetUrls.logo} alt="" aria-hidden="true" className="h-5 w-5 sm:h-6 sm:w-6" /> RMH / IDENTITY PLATE
-                </div>
-                <img
-                  src={assetUrls.aboutPhoto}
-                  alt="Portrait of Rizky Maulana Harahap"
-                  loading="lazy"
-                  decoding="async"
-                  className="relative z-[1] aspect-[4/5] w-full rounded-xl border border-neutral-300 object-cover object-[50%_20%]"
-                />
-                <div className="absolute bottom-6 sm:bottom-10 left-6 sm:left-10 z-10 flex items-center gap-2 sm:gap-3 rounded-md border border-neutral-300 bg-white/95 px-3 py-1.5 sm:py-2 mono-type text-[0.5rem] sm:text-[0.54rem] font-bold uppercase tracking-[0.11em] text-neutral-950 shadow-sm backdrop-blur-sm">
-                  <span className="h-1.5 w-1.5 rounded-full bg-neutral-950" />
-                  {t.about.badge}
+
+                {/* Photo frame with bottom badge */}
+                <div className="relative overflow-hidden rounded-xl border border-neutral-300 dark:border-neutral-700 bg-neutral-100 dark:bg-neutral-800">
+                  <img
+                    src={assetUrls.aboutPhoto}
+                    alt="Portrait of Rizky Maulana Harahap"
+                    loading="lazy"
+                    decoding="async"
+                    className="aspect-[4/5] w-full object-cover object-[50%_20%]"
+                  />
+                  <div className="absolute bottom-3 left-3 sm:bottom-4 sm:left-4 z-10 flex items-center gap-2 sm:gap-2.5 rounded-md border border-neutral-300/90 dark:border-neutral-700/90 bg-white/95 dark:bg-neutral-950/95 px-2.5 py-1.5 sm:px-3 sm:py-2 mono-type text-[0.5rem] sm:text-[0.54rem] font-bold uppercase tracking-[0.11em] text-neutral-950 dark:text-white shadow-sm backdrop-blur-md">
+                    <span className="h-1.5 w-1.5 rounded-full bg-neutral-950 dark:bg-white" />
+                    {t.about.badge}
+                  </div>
                 </div>
               </div>
               <div className="flex flex-col justify-center">
@@ -2192,19 +2200,6 @@ export default function Home() {
           id="contact"
           className="scroll-mt-28 relative overflow-hidden bg-white dark:bg-neutral-950 px-4 pt-24 pb-20 sm:pt-32 sm:pb-24 lg:pt-36 lg:pb-28 text-neutral-950 dark:text-neutral-50 border-t border-neutral-200 dark:border-neutral-800"
         >
-          {/* Giant watermark typography in background — Gede Arya inspired */}
-          <div
-            className="pointer-events-none absolute inset-0 hidden md:flex flex-col justify-between items-center select-none overflow-hidden z-0 py-4 sm:py-6 lg:py-8"
-            aria-hidden="true"
-          >
-            <span className="display-type text-[18vw] sm:text-[17vw] lg:text-[15.5vw] font-normal tracking-tight text-neutral-950/[0.038] dark:text-white/[0.045] leading-none whitespace-nowrap">
-              RIZKY
-            </span>
-            <span className="display-type text-[16vw] sm:text-[15vw] lg:text-[14.2vw] font-normal tracking-tight text-neutral-950/[0.038] dark:text-white/[0.045] leading-none whitespace-nowrap">
-              MAULANA HARAHAP
-            </span>
-          </div>
-
           <div className="relative z-10 mx-auto max-w-2xl px-4 text-center reveal">
             {/* Centered circular avatar with waving hand emoji */}
             <div className="relative mx-auto mb-6 inline-block">
