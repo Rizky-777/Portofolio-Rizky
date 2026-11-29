@@ -2117,7 +2117,7 @@ export default function Home() {
                 </div>
               </div>
               <a
-                href="https://drive.google.com/drive/folders/185Jw8Q0Qj0kfeEG_cDtzcrApM7g_je_Q?usp=sharing"
+                href={links.drive}
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-neutral-950 dark:bg-white px-4 py-2 text-xs font-bold text-white dark:text-neutral-950 shadow-xs transition hover:bg-neutral-800 dark:hover:bg-neutral-200"

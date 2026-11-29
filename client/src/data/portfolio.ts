@@ -22,7 +22,7 @@ export const links = {
   github: "https://github.com/Rizky-777",
   credly: "https://www.credly.com/users/rizky-maulana-harahap",
   credlyBadge: "https://www.credly.com/badges/d1703236-4bb4-4ade-9f00-65956fc1c3d6/public_url",
-  drive: "https://drive.google.com/drive/folders/185Jw8Q0Qj0kfeEG_cDtzcrApM7g_je_Q?usp=sharing",
+  drive: "https://drive.google.com/drive/folders/1Pb5FXg3xQDV6BdOLmOLV5B-sKIqR6W_v?usp=sharing",
   transkrip: "https://drive.google.com/file/d/1vATIkWLxIdXDE3hnHuvX9mGM9M-fCsXk/view?usp=sharing",
   rekomendasiKampus: "https://drive.google.com/file/d/1CU_Q1OgO0Gh6M9MSIh10mohpgIQbiPF5/view?usp=sharing",
   skripsiDrive: "https://drive.google.com/file/d/1xh6lvRUE5A8XFyUaWlQAAglf2ZJ2HPd7/view?usp=sharing",
