@@ -381,6 +381,25 @@ export const documentationItems: readonly DocumentationItem[] = [
     link: "https://drive.google.com/file/d/11V9YDOMEcRJEWqwHdSnH9HSsvssDHmNG/view?usp=sharing",
   },
   {
+    id: "gudha-pranahara-internship",
+    category: {
+      en: "Design & Digital Marketing Internship",
+      id: "Magang Desain Grafis & Digital Marketing",
+    },
+    title: {
+      en: "Surat Penerimaan & Perjanjian Magang — PT Gudha Pranahara",
+      id: "Surat Penerimaan & Perjanjian Magang — PT Gudha Pranahara",
+    },
+    description: {
+      en: "Official Letter of Acceptance (LoA) and Memorandum of Understanding (MoU) for Graphic Design & Digital Marketing Internship at PT Gudha Pranahara, Bandung.",
+      id: "Dokumen resmi Letter of Acceptance (LoA) dan Memorandum of Understanding (MoU) Magang Desain Grafis & Digital Marketing di PT Gudha Pranahara, Bandung.",
+    },
+    image: "/documentation/evidence-gudha-pranahara.png",
+    date: "2025",
+    tag: "PT Gudha Pranahara",
+    link: "https://drive.google.com/drive/folders/1Ho-JoRhnmpUNMZxELsgmFb3HH8CpG77s?usp=sharing",
+  },
+  {
     id: "idn-pentest-bootcamp",
     category: {
       en: "Offensive Security & Penetration Testing",

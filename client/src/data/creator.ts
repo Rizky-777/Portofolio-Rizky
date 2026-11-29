@@ -103,7 +103,7 @@ export const creatorProfile = {
   tiktok: "https://www.tiktok.com/@yaqsf?is_from_webapp=1&sender_device=pc",
   facebook: "https://facebook.com/rizky.m.harahap",
   github: "https://github.com/Rizky-777",
-  medium: "https://rizkymh.my.id",
+  medium: "https://portofolio-rizky-psi.vercel.app",
   avatar: "/rizky-portrait.webp",
   totalCampaignViews: "Evaluation: 98.5/100 · 18 Verified Badges",
   videottoIgViews: "500m Geofence",

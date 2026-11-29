@@ -1048,7 +1048,7 @@ export default function Creator() {
               href="/"
               className="underline decoration-[#0A0A0A]/30 underline-offset-[3px] hover:text-[#0A0A0A]"
             >
-              rizkymh.my.id
+              portofolio-rizky-psi.vercel.app
             </Link>
           </div>
         </footer>

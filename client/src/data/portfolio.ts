@@ -715,6 +715,18 @@ export const experience = [
   },
   {
     type: "Work",
+    organization: "PT Gudha Pranahara",
+    role: "Intern Desain Grafis & Digital Marketing",
+    date: "Mei 2025 – Jul 2025",
+    location: "Sukaluyu, Cibeunying Kaler, Kota Bandung, Jawa Barat",
+    details: [
+      "Designed digital marketing promotional visuals, marketing campaigns, and client presentation infographics adhering to brand guidelines.",
+      "Managed social media visual content layouts, ensuring cohesive visual identity and brand messaging across all distribution channels.",
+      "Collaborated with creative and marketing teams to formulate engaging digital design assets and promotional collaterals.",
+    ],
+  },
+  {
+    type: "Work",
     organization: "ID-Networkers (PT Integrasi Data Nusantara)",
     role: "Cyber Security & Penetration Testing Specialist",
     date: "Jan 2026 – Feb 2026",
