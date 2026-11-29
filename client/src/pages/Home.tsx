@@ -732,6 +732,11 @@ export default function Home() {
   }, []);
 
   useEffect(() => {
+    // Immediate activation for mobile viewports
+    if (typeof window !== "undefined" && window.innerWidth <= 768) {
+      document.querySelectorAll(".reveal").forEach((item) => item.classList.add("is-visible"));
+    }
+
     const revealObserver = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -741,7 +746,7 @@ export default function Home() {
           }
         });
       },
-      { threshold: 0.08 },
+      { threshold: 0, rootMargin: "0px 0px 150px 0px" },
     );
     document.querySelectorAll(".reveal").forEach((item) => revealObserver.observe(item));
     return () => revealObserver.disconnect();
@@ -827,6 +832,10 @@ export default function Home() {
       isNavigatingRef.current = false;
       return;
     }
+
+    // Force visibility immediately on the target and its children
+    targetEl.classList.add("is-visible");
+    targetEl.querySelectorAll(".reveal").forEach((el) => el.classList.add("is-visible"));
 
     const headerHeight = 75;
     const targetY = id === "top" ? 0 : Math.max(0, targetEl.getBoundingClientRect().top + window.scrollY - headerHeight);
@@ -1236,12 +1245,12 @@ export default function Home() {
               title={t.about.title}
             />
             <div className="mt-14 grid gap-10 lg:grid-cols-[.88fr_1.12fr] lg:gap-20">
-              <div className="portrait-dossier relative overflow-hidden rounded-[1.4rem] border border-neutral-300 bg-white p-6 signal-shadow sm:p-9">
-                <div className="absolute right-5 top-5 z-10 mono-type text-[0.58rem] font-semibold tracking-[0.13em] text-neutral-500">
+              <div className="portrait-dossier relative overflow-hidden rounded-[1.4rem] border border-neutral-300 bg-white p-4 sm:p-7 md:p-9 signal-shadow">
+                <div className="absolute right-4 sm:right-5 top-4 sm:top-5 z-10 mono-type text-[0.52rem] sm:text-[0.58rem] font-semibold tracking-[0.13em] text-neutral-500">
                   {t.about.fieldPortrait}
                 </div>
-                <div className="absolute left-5 top-5 z-10 flex items-center gap-2 mono-type text-[0.54rem] font-bold tracking-[0.12em] text-neutral-950">
-                  <img src={assetUrls.logo} alt="" aria-hidden="true" className="h-6 w-6" /> RMH / IDENTITY PLATE
+                <div className="absolute left-4 sm:left-5 top-4 sm:top-5 z-10 flex items-center gap-2 mono-type text-[0.52rem] sm:text-[0.54rem] font-bold tracking-[0.12em] text-neutral-950">
+                  <img src={assetUrls.logo} alt="" aria-hidden="true" className="h-5 w-5 sm:h-6 sm:w-6" /> RMH / IDENTITY PLATE
                 </div>
                 <img
                   src={assetUrls.aboutPhoto}
@@ -1250,11 +1259,10 @@ export default function Home() {
                   decoding="async"
                   className="relative z-[1] aspect-[4/5] w-full rounded-xl border border-neutral-300 object-cover object-[50%_20%]"
                 />
-                <div className="absolute bottom-10 left-10 z-10 flex items-center gap-3 rounded-md border border-neutral-300 bg-white/95 px-3 py-2 mono-type text-[0.54rem] font-bold uppercase tracking-[0.11em] text-neutral-950 shadow-sm backdrop-blur-sm">
+                <div className="absolute bottom-6 sm:bottom-10 left-6 sm:left-10 z-10 flex items-center gap-2 sm:gap-3 rounded-md border border-neutral-300 bg-white/95 px-3 py-1.5 sm:py-2 mono-type text-[0.5rem] sm:text-[0.54rem] font-bold uppercase tracking-[0.11em] text-neutral-950 shadow-sm backdrop-blur-sm">
                   <span className="h-1.5 w-1.5 rounded-full bg-neutral-950" />
                   {t.about.badge}
                 </div>
-                <span className="portrait-dossier-rule absolute bottom-0 left-[17%] h-20 w-px bg-neutral-400" aria-hidden="true" />
               </div>
               <div className="flex flex-col justify-center">
                 <div className="space-y-5 text-base leading-relaxed text-neutral-700 dark:text-neutral-300 sm:text-[1.02rem]">
@@ -2186,7 +2194,7 @@ export default function Home() {
         >
           {/* Giant watermark typography in background — Gede Arya inspired */}
           <div
-            className="pointer-events-none absolute inset-0 flex flex-col justify-between items-center select-none overflow-hidden z-0 py-4 sm:py-6 lg:py-8"
+            className="pointer-events-none absolute inset-0 hidden md:flex flex-col justify-between items-center select-none overflow-hidden z-0 py-4 sm:py-6 lg:py-8"
             aria-hidden="true"
           >
             <span className="display-type text-[18vw] sm:text-[17vw] lg:text-[15.5vw] font-normal tracking-tight text-neutral-950/[0.038] dark:text-white/[0.045] leading-none whitespace-nowrap">

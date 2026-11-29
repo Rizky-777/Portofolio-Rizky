@@ -406,6 +406,48 @@ BAGIAN 7: KEAHLIAN (SKILLS)
 49. Technical Documentation
 50. Team Collaboration
 
+--------------------------------------------------------------------------------
+KEAHLIAN TAMBAHAN (SPESIFIK SESUAI EKOSISTEM PORTOFOLIO & TEKNOLOGI ANDA):
+--------------------------------------------------------------------------------
+(Dapat diketikkan di kolom pencarian SIAPkerja jika tersedia di database Kemnaker)
+
+51. MLOps
+52. MLflow
+53. GitHub Actions
+54. Prometheus
+55. Grafana
+56. Next.js
+57. LlamaParse
+58. OpenAI API
+59. Gemini AI Integration
+60. Google Sheets
+61. Google Apps Script
+62. Google Analytics API
+63. Odoo
+64. ETL (Extract Transform Load)
+65. Data Pipelines
+66. Data Preprocessing
+67. Web Scraping
+68. Matplotlib
+69. Seaborn
+70. TF-IDF
+71. Recommendation Systems
+72. Automated API Testing
+73. Encore.ts
+74. Microservices
+75. Relational Databases
+76. Ethical Hacking
+77. OWASP Top 10
+78. Android Pentesting
+79. Active Directory
+80. Webhooks
+81. Data Storytelling
+82. Strategic Planning
+83. End-to-End Project Execution
+84. Adaptability & Growth Mindset
+85. Attention to Detail
+86. Product & User-Centric Focus
+
 ================================================================================
 SELESAI - DATA SUDAH SESUAI DENGAN SELURUH CV & PERMINTAAN ANDA!
 ================================================================================
