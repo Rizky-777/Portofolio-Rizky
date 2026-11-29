@@ -2,16 +2,16 @@ import { chromium } from "playwright";
 import path from "node:path";
 import fs from "node:fs";
 
-async function compileCv() {
-  const htmlPath = path.resolve("client/public/CV_Rizky_Maulana_Harahap_Terbaru.html");
-  const outputPath = path.resolve("client/public/CV_Rizky_Maulana_Harahap_Terbaru.pdf");
+async function compileOne(htmlRel, pdfRel) {
+  const htmlPath = path.resolve(htmlRel);
+  const outputPath = path.resolve(pdfRel);
 
   if (!fs.existsSync(htmlPath)) {
     console.error("HTML file not found:", htmlPath);
-    process.exit(1);
+    return;
   }
 
-  console.log("Launching Chrome to compile CV to PDF...");
+  console.log(`Launching Chrome to compile ${htmlRel} to PDF...`);
   let browser;
   try {
     browser = await chromium.launch({ channel: "chrome", headless: true });
@@ -40,12 +40,16 @@ async function compileCv() {
   const stats = fs.statSync(outputPath);
   console.log(`Successfully compiled CV PDF to: ${outputPath} (${(stats.size / 1024).toFixed(1)} KB)`);
 
-  // Also copy to dist/public if dist exists
-  const distPath = path.resolve("dist/public/CV_Rizky_Maulana_Harahap_Terbaru.pdf");
-  if (fs.existsSync(path.resolve("dist/public"))) {
-    fs.copyFileSync(outputPath, distPath);
-    console.log(`Copied PDF to: ${distPath}`);
+  const distRel = outputPath.replace("client\\public", "dist\\public").replace("client/public", "dist/public");
+  if (fs.existsSync(path.dirname(distRel))) {
+    fs.copyFileSync(outputPath, distRel);
+    console.log(`Copied PDF to: ${distRel}`);
   }
+}
+
+async function compileCv() {
+  await compileOne("client/public/CV_Rizky_Maulana_Harahap_Terbaru.html", "client/public/CV_Rizky_Maulana_Harahap_Terbaru.pdf");
+  await compileOne("client/public/CV_Rizky_Maulana_Harahap_Apple_Academy.html", "client/public/CV_Rizky_Maulana_Harahap_Apple_Academy.pdf");
 }
 
 compileCv().catch((err) => {

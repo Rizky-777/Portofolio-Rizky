@@ -1,0 +1,409 @@
+================================================================================
+PANDUAN LENGKAP PENGISIAN PROFIL SIAPKERJA KEMNAKER RI
+DATA RESMI & KREDENSIAL: RIZKY MAULANA HARAHAP
+================================================================================
+Dibuat khusus untuk pengisian profil di website SIAPkerja Kemnaker
+(siapkerja.kemnaker.go.id) sesuai CV resmi, pengalaman industri, dan data valid.
+
+File Portofolio Online Live:
+Website Portofolio : https://portofolio-rizky-psi.vercel.app
+GitHub Repository  : https://github.com/Rizky-777
+Kontak Email       : riskimaulanu2002@gmail.com / 227007098@student.unsil.ac.id
+WhatsApp           : +62 895-1985-1142
+
+================================================================================
+BAGIAN 1: EDIT BIODATA
+================================================================================
+
+Nama Lengkap :
+Rizky Maulana Harahap
+
+Nomor Induk Kependudukan (NIK) :
+3216053110020003
+
+Tempat Lahir :
+BEKASI
+
+Tanggal Lahir :
+31 Oktober 2002  (31/10/2002)
+
+Jenis Kelamin :
+Laki-laki
+
+Status Perkawinan :
+Belum Kawin
+
+Lokasi Sesuai KTP / Kabupaten/Kota :
+Kabupaten Bekasi, Jawa Barat
+
+Kecamatan :
+Tambun Selatan
+
+Kode POS Sesuai KTP :
+17566  (atau 17510)
+
+Alamat Sesuai KTP :
+KP. BABAKAN
+
+Tentang Kamu (Singkat, Padat, Profesional):
+--------------------------------------------------------------------------------
+Software Developer dan AI Engineer lulusan S1 Sistem Informasi Universitas Siliwangi (IPK 3.75). Berpengalaman dalam pengembangan aplikasi web dan otomatisasi data. Memiliki surat rekomendasi kerja dari Brighton Real Estate, mengikuti program pelatihan PIJAK AI Engineer, serta memiliki publikasi riset di jurnal Sinta 5. Portofolio lengkap: https://portofolio-rizky-psi.vercel.app
+--------------------------------------------------------------------------------
+
+
+================================================================================
+BAGIAN 2: PEKERJAAN (WORK EXPERIENCE SESUAI CV LENGKAP)
+================================================================================
+(Isikan satu per satu dari yang terbaru hingga yang terlama)
+
+--------------------------------------------------------------------------------
+PEKERJAAN 1:
+--------------------------------------------------------------------------------
+Nama Perusahaan    : PT Humala Giat Mandiri
+Posisi / Jabatan   : Lead Full-Stack & Fleet Systems Developer
+Tipe Pekerjaan     : Kontrak / Magang (Project-Based)
+Tipe Lokasi        : On-site / Hybrid
+Lokasi             : Bekasi, Jawa Barat, Indonesia
+Tanggal Mulai      : Mei 2026 (05/2026)
+Tanggal Berakhir   : November 2026 (11/2026)
+Deskripsi :
+Memimpin perancangan dan pengembangan aplikasi Fleet Monitoring System berbasis web untuk memantau 10-15 armada truk distribusi logistik harian PT Humala Giat Mandiri menggunakan Laravel 12, Filament v3, dan MySQL. Mengimplementasikan Algoritma Haversine dengan geofencing otomatis radius 500 meter yang sukses memangkas keterlambatan laporan driver dari 65% menjadi 0%. Membangun visualisasi rute interaktif peta Leaflet Maps, pelacakan GPS real-time via HTML5 Geolocation API, serta sistem arsip digital surat jalan dengan metodologi Rapid Application Development (RAD).
+
+Bukti Riwayat Pekerjaan (File Upload):
+- File Lokal : C:\laragon\www\Portofolio Rizky\doc Rizky\skripsi revisi 7 Bimbingan .pdf
+- Link Drive : https://drive.google.com/file/d/1xh6lvRUE5A8XFyUaWlQAAglf2ZJ2HPd7/view?usp=sharing
+- Live Demo  : https://skripsi-rizkym.wasmer.app/hgm-masuk/login
+
+--------------------------------------------------------------------------------
+PEKERJAAN 2:
+--------------------------------------------------------------------------------
+Nama Perusahaan    : Brighton Real Estate (Brighton Paradise Unit PD 04)
+Posisi / Jabatan   : Intern Data Manager & Digital Operations
+Tipe Pekerjaan     : Magang (Internship)
+Tipe Lokasi        : Remote / Hybrid
+Lokasi             : Denpasar / Bekasi, Indonesia
+Tanggal Mulai      : Juni 2025 (06/2025)
+Tanggal Berakhir   : September 2025 (09/2025)
+Deskripsi :
+Bertanggung jawab atas pengelolaan integritas data properti, kurasi listing digital pada ekosistem Brighton Apps, serta pemrosesan database agen dan transaksi properti. Memproses data mentah perbaikan listing dengan target 5 entri per hari dan menerbitkan listing tervalidasi ke platform forum aplikasi. Meraih nilai evaluasi kinerja luar biasa 97.86/100 (Predikat A+ / Sangat Memuaskan) dan dianugerahi Surat Rekomendasi Kerja resmi (No: 001/DM/BRBP-04/9/2025) oleh Business Manager Copernicus Ivanojulio, ST, C.CT.
+
+Bukti Riwayat Pekerjaan (File Upload):
+- File Rekomendasi : C:\laragon\www\Portofolio Rizky\doc Rizky\Brightoon\[Rizky] Surat Rekomendasi Kerja Brighton.pdf
+- File Nilai       : C:\laragon\www\Portofolio Rizky\doc Rizky\Brightoon\[Rizky] Dokumen Lembar Penilaian Magang Brighton.pdf
+- File Keterangan  : C:\laragon\www\Portofolio Rizky\doc Rizky\Brightoon\[Rizky] Surat Keterangan Sudah Selsai Magang Brighton.pdf
+- Link Drive       : https://drive.google.com/file/d/1MxibRl5NqOGUtlBOk7PK_lxEAmTDRd_A/view?usp=sharing
+
+--------------------------------------------------------------------------------
+PEKERJAAN 3:
+--------------------------------------------------------------------------------
+Nama Perusahaan    : PT Gudha Pranahara
+Posisi / Jabatan   : Intern Desain Grafis & Digital Marketing
+Tipe Pekerjaan     : Magang (Internship)
+Tipe Lokasi        : On-site / Hybrid
+Lokasi             : Bekasi, Jawa Barat, Indonesia
+Tanggal Mulai      : Mei 2025 (05/2025)
+Tanggal Berakhir   : Juli 2025 (07/2025)
+Deskripsi :
+Merancang materi visual promosi digital, grafis kampanye pemasaran, dan infografis presentasi klien. Mengelola penataan tata letak visual konten media sosial serta memastikan konsistensi standar visual dan komunikasi merek pada seluruh kanal distribusi promosi.
+
+Bukti Riwayat Pekerjaan (File Upload):
+- File CV Pendukung : C:\laragon\www\Portofolio Rizky\doc Rizky\CV Rizky Mandiri.pdf
+
+--------------------------------------------------------------------------------
+PEKERJAAN 4 (PT EPSON INDONESIA):
+--------------------------------------------------------------------------------
+Nama Perusahaan    : PT Epson Indonesia
+Posisi / Jabatan   : Intern Technician
+Tipe Pekerjaan     : Magang (Internship)
+Tipe Lokasi        : On-site
+Lokasi             : Kawasan Industri EJIP, Cikarang Selatan, Bekasi, Jawa Barat
+Tanggal Mulai      : Januari 2020 (01/2020)
+Tanggal Berakhir   : Maret 2020 (03/2020)
+Deskripsi :
+Melakukan pemeliharaan rutin dan perbaikan teknis pada mesin pendingin industri serta unit tata udara (AC) di lingkungan pabrik manufaktur. Membantu teknisi senior dalam proses troubleshooting gangguan mekanikal dan kelistrikan sistem pendingin. Mendukung pemantauan performa sistem operasional harian serta menyusun dokumentasi laporan servis berkala sesuai standar kepatuhan operasional pabrik.
+
+Bukti Riwayat Pekerjaan (File Upload):
+- File CV Pendukung : C:\laragon\www\Portofolio Rizky\doc Rizky\CV Rizky Mandiri.pdf
+  (atau upload CV Terbaru: C:\laragon\www\Portofolio Rizky\doc Rizky\CV Rizky Maulana Harahap Terbaru.pdf)
+
+--------------------------------------------------------------------------------
+PEKERJAAN 5 (PLN - PERUSAHAAN LISTRIK NEGARA):
+--------------------------------------------------------------------------------
+Nama Perusahaan    : PLN (Perusahaan Listrik Negara)
+Posisi / Jabatan   : Intern Electrical Technician
+Tipe Pekerjaan     : Magang (Internship)
+Tipe Lokasi        : On-site
+Lokasi             : Bekasi, Jawa Barat, Indonesia
+Tanggal Mulai      : Agustus 2019 (08/2019)
+Tanggal Berakhir   : Oktober 2019 (10/2019)
+Deskripsi :
+Berpartisipasi aktif dalam instalasi, pemeliharaan preventif, dan inspeksi teknis sistem kelistrikan tegangan rendah untuk sektor perumahan dan komersial dengan pengawasan teknisi senior. Memastikan kepatuhan terhadap standar keselamatan ketenagalistrikan (K3). Memperoleh pengalaman praktik lapangan dalam penanganan pemutus sirkuit (circuit breaker), sistem pentanahan (grounding), dan troubleshooting panel distribusi listrik.
+
+Bukti Riwayat Pekerjaan (File Upload):
+- File CV Pendukung : C:\laragon\www\Portofolio Rizky\doc Rizky\CV Rizky Mandiri.pdf
+  (atau upload CV Terbaru: C:\laragon\www\Portofolio Rizky\doc Rizky\CV Rizky Maulana Harahap Terbaru.pdf)
+
+
+================================================================================
+BAGIAN 3: TAMBAH PELATIHAN (TRAINING)
+================================================================================
+
+--------------------------------------------------------------------------------
+PELATIHAN 1:
+--------------------------------------------------------------------------------
+Lembaga Pelatihan : Samsung Electronics Indonesia
+Program Pelatihan : Samsung Innovation Campus (SIC) Batch 7 — Code Kickstart: Python & AI
+Kejuruan          : Teknologi Informasi dan Komunikasi (TIK)
+Sub Kejuruan      : Artificial Intelligence & Software Development
+Tipe Lokasi       : Daring (Online)
+Lokasi            : Jakarta, Indonesia
+Tanggal Mulai     : Agustus 2025 (08/2025)
+Tanggal Berakhir  : Januari 2026 (01/2026)
+Deskripsi :
+Pelatihan intensif 300+ jam mencakup fundamental algoritma, pemrograman Python, dasar-dasar Artificial Intelligence, Machine Learning, dan rekayasa aplikasi mobile (React Native & Encore.ts). Berhasil lulus dengan nilai kelulusan 97.00/100 (Sertifikat No: 1454/SEIN-CC-SIC7/CP/Mahasiswa/2025-2026).
+Sertifikat Pelatihan (File Upload):
+- File Lokal : C:\laragon\www\Portofolio Rizky\client\public\certificates\cert-samsung-ai.webp
+- Link Drive : https://drive.google.com/file/d/1Pujt1tn8vDDk3oxP3yrgFo_AzgrYdXdZ/view?usp=sharing
+
+--------------------------------------------------------------------------------
+PELATIHAN 2:
+--------------------------------------------------------------------------------
+Lembaga Pelatihan : Pijar Camp × IBM SkillsBuild × Dicoding Indonesia
+Program Pelatihan : Program PIJAK AI Engineer (Career Preparation Program PJK-GM041)
+Kejuruan          : Teknologi Informasi dan Komunikasi (TIK)
+Sub Kejuruan      : Artificial Intelligence & Machine Learning Engineering
+Tipe Lokasi       : Daring (Online)
+Lokasi            : Jakarta Selatan, Indonesia
+Tanggal Mulai     : Februari 2026 (02/2026)
+Tanggal Berakhir  : Juli 2026 (07/2026)
+Deskripsi :
+Pelatihan terstruktur 900+ jam kurikulum spesialisasi AI Engineering: Machine Learning, Deep Learning CNN/RNN, NLP (LinearSVC akurasi 93.78%), dan Enterprise MLOps (MLflow, CI/CD GitHub Actions, Prometheus, Grafana). Lulus penuh dengan nilai Proyek Capstone 96/100 (No: PIJAK/GRAD/XXVI-07/APC313D6Y0022).
+Sertifikat Pelatihan (File Upload):
+- File Lokal : C:\laragon\www\Portofolio Rizky\client\public\certificates\cert-dicoding-pijak-grad.webp
+- Link Drive : https://drive.google.com/file/d/1-Xo_686e8yIMQ3uIX2_c_sqO7DOLp82m/view?usp=sharing
+
+--------------------------------------------------------------------------------
+PELATIHAN 3:
+--------------------------------------------------------------------------------
+Lembaga Pelatihan : ID-Networkers (PT Integrasi Data Nusantara)
+Program Pelatihan : Bootcamp Cyber Security & Penetration Testing Suite
+Kejuruan          : Teknologi Informasi dan Komunikasi (TIK)
+Sub Kejuruan      : Keamanan Siber / Cyber Security
+Tipe Lokasi       : Daring (Online)
+Lokasi            : Jakarta, Indonesia
+Tanggal Mulai     : Januari 2026 (01/2026)
+Tanggal Berakhir  : Februari 2026 (02/2026)
+Deskripsi :
+Bootcamp komprehensif offensive security menyelesaikan seluruh Tugas 1 s/d 8: pengerasan Linux & OverTheWire Bandit (Level 0-34), pemindaian target dengan Nmap & Wireshark, audit dekompilasi aplikasi Android APK menggunakan MobSF & JADX, web vulnerability assessment dengan Burp Suite, dan eksploitasi SQLmap.
+Sertifikat Pelatihan (File Upload):
+- File Lokal : C:\laragon\www\Portofolio Rizky\doc Rizky\Idn networker\Rizky Maulana Harahap Sertifikat Bootcamp Cyber Security Penetration Testing.pdf
+- Link Drive : https://drive.google.com/file/d/1F_C8pvpTqmpOJ2jit3DYZZvqKaup8dqa/view?usp=sharing
+
+--------------------------------------------------------------------------------
+PELATIHAN 4:
+--------------------------------------------------------------------------------
+Lembaga Pelatihan : Orbit Future Academy
+Program Pelatihan : Digital Transformation for ASEAN People & Climate Tech
+Kejuruan          : Manajemen & Rekayasa Teknologi Informasi
+Sub Kejuruan      : Transformasi Digital & Inovasi Teknologi
+Tipe Lokasi       : Daring (Online)
+Lokasi            : Jakarta, Indonesia
+Tanggal Mulai     : Juni 2025 (06/2025)
+Tanggal Berakhir  : Juli 2025 (07/2025)
+Deskripsi :
+Program pelatihan spesialisasi transformasi digital dan adopsi teknologi ramah iklim bagi kawasan ASEAN, ditandatangani oleh Dr.-Ing. Ilham Habibie, M.B.A.
+Sertifikat Pelatihan (File Upload):
+- File Lokal : C:\laragon\www\Portofolio Rizky\doc Rizky\Sertifikat Orbit\Certificate-1752754037.pdf
+- Link Drive : https://drive.google.com/drive/folders/1TSaxu1arYS3Zr8dsd3w5zraQgRY_2DNQ?usp=sharing
+
+
+================================================================================
+BAGIAN 4: TAMBAH SERTIFIKASI (CERTIFICATIONS DENGAN IBM LENGKAP)
+================================================================================
+
+--------------------------------------------------------------------------------
+SERTIFIKASI 1 (IBM SKILLSBUILD):
+--------------------------------------------------------------------------------
+Program Sertifikasi : Career Management Essentials & Professional Readiness
+Lembaga Sertifikasi : IBM (IBM SkillsBuild)
+Nilai               : 100 (Pass with Honor)
+Tanggal Dikeluarkan : Juli 2025 (07/2025)
+Tanggal Berakhir    : Berlaku Seumur Hidup
+Dokumen Sertifikasi (File Upload):
+- File Lokal : C:\laragon\www\Portofolio Rizky\doc Rizky\dicoding ibm\Completion Certificate _ SkillsBuild.pdf
+  (atau C:\laragon\www\Portofolio Rizky\doc Rizky\dicoding ibm\Rizky ibm.pdf)
+- Link Kredensial Credly: https://www.credly.com/badges/d1703236-4bb4-4ade-9f00-65956fc1c3d6/public_url
+
+--------------------------------------------------------------------------------
+SERTIFIKASI 2 (BNSP JUNIOR WEB PROGRAMMER):
+--------------------------------------------------------------------------------
+Program Sertifikasi : Junior Web Programmer (Uji Kompetensi Keahlian)
+Lembaga Sertifikasi : Badan Nasional Sertifikasi Profesi (BNSP) / LSP Universitas Siliwangi
+Nilai               : 100 (Kompeten)
+Tanggal Dikeluarkan : September 2026 (09/2026)
+Tanggal Berakhir    : September 2029 (09/2029)
+Dokumen Sertifikasi (File Upload):
+- File Bukti Proyek : C:\laragon\www\Portofolio Rizky\client\public\documentation\evidence-perpustakaan-dashboard.png
+- Link GitHub       : https://github.com/Rizky-777/Perpustakaan-Rizky
+
+--------------------------------------------------------------------------------
+SERTIFIKASI 3 (TEST AUTOMATION UNIVERSITY):
+--------------------------------------------------------------------------------
+Program Sertifikasi : Test Automation & Quality Engineering Specialization
+Lembaga Sertifikasi : Test Automation University / Applitools
+Nilai               : 100
+Tanggal Dikeluarkan : Juni 2024 (06/2024)
+Tanggal Berakhir    : Berlaku Seumur Hidup
+Dokumen Sertifikasi (File Upload):
+- File Lokal : C:\laragon\www\Portofolio Rizky\client\public\certificates\cert-tau-automation.jpg
+- Link Verifikasi Resmi : https://testautomationu.applitools.com/certificate/?id=343b439d
+
+--------------------------------------------------------------------------------
+SERTIFIKASI 4 (AMAZON WEB SERVICES):
+--------------------------------------------------------------------------------
+Program Sertifikasi : Introduction to Generative AI
+Lembaga Sertifikasi : Amazon Web Services (AWS Educate)
+Nilai               : 100
+Tanggal Dikeluarkan : Oktober 2024 (10/2024)
+Tanggal Berakhir    : Berlaku Seumur Hidup
+Dokumen Sertifikasi (File Upload):
+- File Lokal : C:\laragon\www\Portofolio Rizky\client\public\certificates\aws-educate-generative-ai.webp
+- Link Kredensial Credly: https://www.credly.com/badges/89003619-0b25-47eb-a42b-42fe05123f8a/public_url
+
+--------------------------------------------------------------------------------
+SERTIFIKASI 5 (ISC2 CYBERSECURITY):
+--------------------------------------------------------------------------------
+Program Sertifikasi : ISC2 Candidate — Certified in Cybersecurity
+Lembaga Sertifikasi : ISC2 (International Information System Security Certification Consortium)
+Nilai               : 100
+Tanggal Dikeluarkan : November 2024 (11/2024)
+Tanggal Berakhir    : November 2027 (11/2027)
+Dokumen Sertifikasi (File Upload):
+- File Lokal : C:\laragon\www\Portofolio Rizky\client\public\certificates\cert-isc2-cybersecurity.webp
+- Link Kredensial Credly: https://www.credly.com/badges/0b78d3b8-c59f-4937-bb5a-4f78b65aa8c6/public_url
+
+--------------------------------------------------------------------------------
+SERTIFIKASI 6 (DICODING MLOPS):
+--------------------------------------------------------------------------------
+Program Sertifikasi : Membangun Sistem Machine Learning (Production MLOps)
+Lembaga Sertifikasi : Dicoding Indonesia
+Nilai               : 100
+Tanggal Dikeluarkan : Juni 2026 (06/2026)
+Tanggal Berakhir    : Juni 2029 (06/2029)
+Dokumen Sertifikasi (File Upload):
+- File Lokal : C:\laragon\www\Portofolio Rizky\client\public\certificates\cert-dicoding-membangun-sistem-ml.webp
+- Link Verifikasi Resmi : https://www.dicoding.com/certificates/MEPJOGLKLZ3V
+
+
+================================================================================
+BAGIAN 5: TAMBAH PENCAPAIAN (AWARDS - PIJAK MENGGANTIKAN HUMALA)
+================================================================================
+
+--------------------------------------------------------------------------------
+PENCAPAIAN 1 (PENGGANTI HUMALA -> PROGRAM PIJAK):
+--------------------------------------------------------------------------------
+Nama Pencapaian           : Lulus Penuh Program PIJAK AI Engineer (Nilai Capstone 96/100)
+Penerbit / Penyelenggara  : Pijar Camp × IBM SkillsBuild × Dicoding Indonesia
+Tanggal Pencapaian        : Juli 2026 (07/2026)
+Deskripsi                 :
+Menyelesaikan 900+ jam pelatihan spesialisasi AI Engineering (Machine Learning, Deep Learning, MLOps, dan NLP) serta meraih nilai luar biasa 96/100 pada Proyek Akhir Capstone MLOps Credit Scoring System (Sertifikat No: PIJAK/GRAD/XXVI-07/APC313D6Y0022).
+Dokumen Terkait (File Upload):
+- File Lokal : C:\laragon\www\Portofolio Rizky\client\public\certificates\cert-dicoding-pijak-grad.webp
+- Link Drive : https://drive.google.com/file/d/1-Xo_686e8yIMQ3uIX2_c_sqO7DOLp82m/view?usp=sharing
+
+--------------------------------------------------------------------------------
+PENCAPAIAN 2:
+--------------------------------------------------------------------------------
+Nama Pencapaian           : Nilai Evaluasi Kinerja 97.86/100 & Surat Rekomendasi Kerja Resmi
+Penerbit / Penyelenggara  : PT Brighton Real Estate Indonesia (Brighton Paradise PD 04)
+Tanggal Pencapaian        : September 2025 (09/2025)
+Deskripsi                 :
+Meraih predikat kinerja A+ (97.86/100) dan nilai sempurna 100 pada penguasaan tugas serta inisiatif. Diberikan Surat Rekomendasi Kerja resmi (No: 001/DM/BRBP-04/9/2025) oleh Business Manager Copernicus Ivanojulio, ST, C.CT atas ketelitian dan akurasi tinggi dalam manajemen database properti.
+Dokumen Terkait (File Upload):
+- File Lokal : C:\laragon\www\Portofolio Rizky\doc Rizky\Brightoon\[Rizky] Surat Rekomendasi Kerja Brighton.pdf
+- Link Drive : https://drive.google.com/file/d/1MxibRl5NqOGUtlBOk7PK_lxEAmTDRd_A/view?usp=sharing
+
+--------------------------------------------------------------------------------
+PENCAPAIAN 3:
+--------------------------------------------------------------------------------
+Nama Pencapaian           : Publikasi Artikel Ilmiah Terakreditasi Nasional (Sinta 2)
+Penerbit / Penyelenggara  : Jurnal Ilmiah Teknologi Informasi Terapan (JITET) Universitas Lampung
+Tanggal Pencapaian        : April 2025 (04/2025)
+Deskripsi                 :
+Penulis riset ilmiah terpublikasi berjudul "Rancang Bangun Sistem Rekomendasi Film Berbasis Konten Menggunakan Algoritma Cosine Similarity dan TF-IDF" yang berhasil terbit pada Jurnal Ilmiah JITET Sinta 2.
+Dokumen Terkait (File Upload):
+- Link Jurnal Resmi: https://journal.eng.unila.ac.id/index.php/jitet/article/view/6577
+- Link GitHub Code : https://github.com/Rizky-777/Flask-Movie-Recommendation-JITET
+
+--------------------------------------------------------------------------------
+PENCAPAIAN 4:
+--------------------------------------------------------------------------------
+Nama Pencapaian           : Dean's List Academic Honor (IPK 3.75 / 4.00)
+Penerbit / Penyelenggara  : Fakultas Teknik, Universitas Siliwangi
+Tanggal Pencapaian        : Februari 2026 (02/2026)
+Deskripsi                 :
+Meraih predikat lulusan berprestasi akademik tinggi pada program studi S1 Sistem Informasi Universitas Siliwangi dengan Indeks Prestasi Kumulatif (IPK) 3.75 dari skala 4.00.
+Dokumen Terkait (File Upload):
+- File Lokal : C:\laragon\www\Portofolio Rizky\doc Rizky\TRANSKRIP_SEMENTARA_227007098.pdf
+- Link Drive : https://drive.google.com/file/d/1vATIkWLxIdXDE3hnHuvX9mGM9M-fCsXk/view?usp=sharing
+
+
+================================================================================
+BAGIAN 7: KEAHLIAN (SKILLS)
+================================================================================
+(Pilih satu per satu di kotak pencarian SIAPkerja Kemnaker)
+
+1. Python
+2. Machine Learning
+3. Deep Learning
+4. Natural Language Processing (NLP)
+5. Computer Vision
+6. Scikit-Learn
+7. TensorFlow
+8. Pandas
+9. NumPy
+10. Data Analysis
+11. Data Visualization
+12. Power BI
+13. Microsoft Excel
+14. SQL
+15. MySQL
+16. PostgreSQL
+17. PHP
+18. Laravel
+19. JavaScript
+20. TypeScript
+21. HTML
+22. CSS
+23. Tailwind CSS
+24. React.js
+25. React Native
+26. RESTful API
+27. Web Development
+28. Git
+29. GitHub
+30. Postman
+31. Docker
+32. Linux
+33. CI/CD
+34. Cybersecurity
+35. Penetration Testing
+36. Wireshark
+37. Nmap
+38. Burp Suite
+39. Software Testing
+40. Quality Assurance (QA)
+41. IoT (Internet of Things)
+42. Cloud Computing
+43. AWS
+44. Business Process Automation
+45. n8n
+46. Problem Solving
+47. Analytical Thinking
+48. Agile Methodology
+49. Technical Documentation
+50. Team Collaboration
+
+================================================================================
+SELESAI - DATA SUDAH SESUAI DENGAN SELURUH CV & PERMINTAAN ANDA!
+================================================================================

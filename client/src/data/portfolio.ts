@@ -737,6 +737,30 @@ export const experience = [
       "Published applied machine learning research in Jurnal Ilmiah Teknologi Informasi Terapan (JITET) Sinta 2.",
     ],
   },
+  {
+    type: "Work",
+    organization: "PT Epson Indonesia",
+    role: "Intern Technical Support & Industrial Maintenance",
+    date: "Jan 2020 – Mar 2020",
+    location: "Kawasan Industri EJIP, Cikarang, Bekasi",
+    details: [
+      "Conducted routine preventive maintenance and technical troubleshooting on industrial precision cooling machinery and HVAC units.",
+      "Assisted senior technicians in diagnosing mechanical and electrical cooling system disturbances, ensuring optimal equipment uptime.",
+      "Prepared periodic maintenance service logs complying with industrial manufacturing operating standards.",
+    ],
+  },
+  {
+    type: "Work",
+    organization: "PLN (Perusahaan Listrik Negara)",
+    role: "Intern Electrical Infrastructure Technician",
+    date: "Agu 2019 – Okt 2019",
+    location: "Bekasi, Jawa Barat",
+    details: [
+      "Participated in the installation, safety inspections, and preventive maintenance of low-voltage electrical distribution systems under senior engineer supervision.",
+      "Gained hands-on field experience in circuit breaker maintenance, earthing/grounding verification, and distribution panel troubleshooting.",
+      "Strictly adhered to occupational safety and health (K3) regulations for electrical infrastructure.",
+    ],
+  },
 ] as const;
 
 export const awards = [
@@ -873,7 +897,7 @@ export const certifications = [
     description:
       "Specialized training in Digital Transformation for ASEAN People and Digital Technology for Climate Change signed by Dr.-Ing. Ilham Habibie, M.B.A.",
     credential: "/certificates/cert-orbit-digital-transformation.webp",
-    verifyUrl: "https://drive.google.com/drive/folders/1YPUC5ujR1qQ-dhA2WQUp8FbOxh1ve_H5?usp=sharing",
+    verifyUrl: "https://drive.google.com/drive/folders/1TSaxu1arYS3Zr8dsd3w5zraQgRY_2DNQ?usp=sharing",
   },
   {
     name: "Membangun Sistem Machine Learning (Production MLOps)",

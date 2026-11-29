@@ -416,7 +416,7 @@ export const documentationItems: readonly DocumentationItem[] = [
     image: "/documentation/evidence-orbit-academy.png",
     date: "2025",
     tag: "Orbit Academy",
-    link: "https://drive.google.com/drive/folders/1YPUC5ujR1qQ-dhA2WQUp8FbOxh1ve_H5?usp=sharing",
+    link: "https://drive.google.com/drive/folders/1TSaxu1arYS3Zr8dsd3w5zraQgRY_2DNQ?usp=sharing",
   },
   {
     id: "tau-test-automation",
