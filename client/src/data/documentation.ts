@@ -87,8 +87,8 @@ export const documentationItems: readonly DocumentationItem[] = [
       id: "Antarmuka Web Recommender System Film — Publikasi Jurnal JITET",
     },
     description: {
-      en: "Interactive Python Flask web interface recommending movies based on plot overviews utilizing Content-Based Filtering, peer-reviewed and published in Jurnal JITET (SINTA 2).",
-      id: "Antarmuka web interaktif Python Flask merekomendasikan film berdasarkan sinopsis menggunakan Content-Based Filtering, diterbitkan di Jurnal Ilmiah JITET (SINTA 2).",
+      en: "Interactive Python Flask web interface recommending movies based on plot overviews utilizing Content-Based Filtering, peer-reviewed and published in Jurnal JITET (SINTA 5).",
+      id: "Antarmuka web interaktif Python Flask merekomendasikan film berdasarkan sinopsis menggunakan Content-Based Filtering, diterbitkan di Jurnal Ilmiah JITET (SINTA 5).",
     },
     image: "/documentation/evidence-jurnal-recsys-web.png",
     date: "2025",
@@ -111,7 +111,7 @@ export const documentationItems: readonly DocumentationItem[] = [
     },
     image: "/documentation/evidence-jurnal-recsys-diagram.png",
     date: "2025",
-    tag: "JITET Sinta 2",
+    tag: "JITET Sinta 5",
     link: "https://journal.eng.unila.ac.id/index.php/jitet/article/view/6577",
   },
   {

@@ -51,7 +51,7 @@ Sarjana Sistem Informasi Universitas Siliwangi (IPK 3.75) dengan kompetensi lint
 
 Memimpin secara mandiri perancangan dan pengembangan Fleet Monitoring System berbasis web (Laravel, MySQL, Leaflet Maps, Geofencing Haversine 500m) untuk memantau 10+ armada truk distribusi secara real-time — termasuk pembersihan dan pengelolaan data operasional, penyusunan dashboard kinerja, pembuatan template laporan otomatis, serta pengujian sistem lengkap (UAT, Black-Box Testing, Equivalence Partitioning, Boundary Value Analysis, Playwright E2E) dengan dokumentasi bug terstruktur menggunakan PowerShell (PS1).
 
-Meraih nilai evaluasi kinerja 97.86/100 (Predikat A+) beserta Surat Rekomendasi Kerja Resmi dari Business Manager PT Brighton Real Estate Indonesia atas akurasi tinggi dalam manajemen integritas database properti. Mempublikasikan riset ilmiah pada Jurnal JITET Sinta 2 Universitas Lampung. Meraih IPK 3.75 / 4.00 (Dean's List, Fakultas Teknik Universitas Siliwangi).
+Meraih nilai evaluasi kinerja 97.86/100 (Predikat A+) beserta Surat Rekomendasi Kerja Resmi dari Business Manager PT Brighton Real Estate Indonesia atas akurasi tinggi dalam manajemen integritas database properti. Mempublikasikan riset ilmiah pada Jurnal JITET Sinta 5 Universitas Lampung. Meraih IPK 3.75 / 4.00 (Dean's List, Fakultas Teknik Universitas Siliwangi).
 
 Tersertifikasi internasional dengan nilai sempurna: Test Automation University / Applitools — QA Engineering (100), ISC2 — Cybersecurity (100), AWS Educate — Generative AI (100), IBM SkillsBuild — Professional Readiness (100), Dicoding — Production MLOps (100). Lulus Samsung Innovation Campus Batch 7 (97/100, 300+ jam) dan Program PIJAK AI Engineer IBM × Dicoding (Capstone 96/100, 900+ jam: ML, Deep Learning, NLP LinearSVC 93.78%, MLOps CI/CD).
 
@@ -338,11 +338,11 @@ Dokumen Terkait (File Upload):
 --------------------------------------------------------------------------------
 PENCAPAIAN 3:
 --------------------------------------------------------------------------------
-Nama Pencapaian           : Publikasi Artikel Ilmiah Terakreditasi Nasional (Sinta 2)
+Nama Pencapaian           : Publikasi Artikel Ilmiah Terakreditasi Nasional (Sinta 5)
 Penerbit / Penyelenggara  : Jurnal Ilmiah Teknologi Informasi Terapan (JITET) Universitas Lampung
 Tanggal Pencapaian        : April 2025 (04/2025)
 Deskripsi                 :
-Penulis riset ilmiah terpublikasi berjudul "Rancang Bangun Sistem Rekomendasi Film Berbasis Konten Menggunakan Algoritma Cosine Similarity dan TF-IDF" yang berhasil terbit pada Jurnal Ilmiah JITET Sinta 2.
+Penulis riset ilmiah terpublikasi berjudul "Rancang Bangun Sistem Rekomendasi Film Berbasis Konten Menggunakan Algoritma Cosine Similarity dan TF-IDF" yang berhasil terbit pada Jurnal Ilmiah JITET Sinta 5.
 Dokumen Terkait (File Upload):
 - Link Jurnal Resmi: https://journal.eng.unila.ac.id/index.php/jitet/article/view/6577
 - Link GitHub Code : https://github.com/Rizky-777/Flask-Movie-Recommendation-JITET

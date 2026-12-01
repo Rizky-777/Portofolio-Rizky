@@ -181,7 +181,7 @@ add_header(doc)
 add_heading(doc, "RINGKASAN PROFESIONAL")
 add_body(
     doc,
-    "Sarjana Sistem Informasi dari Universitas Siliwangi (IPK 3.75 / 4.00) dengan keahlian mendalam pada Manajemen Data Operasional, Dashboard Kinerja KPI, dan Rekayasa Pengujian Perangkat Lunak (Software QA Testing), didukung penguasaan sistem web dan kecerdasan buatan terapan. Berpengalaman memimpin perancangan Fleet Monitoring System (Laravel 12, MySQL, Leaflet Maps, Geofencing Haversine 500m) untuk 10+ armada truk distribusi harian di PT Humala Giat Mandiri menggunakan metodologi RAD—mencakup pembersihan data operasional, perancangan dashboard kinerja, pembuatan template laporan berkala, kajian kebutuhan aplikasi, serta pelaksanaan siklus pengujian penuh (UAT, Black-Box Testing, Equivalence Partitioning, Boundary Value Analysis, Playwright E2E automation) dan dokumentasi bug terstruktur dengan PowerShell (PS1). Meraih nilai evaluasi kinerja istimewa 97.86 / 100 (Predikat A+) beserta Surat Rekomendasi Kerja resmi dari Brighton Real Estate atas integritas dan akurasi tinggi dalam manajemen database properti. Penulis riset ilmiah terpublikasi di Jurnal JITET Sinta 2 Universitas Lampung. Tersertifikasi internasional: Test Automation University (100), ISC2 Cybersecurity (100), AWS Generative AI (100), IBM SkillsBuild (100), Dicoding Production MLOps (100), serta Test of English Language Proficiency (TELP Band Score 443)."
+    "Sarjana Sistem Informasi dari Universitas Siliwangi (IPK 3.75 / 4.00) dengan keahlian mendalam pada Manajemen Data Operasional, Dashboard Kinerja KPI, dan Rekayasa Pengujian Perangkat Lunak (Software QA Testing), didukung penguasaan sistem web dan kecerdasan buatan terapan. Berpengalaman memimpin perancangan Fleet Monitoring System (Laravel 12, MySQL, Leaflet Maps, Geofencing Haversine 500m) untuk 10+ armada truk distribusi harian di PT Humala Giat Mandiri menggunakan metodologi RAD—mencakup pembersihan data operasional, perancangan dashboard kinerja, pembuatan template laporan berkala, kajian kebutuhan aplikasi, serta pelaksanaan siklus pengujian penuh (UAT, Black-Box Testing, Equivalence Partitioning, Boundary Value Analysis, Playwright E2E automation) dan dokumentasi bug terstruktur dengan PowerShell (PS1). Meraih nilai evaluasi kinerja istimewa 97.86 / 100 (Predikat A+) beserta Surat Rekomendasi Kerja resmi dari Brighton Real Estate atas integritas dan akurasi tinggi dalam manajemen database properti. Penulis riset ilmiah terpublikasi di Jurnal JITET Sinta 5 Universitas Lampung. Tersertifikasi internasional: Test Automation University (100), ISC2 Cybersecurity (100), AWS Generative AI (100), IBM SkillsBuild (100), Dicoding Production MLOps (100), Orbit Future Academy, serta Test of English Language Proficiency (TELP Band Score 443)."
 )
 
 # 2. PENGALAMAN KERJA & REKAYASA INDUSTRI
@@ -254,6 +254,7 @@ add_body(doc, "Nilai Akhir Ijazah: 83.21 / 100 • Fokus Keilmuan: Sistem Kendal
 add_heading(doc, "PELATIHAN & PENGEMBANGAN TALENTA TERSTRUKTUR")
 add_bullet(doc, "Samsung Innovation Campus Batch 7 (Samsung Electronics Indonesia, 2025–2026): Pelatihan intensif Coding, Mobile App Development, Kecerdasan Buatan (AI), dan Capstone Project.")
 add_bullet(doc, "Pijak × IBM SkillsBuild — AI Engineer (Dicoding Indonesia, 2026): 900+ jam pelatihan terstruktur Machine Learning, Deep Learning, Computer Vision, NLP, dan MLOps Production Pipeline.")
+add_bullet(doc, "Orbit Future Academy (Jul 2025): Pelatihan Digital Transformation for ASEAN People & Digital Technology for Climate Change oleh Dr.-Ing. Ilham Habibie, M.B.A.")
 add_bullet(doc, "AWS re/Start Graduate (Amazon Web Services, 2025): Program komputasi awan global berfokus pada infrastruktur AWS Cloud, arsitektur Linux/Ubuntu, jaringan, dan keamanan.")
 add_bullet(doc, "ID-Networkers Cyber Security Bootcamp (2026): Pengujian penetrasi aplikasi web (OWASP Top 10), Android Penetration Testing (JADX & Apktool), dan pengerasan keamanan server.")
 add_bullet(doc, "Complete Python Bootcamp from Zero to Hero (Udemy, 2025): Pemrograman berorientasi objek (OOP), algoritma struktur data, dan automasi sistem.")
@@ -263,10 +264,10 @@ add_heading(doc, "PRESTASI & PENGHARGAAN KOMPETITIF")
 prestasi_items = [
     "Digitalisasi Logistik Industri — Sukses mengimplementasikan Haversine Geofencing di PT Humala Giat Mandiri (Mei – Nov 2026)",
     "Surat Rekomendasi Kerja & Evaluasi 97.86/100 — Predikat Sangat Memuaskan (Nilai 100 Inisiatif & Teknis) Brighton Paradise (2025)",
-    "Publikasi Karya Ilmiah — Sistem Rekomendasi ML di Jurnal Ilmiah JITER Universitas Lampung (2025)",
+    "Publikasi Karya Ilmiah — Sistem Rekomendasi ML di Jurnal Ilmiah JITET (Sinta 5) Universitas Lampung (2025)",
     "Top Cohort Samsung Innovation Campus — Platform Mobile PlantCare (Samsung Electronics Indonesia, 2025–2026)",
     "High-Accuracy Deep Learning Modeling — Akurasi >96% Klasifikasi Computer Vision (Pijak × IBM SkillsBuild, 2026)",
-    "Prestasi Akademik — IPK 3.74 / 4.00 Program Studi S1 Sistem Informasi Universitas Siliwangi"
+    "Prestasi Akademik — IPK 3.75 / 4.00 Program Studi S1 Sistem Informasi Universitas Siliwangi"
 ]
 add_2col_grid(doc, prestasi_items)
 
@@ -275,6 +276,8 @@ add_heading(doc, "SERTIFIKASI RESMI")
 sertifikasi_items = [
     "Test of English Language Proficiency (TELP) — Band Score 443 (2026)",
     "Test Automation & QA Engineering Specialization — TAU (2024)",
+    "IBM SkillsBuild — Career Management Essentials, Nilai 100 (2025)",
+    "Orbit Future Academy — Digital Transformation & Climate Tech (Jul 2025)",
     "Samsung Innovation Campus Batch 7 — Nilai 97.00 (2025–2026)",
     "AI Engineer Program (900+ Jam) — Capstone 96, IBM × Dicoding (2026)",
     "AWS re/Start Graduate — Amazon Web Services (2025)",

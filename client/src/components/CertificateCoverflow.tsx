@@ -4,10 +4,14 @@ import { TechIcon } from "./TechIcon";
 
 export interface CoverflowCertificate {
   readonly name: string;
+  readonly nameId?: string;
   readonly issuer: string;
   readonly date: string;
+  readonly dateId?: string;
   readonly description: string;
+  readonly descriptionId?: string;
   readonly tag: string;
+  readonly tagId?: string;
   readonly credential: string;
   readonly verifyUrl?: string;
 }
@@ -15,6 +19,7 @@ export interface CoverflowCertificate {
 interface CertificateCoverflowProps {
   items: readonly CoverflowCertificate[];
   viewLabel: string;
+  language?: "en" | "id";
   previousLabel?: string;
   nextLabel?: string;
 }
@@ -37,6 +42,7 @@ function circularOffset(index: number, active: number, total: number) {
 export function CertificateCoverflow({
   items,
   viewLabel,
+  language = "en",
   previousLabel = "Previous certificate",
   nextLabel = "Next certificate",
 }: CertificateCoverflowProps) {
@@ -167,18 +173,20 @@ export function CertificateCoverflow({
 
               <div className="flex min-h-0 flex-1 flex-col px-2 sm:px-3 pb-1 sm:pb-2 pt-3 sm:pt-5">
                 <span className="mono-type w-fit rounded-full bg-neutral-100 dark:bg-neutral-800 px-2.5 sm:px-3 py-0.5 sm:py-1 text-[0.55rem] sm:text-[0.6rem] font-bold uppercase tracking-[0.14em] text-neutral-700 dark:text-neutral-300">
-                  {item.tag}
+                  {language === "id" && item.tagId ? item.tagId : item.tag}
                 </span>
                 <h3 className="display-type mt-2 sm:mt-4 line-clamp-2 sm:line-clamp-3 text-base sm:text-[1.45rem] font-bold leading-tight sm:leading-[1.15] tracking-[-0.03em] sm:tracking-[-0.04em] text-neutral-950 dark:text-white">
-                  {item.name}
+                  {language === "id" && item.nameId ? item.nameId : item.name}
                 </h3>
-                <p className="mt-1.5 sm:mt-3 line-clamp-2 sm:line-clamp-3 text-xs sm:text-sm leading-snug sm:leading-6 text-neutral-600 dark:text-neutral-400">{item.description}</p>
+                <p className="mt-1.5 sm:mt-3 line-clamp-2 sm:line-clamp-3 text-xs sm:text-sm leading-snug sm:leading-6 text-neutral-600 dark:text-neutral-400">
+                  {language === "id" && item.descriptionId ? item.descriptionId : item.description}
+                </p>
 
                 <div className="mt-auto flex items-center justify-between gap-2 sm:gap-3 border-t border-neutral-200 dark:border-neutral-800 pt-2.5 sm:pt-4">
                   <div className="min-w-0">
                     <p className="truncate text-[0.72rem] sm:text-xs font-semibold text-neutral-900 dark:text-neutral-100">{item.issuer}</p>
                     <p className="mono-type mt-0.5 text-[0.58rem] sm:text-[0.62rem] font-semibold uppercase tracking-[0.08em] text-neutral-500">
-                      {item.date}
+                      {language === "id" && item.dateId ? item.dateId : item.date}
                     </p>
                   </div>
                   {(hasImage || item.verifyUrl) && isActive && (
@@ -191,12 +199,12 @@ export function CertificateCoverflow({
                     >
                       {item.verifyUrl
                         ? item.verifyUrl.includes("credly.com")
-                          ? "Verify on Credly"
+                          ? language === "id" ? "Verifikasi Credly" : "Verify on Credly"
                           : item.verifyUrl.includes("dicoding.com")
-                          ? "Verify on Dicoding"
+                          ? language === "id" ? "Verifikasi Dicoding" : "Verify on Dicoding"
                           : item.verifyUrl.includes("academy.claude.com")
-                          ? "Verify on Claude Academy"
-                          : "Verify Credential"
+                          ? language === "id" ? "Verifikasi Claude" : "Verify on Claude Academy"
+                          : language === "id" ? "Lihat Kredensial" : "Verify Credential"
                         : viewLabel}{" "}
                       <ArrowUpRight className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
                     </a>
@@ -253,10 +261,12 @@ export function CertificateCoverflow({
           </div>
           <div>
             <h4 className="display-type text-sm sm:text-base font-bold text-neutral-950 dark:text-white leading-snug">
-              Credly Verified Badge Wallet
+              {language === "id" ? "Dompet Lencana Terverifikasi Credly" : "Credly Verified Badge Wallet"}
             </h4>
             <p className="mono-type text-[0.68rem] sm:text-xs text-neutral-500 dark:text-neutral-400">
-              18 Verified Badges · Google Cloud, AWS, IBM &amp; Microsoft
+              {language === "id"
+                ? "18 Lencana Terverifikasi · Google Cloud, AWS, IBM & Microsoft"
+                : "18 Verified Badges · Google Cloud, AWS, IBM & Microsoft"}
             </p>
           </div>
         </div>
@@ -267,7 +277,7 @@ export function CertificateCoverflow({
             rel="noreferrer"
             className="inline-flex flex-1 sm:flex-initial items-center justify-center gap-1.5 rounded-full border border-neutral-300 dark:border-neutral-700 bg-neutral-100 dark:bg-neutral-800 px-4 py-2.5 text-xs sm:text-sm font-semibold text-neutral-900 dark:text-neutral-100 shadow-2xs hover:bg-neutral-200 dark:hover:bg-neutral-700 transition active:scale-95"
           >
-            Public Badge <ArrowUpRight className="h-3.5 w-3.5" />
+            {language === "id" ? "Lencana Publik" : "Public Badge"} <ArrowUpRight className="h-3.5 w-3.5" />
           </a>
           <a
             href="https://www.credly.com/users/rizky-maulana-harahap"
@@ -275,7 +285,7 @@ export function CertificateCoverflow({
             rel="noreferrer"
             className="inline-flex flex-1 sm:flex-initial items-center justify-center gap-2 rounded-full bg-neutral-950 dark:bg-white px-5 py-2.5 text-xs sm:text-sm font-bold text-white dark:text-neutral-950 shadow-xs hover:bg-neutral-800 dark:hover:bg-neutral-200 transition active:scale-95"
           >
-            View All 18 Badges on Credly <ArrowUpRight className="h-4 w-4" />
+            {language === "id" ? "Lihat Semua 18 Lencana di Credly" : "View All 18 Badges on Credly"} <ArrowUpRight className="h-4 w-4" />
           </a>
         </div>
       </div>

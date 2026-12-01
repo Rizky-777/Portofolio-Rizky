@@ -1532,7 +1532,11 @@ export default function Home() {
             <div className="mt-8 grid gap-6 md:grid-cols-2">
               {featuredProjects.map((project, index) => {
                 const isPrivate = Boolean(project.isPrivate);
-                const primaryCategory = project.category.split("·")[0]?.trim() || project.category;
+                const pTitle = language === "id" && project.titleId ? project.titleId : project.title;
+                const pCategory = language === "id" && project.categoryId ? project.categoryId : project.category;
+                const pDate = language === "id" && project.dateId ? project.dateId : project.date;
+                const pShort = language === "id" && project.shortDescriptionId ? project.shortDescriptionId : project.shortDescription;
+                const primaryCategory = pCategory.split("·")[0]?.trim() || pCategory;
                 const visibleTechs = project.technologies.slice(0, 4);
                 const extraTechCount = Math.max(0, project.technologies.length - 4);
 
@@ -1548,7 +1552,7 @@ export default function Home() {
                         setSelectedProject(project);
                       }
                     }}
-                    aria-label={isPrivate ? project.title : `${language === "en" ? "View details for" : "Lihat detail proyek"} ${project.title}`}
+                    aria-label={isPrivate ? pTitle : `${language === "en" ? "View details for" : "Lihat detail proyek"} ${pTitle}`}
                     className={`motion-card group relative flex flex-col justify-between overflow-hidden rounded-xl border border-neutral-300 dark:border-neutral-800 bg-white dark:bg-neutral-900 text-left shadow-xs transition duration-300 ${
                       isPrivate
                         ? "cursor-default"
@@ -1630,20 +1634,20 @@ export default function Home() {
                       <div>
                         <div className="flex flex-wrap items-center justify-between gap-2">
                           <span className="mono-type text-[0.58rem] font-bold uppercase tracking-[0.12em] text-neutral-500 dark:text-neutral-400">
-                            {project.category}
+                            {pCategory}
                           </span>
                           <span className="mono-type text-[0.58rem] font-semibold uppercase tracking-[0.1em] text-neutral-400 dark:text-neutral-500">
-                            {project.date}
+                            {pDate}
                           </span>
                         </div>
 
                         <h3 className="display-type mt-2 text-lg sm:text-xl font-bold tracking-[-0.035em] text-neutral-950 dark:text-white leading-snug line-clamp-2 group-hover:text-sky-600 dark:group-hover:text-sky-400 transition-colors">
-                          {project.title}
+                          {pTitle}
                         </h3>
 
                         {/* Concise 2-Line Summary on Main Card */}
                         <p className="mt-2.5 text-xs sm:text-[0.82rem] leading-relaxed text-neutral-600 dark:text-neutral-400 line-clamp-2">
-                          {project.shortDescription}
+                          {pShort}
                         </p>
                       </div>
 
@@ -1681,7 +1685,7 @@ export default function Home() {
                                   className="flex-1 sm:flex-none inline-flex min-h-[38px] sm:min-h-0 items-center justify-center gap-1.5 rounded-lg border border-neutral-900 bg-neutral-950 px-3.5 py-2 sm:py-1.5 text-xs font-bold text-white shadow-xs transition hover:bg-neutral-800 dark:border-white dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200"
                                 >
                                   {project.links.demo.includes("journal") || project.links.demo.includes("jitet")
-                                    ? (language === "en" ? "Journal Article (Sinta 2)" : "Artikel Jurnal (Sinta 2)")
+                                    ? (language === "en" ? "Journal Article (Sinta 5)" : "Artikel Jurnal (Sinta 5)")
                                     : (language === "en" ? "View Live Demo" : "Lihat Demo Live")}{" "}
                                   <ArrowUpRight className="h-3.5 w-3.5" />
                                 </a>
@@ -1763,20 +1767,20 @@ export default function Home() {
                           <DialogHeader>
                             <div className="flex flex-wrap items-center gap-2 mb-2">
                               <span className="mono-type rounded-md border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-800 px-2.5 py-0.5 text-[0.6rem] font-bold uppercase tracking-[0.12em] text-neutral-900 dark:text-neutral-100 shadow-2xs">
-                                {selectedProject.category}
+                                {language === "id" && selectedProject.categoryId ? selectedProject.categoryId : selectedProject.category}
                               </span>
                               <span className="mono-type rounded-md border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 text-[0.58rem] font-bold uppercase tracking-[0.12em] text-emerald-700 dark:text-emerald-400">
                                 ● {statusLabel}
                               </span>
                               <span className="mono-type text-[0.62rem] font-semibold uppercase tracking-[0.1em] text-neutral-500 dark:text-neutral-400">
-                                {selectedProject.date}
+                                {language === "id" && selectedProject.dateId ? selectedProject.dateId : selectedProject.date}
                               </span>
                             </div>
                             <DialogTitle className="display-type text-lg sm:text-2xl md:text-[1.7rem] font-bold tracking-[-0.035em] sm:tracking-[-0.04em] text-neutral-950 dark:text-white leading-tight text-left">
-                              {selectedProject.title}
+                              {language === "id" && selectedProject.titleId ? selectedProject.titleId : selectedProject.title}
                             </DialogTitle>
                             <DialogDescription className="sr-only">
-                              {selectedProject.shortDescription}
+                              {language === "id" && selectedProject.shortDescriptionId ? selectedProject.shortDescriptionId : selectedProject.shortDescription}
                             </DialogDescription>
                           </DialogHeader>
                         </div>
@@ -1812,12 +1816,12 @@ export default function Home() {
                               {language === "en" ? "// Project Overview & Architecture" : "// Ringkasan Proyek & Arsitektur"}
                             </h4>
                             <p className="mt-2.5 text-sm sm:text-[0.92rem] leading-7 text-neutral-700 dark:text-neutral-300 whitespace-pre-line">
-                              <FormattedText text={selectedProject.description} />
+                              <FormattedText text={language === "id" && selectedProject.descriptionId ? selectedProject.descriptionId : selectedProject.description} />
                             </p>
                           </div>
 
                           {/* Key Contributions & Achievements Bullet Points */}
-                          {selectedProject.highlights && selectedProject.highlights.length > 0 ? (
+                          {(language === "id" && selectedProject.highlightsId ? selectedProject.highlightsId : selectedProject.highlights)?.length ? (
                             <div>
                               <h4 className="mono-type text-[0.64rem] font-bold uppercase tracking-[0.15em] text-neutral-500 dark:text-neutral-400">
                                 {language === "en"
@@ -1825,7 +1829,7 @@ export default function Home() {
                                   : "// Kontribusi & Pencapaian Teknis Utama"}
                               </h4>
                               <ul className="mt-3 space-y-2.5">
-                                {selectedProject.highlights.map((item) => (
+                                {(language === "id" && selectedProject.highlightsId ? selectedProject.highlightsId : selectedProject.highlights)!.map((item) => (
                                   <li
                                     key={item}
                                     className="flex items-start gap-3 text-xs sm:text-sm leading-6 text-neutral-700 dark:text-neutral-300"
@@ -1843,14 +1847,14 @@ export default function Home() {
                           ) : null}
 
                           {/* Measurable Impact / Result Callout */}
-                          {selectedProject.result ? (
+                          {(language === "id" && selectedProject.resultId ? selectedProject.resultId : selectedProject.result) ? (
                             <div className="rounded-xl border border-neutral-300 dark:border-neutral-800 bg-neutral-50/90 dark:bg-neutral-800/50 p-4 sm:p-5">
                               <div className="flex items-center gap-2 mono-type text-[0.6rem] font-bold uppercase tracking-[0.14em] text-neutral-900 dark:text-white">
                                 <Sparkles className="h-3.5 w-3.5 text-sky-600 dark:text-sky-400" />
                                 {language === "en" ? "Verified Outcome & Impact" : "Hasil & Dampak Terukur"}
                               </div>
                               <p className="mt-1.5 text-xs sm:text-sm font-medium leading-6 text-neutral-800 dark:text-neutral-200">
-                                <FormattedText text={selectedProject.result} />
+                                <FormattedText text={(language === "id" && selectedProject.resultId ? selectedProject.resultId : selectedProject.result)!} />
                               </p>
                             </div>
                           ) : null}
@@ -1905,7 +1909,7 @@ export default function Home() {
                                 className="flex-1 sm:flex-none justify-center inline-flex items-center gap-1.5 rounded-lg bg-neutral-950 dark:bg-white px-4 py-2.5 sm:py-2 text-xs font-bold text-white dark:text-neutral-950 shadow-xs transition hover:bg-neutral-800 dark:hover:bg-neutral-200"
                               >
                                 {selectedProject.links.demo.includes("journal") || selectedProject.links.demo.includes("jitet")
-                                  ? (language === "en" ? "View Journal Paper (Sinta 2)" : "Buka Publikasi Jurnal (Sinta 2)")
+                                  ? (language === "en" ? "View Journal Paper (Sinta 5)" : "Buka Publikasi Jurnal (Sinta 5)")
                                   : (language === "en" ? "View Live Demo" : "Buka Demo Live")}
                                 <ArrowUpRight className="h-3.5 w-3.5" />
                               </a>
@@ -1981,10 +1985,10 @@ export default function Home() {
                       <div>
                         <div className="flex flex-wrap items-center gap-2">
                           <p className="mono-type text-[0.58rem] font-semibold uppercase tracking-[0.12em] text-neutral-500">
-                            {project.date}
+                            {language === "id" && project.dateId ? project.dateId : project.date}
                           </p>
                           <span className="mono-type rounded border border-neutral-200 dark:border-neutral-800 bg-neutral-100 dark:bg-neutral-800 px-2 py-0.5 text-[0.55rem] font-bold uppercase tracking-[0.08em] text-neutral-700 dark:text-neutral-300">
-                            {project.category}
+                            {language === "id" && project.categoryId ? project.categoryId : project.category}
                           </span>
                         </div>
                         <h4
@@ -1992,7 +1996,7 @@ export default function Home() {
                           className="display-type mt-2 text-lg sm:text-xl font-bold tracking-[-0.04em] text-neutral-950 dark:text-white cursor-pointer hover:underline decoration-neutral-400 underline-offset-4 transition"
                           title={language === "en" ? "Click to view full project dossier" : "Klik untuk melihat dossier proyek lengkap"}
                         >
-                          {project.title}
+                          {language === "id" && project.titleId ? project.titleId : project.title}
                         </h4>
 
                         {/* Direct Action Links Bar */}
@@ -2065,7 +2069,7 @@ export default function Home() {
                       {/* Column 4: Description & Technologies */}
                       <div>
                         <p className="text-xs sm:text-sm leading-6 text-neutral-700 dark:text-neutral-300">
-                          {project.description}
+                          <FormattedText text={language === "id" && project.descriptionId ? project.descriptionId : project.description} />
                         </p>
                         <div className="mt-3 flex flex-wrap gap-1">
                           {project.technologies.map((tech) => (
@@ -2097,7 +2101,7 @@ export default function Home() {
             />
           </div>
           <div className="mt-8 sm:mt-12 -mx-4 sm:mx-0 reveal">
-            <CertificateCoverflow items={certifications} viewLabel={t.credentials.viewBtn} />
+            <CertificateCoverflow items={certifications} viewLabel={t.credentials.viewBtn} language={language} />
           </div>
 
           {/* Verified Drive Credentials Callout */}
@@ -2153,19 +2157,21 @@ export default function Home() {
                   <div className="grid gap-4 lg:grid-cols-[12rem_minmax(0,1fr)] lg:gap-10">
                     <div>
                       <span className="inline-block rounded-md border border-neutral-300 bg-neutral-100 px-2.5 py-1 mono-type text-[0.61rem] font-bold uppercase tracking-[0.14em] text-neutral-900 shadow-2xs">
-                        {String(index + 1).padStart(2, "0")} / {item.type}
+                        {String(index + 1).padStart(2, "0")} / {language === "id" && "typeId" in item && item.typeId ? item.typeId : item.type}
                       </span>
                       <p className="mt-3 mono-type text-[0.61rem] leading-5 tracking-[0.07em] text-neutral-600 font-semibold">
-                        {item.date}
+                        {language === "id" && "dateId" in item && item.dateId ? item.dateId : item.date}
                         <br />
                         {item.location}
                       </p>
                     </div>
                     <div className="max-w-2xl">
-                      <h3 className="display-type text-2xl font-bold tracking-[-0.045em] text-neutral-950">{item.role}</h3>
+                      <h3 className="display-type text-2xl font-bold tracking-[-0.045em] text-neutral-950">
+                        {language === "id" && "roleId" in item && item.roleId ? item.roleId : item.role}
+                      </h3>
                       <p className="mt-1 text-base font-semibold text-neutral-800">{item.organization}</p>
                       <ul className="mt-5 space-y-3">
-                        {item.details.map((detail) => (
+                        {(language === "id" && "detailsId" in item && item.detailsId ? item.detailsId : item.details).map((detail) => (
                           <li key={detail} className="flex gap-3 text-sm leading-7 text-neutral-700">
                             <Check className="mt-1 h-4 w-4 shrink-0 text-neutral-950" />
                             {detail}

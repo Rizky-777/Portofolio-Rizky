@@ -216,7 +216,7 @@ export default function Creator() {
       image: "/documentation/evidence-hgm-portal.png",
     },
     jitet: {
-      title: "Jurnal JITET Scientific Publication (Sinta 2)",
+      title: "Jurnal JITET Scientific Publication (Sinta 5)",
       badge: "Movie Recommender Systems",
       image: "/rizky-journal.webp",
     },
@@ -371,7 +371,7 @@ export default function Creator() {
                 onMouseEnter={(e) => handleIntroHover("jitet", e)}
                 className="font-medium text-[#0A0A0A] underline decoration-[#0A0A0A]/30 underline-offset-[4px] transition-colors hover:decoration-[#0A0A0A]"
               >
-                Jurnal JITET (SINTA 2 Accredited)
+                Jurnal JITET (SINTA 5 Accredited)
               </Link>{" "}
               for movie recommendation systems, an AI Engineer graduate from{" "}
               <a
@@ -990,7 +990,7 @@ export default function Creator() {
                   <strong className="font-medium text-[#0A0A0A]">
                     Proven Production Systems &amp; Field Track Record:
                   </strong>{" "}
-                  Architected the Fleet Monitoring System for PT Humala Giat Mandiri with 500m Haversine geofencing (evaluated at 98.5/100) + Outstanding Performance at Brighton Real Estate (Score 97.86/100, Grade A+) + Published paper in Jurnal JITET (Sinta 2).
+                  Architected the Fleet Monitoring System for PT Humala Giat Mandiri with 500m Haversine geofencing (evaluated at 98.5/100) + Outstanding Performance at Brighton Real Estate (Score 97.86/100, Grade A+) + Published paper in Jurnal JITET (Sinta 5).
                 </span>
               </li>
               <li className="flex items-start gap-2.5">

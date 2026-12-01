@@ -71,26 +71,26 @@ export const awardsData: AwardItem[] = [
     id: "jitet-2025",
     tier: "National",
     placement: {
-      en: "Published Paper (Sinta 2)",
-      id: "Publikasi Ilmiah (Sinta 2)",
+      en: "Published Paper (Sinta 5)",
+      id: "Publikasi Ilmiah (Sinta 5)",
     },
     title: {
       en: "Scientific Publication — Jurnal Ilmiah Teknologi Informasi Terapan (JITET)",
       id: "Publikasi Jurnal Ilmiah — Jurnal Ilmiah Teknologi Informasi Terapan (JITET)",
     },
-    organizer: "Jurnal Ilmiah Teknologi Informasi Terapan (JITET) · Universitas Lampung (Sinta 2)",
+    organizer: "Jurnal Ilmiah Teknologi Informasi Terapan (JITET) · Universitas Lampung (Sinta 5)",
     date: "2025",
-    tags: ["Peer-Reviewed Journal", "Sinta 2", "Recommender System", "Content-Based Filtering", "TF-IDF"],
+    tags: ["Peer-Reviewed Journal", "Sinta 5", "Recommender System", "Content-Based Filtering", "TF-IDF"],
     bullets: {
       en: [
         "Authored and published peer-reviewed research on **Movie Recommendation Systems** utilizing Content-Based Filtering and Cosine Similarity.",
         "Engineered TF-IDF feature extraction pipelines on film metadata, achieving high-accuracy recommendation relevance.",
-        "Officially published in accredited national scientific journal JITET Universitas Lampung (Sinta 2).",
+        "Officially published in accredited national scientific journal JITET Universitas Lampung (Sinta 5).",
       ],
       id: [
         "Menulis dan mempublikasikan penelitian ilmiah terakreditasi mengenai **Sistem Rekomendasi Film** berbasis Content-Based Filtering dan Cosine Similarity.",
         "Merancang pipeline ekstraksi fitur TF-IDF pada metadata film untuk menghasilkan relevansi rekomendasi yang akurat.",
-        "Dipublikasikan secara resmi di jurnal ilmiah nasional terakreditasi JITET Universitas Lampung (Sinta 2).",
+        "Dipublikasikan secara resmi di jurnal ilmiah nasional terakreditasi JITET Universitas Lampung (Sinta 5).",
       ],
     },
   },

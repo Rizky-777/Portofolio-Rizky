@@ -141,14 +141,14 @@ export const movieRecsysVideos: readonly CreatorContentVideo[] = [
   {
     id: "movie-01",
     number: "01",
-    title: "Movie Recommendation System & Machine Learning — Jurnal JITET (SINTA 2)",
+    title: "Movie Recommendation System & Machine Learning — Jurnal JITET (SINTA 5)",
     hook: "Content-Based Filtering using TF-IDF and Cosine Similarity for personalized movie recommendations, published in accredited journal JITET Universitas Lampung.",
-    partner: "Jurnal JITET (SINTA 2) & Academic Research",
+    partner: "Jurnal JITET (SINTA 5) & Academic Research",
     brandSlug: "movie-recsys-jitet",
     category: "Machine Learning & Research",
     date: "2025 — 2026",
     durationOrFormat: "Content-Based Filtering · TF-IDF",
-    totalViews: "Published Paper (JITET Sinta 2)",
+    totalViews: "Published Paper (JITET Sinta 5)",
     igViews: "Recommender Systems",
     tiktokViews: "Sub-second Retrieval",
     fbViews: "Verified Journal",
@@ -259,15 +259,15 @@ export const creatorBrands: readonly CreatorBrand[] = [
     slug: "movie-recsys-jitet",
     name: "Movie Recommendation System & Machine Learning Lab",
     shortName: "JITET ML Lab",
-    clientLocation: "Scientific Research · Jurnal JITET (SINTA 2)",
-    badge: "Published Paper (JITET Sinta 2) · Recommender System",
+    clientLocation: "Scientific Research · Jurnal JITET (SINTA 5)",
+    badge: "Published Paper (JITET Sinta 5) · Recommender System",
     role: "Machine Learning & Recommender System Researcher",
     period: "2025 — 2026",
-    metric: "Published in Jurnal JITET · SINTA 2 Accredited",
+    metric: "Published in Jurnal JITET · SINTA 5 Accredited",
     totalViewsSummary: "Scientific Recommendation Analysis",
     contentCountLabel: "Algorithms & Feature Engineering",
     summary:
-      "Conducted machine learning research on movie recommendation systems using Content-Based Filtering and TF-IDF Cosine Similarity, resulting in a peer-reviewed scientific publication in Jurnal JITET (SINTA 2).",
+      "Conducted machine learning research on movie recommendation systems using Content-Based Filtering and TF-IDF Cosine Similarity, resulting in a peer-reviewed scientific publication in Jurnal JITET (SINTA 5).",
     overview:
       "Developing accurate personalized recommendation systems requires robust feature extraction over unstructured text metadata, term weighting through TF-IDF, and geometric angle measurement with Cosine Similarity. This research evaluates recommendation quality and ranking precision over extensive movie catalog metadata.",
     challenge:
@@ -279,16 +279,16 @@ export const creatorBrands: readonly CreatorBrand[] = [
     url: "https://journal.eng.unila.ac.id/index.php/jitet/article/view/6577",
     accent: "#8B5CF6",
     deliverables: [
-      "Peer-reviewed scientific research paper published in Jurnal JITET (SINTA 2 indexed)",
+      "Peer-reviewed scientific research paper published in Jurnal JITET (SINTA 5 indexed)",
       "Automated TF-IDF vectorization and cosine similarity recommendation engine",
       "Interactive web application built with Python Flask",
       "Open source repository on GitHub: Flask-Movie-Recommendation-JITET",
     ],
     keyMetrics: [
-      { label: "Publication", value: "Jurnal JITET", sub: "SINTA 2 Accredited Peer-Reviewed" },
+      { label: "Publication", value: "Jurnal JITET", sub: "SINTA 5 Accredited Peer-Reviewed" },
       { label: "Methodology", value: "Content-Based", sub: "TF-IDF & Cosine Similarity" },
       { label: "Framework", value: "Python Flask", sub: "Interactive web inference UI" },
-      { label: "Indexing", value: "SINTA 2", sub: "Kemenristekdikti accredited" },
+      { label: "Indexing", value: "SINTA 5", sub: "Kemenristekdikti accredited" },
     ],
     contents: movieRecsysVideos,
   },
@@ -399,7 +399,7 @@ export const creatorSpeakingPrints: readonly CreatorSpeakingPrint[] = [
   },
   {
     id: 2,
-    title: "Scientific Research Publication in Jurnal JITET (SINTA 2 Accredited)",
+    title: "Scientific Research Publication in Jurnal JITET (SINTA 5 Accredited)",
     organizer: "Jurnal JITET Editorial Board · Universitas Lampung",
     date: "2025 — 2026",
     audience: "Machine Learning & Recommender Systems Researchers",
@@ -455,9 +455,9 @@ export const creatorTestimonials: readonly CreatorTestimonial[] = [
   },
   {
     quote:
-      "Rigorous machine learning recommender methodology combining Content-Based Filtering with TF-IDF and Cosine Similarity, peer-reviewed and published in Jurnal JITET (Sinta 2).",
+      "Rigorous machine learning recommender methodology combining Content-Based Filtering with TF-IDF and Cosine Similarity, peer-reviewed and published in Jurnal JITET (Sinta 5).",
     author: "Jurnal JITET Editorial Review",
-    role: "SINTA 2 Accredited Scientific Journal · Universitas Lampung",
+    role: "SINTA 5 Accredited Scientific Journal · Universitas Lampung",
     avatar: "/rizky-journal.webp",
   },
   {
