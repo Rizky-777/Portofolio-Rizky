@@ -571,6 +571,7 @@ export const featuredProjects: readonly Project[] = [
     art: "/documentation/evidence-perpustakaan-dashboard.png",
     featured: true,
     links: {
+      demo: "https://perpustakaan-rizkym.wasmer.app",
       source: "https://github.com/Rizky-777/Perpustakaan-Rizky",
     },
   },
@@ -609,6 +610,7 @@ export const featuredProjects: readonly Project[] = [
     art: "/documentation/evidence-presensi-rekap.png",
     featured: true,
     links: {
+      demo: "https://presensi-rizkym.wasmer.app",
       source: "https://github.com/Rizky-777/Aplikasi-Presensi-Karyawan-BNSP",
     },
   },
