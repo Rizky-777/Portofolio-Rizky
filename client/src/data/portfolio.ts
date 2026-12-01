@@ -368,7 +368,7 @@ export type Project = {
   categoryId?: string;
   art?: string;
   featured?: boolean;
-  links?: { caseStudy?: string; demo?: string; source?: string };
+  links?: { caseStudy?: string; demo?: string; source?: string; journal?: string };
   isPrivate?: boolean;
 };
 
@@ -453,6 +453,7 @@ export const featuredProjects: readonly Project[] = [
     featured: true,
     links: {
       demo: "https://movie-jitet-rizkym.wasmer.app",
+      journal: "https://journal.eng.unila.ac.id/index.php/jitet/article/view/6577",
       source: "https://github.com/Rizky-777/Flask-Movie-Recommendation-JITET",
     },
   },

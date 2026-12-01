@@ -1677,7 +1677,20 @@ export default function Home() {
                         >
                           {project.links?.demo || project.links?.source ? (
                             <div className="flex items-center gap-2">
-                              {project.links?.demo ? (
+                              {project.links?.journal ? (
+                            <a
+                              href={project.links.journal}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="inline-flex items-center gap-1 rounded border border-emerald-300 dark:border-emerald-700 bg-emerald-50/70 dark:bg-emerald-950/40 px-2 py-1 text-[0.65rem] font-semibold text-emerald-900 dark:text-emerald-200 shadow-2xs transition hover:border-emerald-700"
+                            >
+                              <FileText className="h-3 w-3 shrink-0 text-emerald-600" />
+                              <span>Jurnal JITET</span>
+                              <ArrowUpRight className="h-2.5 w-2.5 shrink-0 text-emerald-500" />
+                            </a>
+                          ) : null}
+
+                          {project.links?.demo ? (
                                 <a
                                   href={project.links.demo}
                                   target="_blank"
@@ -1711,6 +1724,20 @@ export default function Home() {
                                 >
                                   <Github className="h-3.5 w-3.5" />
                                   <span className="text-[0.72rem] font-bold">GitHub</span>
+                                </a>
+                              ) : null}
+
+                              {project.links?.journal ? (
+                                <a
+                                  href={project.links.journal}
+                                  target="_blank"
+                                  rel="noreferrer"
+                                  title={language === "en" ? "Journal Article (Sinta 5)" : "Artikel Jurnal (Sinta 5)"}
+                                  aria-label={language === "en" ? "Journal Article (Sinta 5)" : "Artikel Jurnal (Sinta 5)"}
+                                  className="inline-flex min-h-[38px] sm:min-h-0 items-center justify-center gap-1.5 rounded-lg border border-emerald-300 bg-emerald-50/70 px-2.5 py-2 sm:py-1.5 text-xs font-semibold text-emerald-900 shadow-xs transition hover:border-emerald-700 dark:border-emerald-700/70 dark:bg-emerald-950/40 dark:text-emerald-200 shrink-0"
+                                >
+                                  <FileText className="h-3.5 w-3.5" />
+                                  <span className="text-[0.72rem] font-bold">{language === "en" ? "Journal" : "Jurnal"}</span>
                                 </a>
                               ) : null}
                             </div>
@@ -1901,6 +1928,17 @@ export default function Home() {
                                 {language === "en" ? "View Source Code" : "Kode Sumber"}
                               </a>
                             ) : null}
+                            {selectedProject.links?.journal ? (
+                              <a
+                                href={selectedProject.links.journal}
+                                target="_blank"
+                                rel="noreferrer"
+                                className="flex-1 sm:flex-none justify-center inline-flex items-center gap-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 bg-emerald-50/80 dark:bg-emerald-950/40 px-3.5 py-2.5 sm:py-2 text-xs font-bold text-emerald-900 dark:text-emerald-200 shadow-xs transition hover:border-emerald-700"
+                              >
+                                <FileText className="h-3.5 w-3.5" />
+                                {language === "en" ? "Journal Paper (Sinta 5)" : "Artikel Jurnal (Sinta 5)"}
+                              </a>
+                            ) : null}
                             {selectedProject.links?.demo ? (
                               <a
                                 href={selectedProject.links.demo}
@@ -2025,6 +2063,19 @@ export default function Home() {
                                 </>
                               )}
                               <ArrowUpRight className="h-2.5 w-2.5 shrink-0 text-neutral-400" />
+                            </a>
+                          ) : null}
+
+                          {project.links?.journal ? (
+                            <a
+                              href={project.links.journal}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="inline-flex items-center gap-1 rounded border border-emerald-300 dark:border-emerald-700 bg-emerald-50/70 dark:bg-emerald-950/40 px-2 py-1 text-[0.65rem] font-semibold text-emerald-900 dark:text-emerald-200 shadow-2xs transition hover:border-emerald-700"
+                            >
+                              <FileText className="h-3 w-3 shrink-0 text-emerald-600" />
+                              <span>Jurnal JITET</span>
+                              <ArrowUpRight className="h-2.5 w-2.5 shrink-0 text-emerald-500" />
                             </a>
                           ) : null}
 
