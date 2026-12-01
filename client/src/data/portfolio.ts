@@ -452,7 +452,7 @@ export const featuredProjects: readonly Project[] = [
     art: "/documentation/evidence-jurnal-recsys-diagram.png",
     featured: true,
     links: {
-      demo: "https://journal.eng.unila.ac.id/index.php/jitet/article/view/6577",
+      demo: "https://movie-jitet-rizkym.wasmer.app",
       source: "https://github.com/Rizky-777/Flask-Movie-Recommendation-JITET",
     },
   },
