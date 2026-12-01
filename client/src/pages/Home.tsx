@@ -1684,7 +1684,7 @@ export default function Home() {
                                   rel="noreferrer"
                                   className="flex-1 sm:flex-none inline-flex min-h-[38px] sm:min-h-0 items-center justify-center gap-1.5 rounded-lg border border-neutral-900 bg-neutral-950 px-3.5 py-2 sm:py-1.5 text-xs font-bold text-white shadow-xs transition hover:bg-neutral-800 dark:border-white dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200"
                                 >
-                                  {project.links.demo.includes("journal") || project.links.demo.includes("jitet")
+                                  {project.links.demo.includes("journal")
                                     ? (language === "en" ? "Journal Article (Sinta 5)" : "Artikel Jurnal (Sinta 5)")
                                     : (language === "en" ? "View Live Demo" : "Lihat Demo Live")}{" "}
                                   <ArrowUpRight className="h-3.5 w-3.5" />
@@ -1933,7 +1933,7 @@ export default function Home() {
                                 rel="noreferrer"
                                 className="flex-1 sm:flex-none justify-center inline-flex items-center gap-1.5 rounded-lg bg-neutral-950 dark:bg-white px-4 py-2.5 sm:py-2 text-xs font-bold text-white dark:text-neutral-950 shadow-xs transition hover:bg-neutral-800 dark:hover:bg-neutral-200"
                               >
-                                {selectedProject.links.demo.includes("journal") || selectedProject.links.demo.includes("jitet")
+                                {selectedProject.links.demo.includes("journal")
                                   ? (language === "en" ? "View Journal Paper (Sinta 5)" : "Buka Publikasi Jurnal (Sinta 5)")
                                   : (language === "en" ? "View Live Demo" : "Buka Demo Live")}
                                 <ArrowUpRight className="h-3.5 w-3.5" />
