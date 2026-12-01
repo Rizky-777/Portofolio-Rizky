@@ -543,6 +543,162 @@ const ICONS: Record<string, SvgDef> = {
     viewBox: "0 0 24 24",
     inner: `<circle cx="12" cy="12" r="9" fill="none" stroke="#10B981" strokeWidth="1.5" strokeDasharray="3 2"/><circle cx="12" cy="12" r="4" fill="#10B981"/><path d="M12 3l2 2-2 2M21 12l-2 2-2-2M12 21l-2-2 2-2M3 12l2-2-2-2" stroke="#10B981" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>`,
   },
+
+  // Data & Operational Management
+  "microsoft excel": {
+    viewBox: "0 0 24 24",
+    inner: `<rect x="3" y="3" width="18" height="18" rx="3" fill="#107C41"/><path d="M7 7l4.5 5L7 17h2.5l3-3.6 3 3.6H18l-4.5-5 4.5-5H15.5L12.5 10.6 9.5 7H7z" fill="#FFF"/>`,
+  },
+  "google sheets": {
+    viewBox: "0 0 24 24",
+    inner: `<path d="M6 2h8l6 6v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="#0F9D58"/><path d="M14 2v6h6" fill="#87CEAC"/><path d="M7 11h10v2H7zm0 4h10v2H7zm0-8h5v2H7z" fill="#FFF"/>`,
+  },
+  "google apps script": {
+    viewBox: "0 0 24 24",
+    inner: `<path d="M12 2L3 7v10l9 5 9-5V7l-9-5z" fill="#4285F4"/><path d="M9 10l-2 2 2 2M15 10l2 2-2 2M13 8l-2 8" stroke="#FFF" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"/>`,
+  },
+  "google analytics": {
+    viewBox: "0 0 24 24",
+    inner: `<path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-2V3h2z" fill="#F9AB00"/><path d="M13 9a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2V9h2z" fill="#E37400"/><circle cx="6" cy="18" r="3" fill="#E37400"/>`,
+  },
+  "odoo": {
+    viewBox: "0 0 24 24",
+    inner: `<circle cx="12" cy="12" r="10" fill="#714B67"/><circle cx="12" cy="12" r="5" fill="#FFF"/><circle cx="12" cy="12" r="2.5" fill="#714B67"/>`,
+  },
+  "matplotlib": {
+    viewBox: "0 0 24 24",
+    inner: `<rect x="3" y="3" width="18" height="18" rx="2" fill="#11557C"/><path d="M5 17c3-8 5-8 7 0s5 8 7 0" fill="none" stroke="#FFF" strokeWidth="2" strokeLinecap="round"/><circle cx="12" cy="17" r="2" fill="#F59E0B"/><circle cx="5" cy="17" r="1.5" fill="#10B981"/><circle cx="19" cy="17" r="1.5" fill="#EF4444"/>`,
+  },
+  "seaborn": {
+    viewBox: "0 0 24 24",
+    inner: `<rect x="3" y="3" width="18" height="18" rx="2" fill="#374151"/><path d="M5 16c2-6 4-6 6 0s4 6 6 0" stroke="#38BDF8" strokeWidth="2.5" fill="none" strokeLinecap="round"/><path d="M5 12c2-4 4-4 6 0s4 4 6 0" stroke="#F43F5E" strokeWidth="1.8" fill="none" strokeLinecap="round" opacity="0.8"/>`,
+  },
+  "data cleaning": {
+    viewBox: "0 0 24 24",
+    inner: `<path d="M4 4h16v4H4zm0 6h16v4H4zm0 6h10v4H4z" fill="#0EA5E9" opacity="0.3"/><path d="M4 4h16v16H4z" fill="none" stroke="#0284C7" strokeWidth="1.8" rx="2"/><path d="M16 15l2-2 4 4-2 2zM15 16l-3 3 2 2 3-3z" fill="#0D9488"/><circle cx="19" cy="10" r="1.5" fill="#F59E0B"/>`,
+  },
+  "operational data": {
+    viewBox: "0 0 24 24",
+    inner: `<ellipse cx="12" cy="6" rx="8" ry="3" fill="#0284C7"/><path d="M4 6v5c0 1.66 3.58 3 8 3s8-1.34 8-3V6" fill="none" stroke="#0284C7" strokeWidth="1.8"/><path d="M4 11v5c0 1.66 3.58 3 8 3s8-1.34 8-3v-5" fill="none" stroke="#0284C7" strokeWidth="1.8"/><circle cx="18" cy="17" r="4" fill="#F59E0B"/><path d="M18 15v4M16 17h4" stroke="#FFF" strokeWidth="1.5" strokeLinecap="round"/>`,
+  },
+  "kpi monitoring": {
+    viewBox: "0 0 24 24",
+    inner: `<path d="M12 3a9 9 0 0 0-9 9c0 3.6 2.1 6.7 5.2 8.1l1.3-2.3A6.5 6.5 0 0 1 5.5 12a6.5 6.5 0 1 1 13 0c0 2.2-.9 4.2-2.3 5.5l1.4 2.2A9 9 0 0 0 12 3z" fill="#3B82F6"/><path d="M12 12l4-4" stroke="#EF4444" strokeWidth="2.5" strokeLinecap="round"/><circle cx="12" cy="12" r="2.5" fill="#1E293B"/>`,
+  },
+  "etl": {
+    viewBox: "0 0 24 24",
+    inner: `<rect x="2" y="3" width="6" height="6" rx="1.5" fill="#6366F1"/><rect x="16" y="3" width="6" height="6" rx="1.5" fill="#10B981"/><rect x="9" y="15" width="6" height="6" rx="1.5" fill="#F59E0B"/><path d="M8 6h8M5 9v4l4 2M19 9v4l-4 2" stroke="#94A3B8" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" fill="none"/>`,
+  },
+  "data pipelines": {
+    viewBox: "0 0 24 24",
+    inner: `<circle cx="4" cy="12" r="2.5" fill="#3B82F6"/><circle cx="12" cy="6" r="2.5" fill="#10B981"/><circle cx="12" cy="18" r="2.5" fill="#F59E0B"/><circle cx="20" cy="12" r="2.5" fill="#8B5CF6"/><path d="M6.5 12h3M14.5 6l3 4M14.5 18l3-4M6.5 12l3-4.5M6.5 12l3 4.5" stroke="#64748B" strokeWidth="1.8" strokeLinecap="round" fill="none"/>`,
+  },
+  "fleet analytics": {
+    viewBox: "0 0 24 24",
+    inner: `<path d="M3 6h11v9H3zm11 3h4l3 3v3h-7z" fill="#0284C7"/><circle cx="7" cy="17" r="2" fill="#0F172A"/><circle cx="17" cy="17" r="2" fill="#0F172A"/><path d="M9 3c4 0 6 3 6 3" stroke="#F59E0B" strokeWidth="2" strokeLinecap="round" fill="none"/>`,
+  },
+  "dashboard development": {
+    viewBox: "0 0 24 24",
+    inner: `<rect x="2" y="3" width="20" height="18" rx="3" fill="none" stroke="#2563EB" strokeWidth="1.8"/><path d="M2 8h20M8 8v13" stroke="#2563EB" strokeWidth="1.5"/><rect x="11" y="11" width="3" height="7" rx="1" fill="#38BDF8"/><rect x="16" y="13" width="3" height="5" rx="1" fill="#F59E0B"/><circle cx="5" cy="5.5" r="1" fill="#EF4444"/><circle cx="8" cy="5.5" r="1" fill="#10B981"/>`,
+  },
+  "report template": {
+    viewBox: "0 0 24 24",
+    inner: `<rect x="4" y="3" width="16" height="18" rx="2" fill="none" stroke="#0D9488" strokeWidth="1.8"/><path d="M8 7h8M8 11h8M8 15h4" stroke="#0D9488" strokeWidth="2" strokeLinecap="round"/><rect x="14" y="14" width="3" height="4" fill="#F59E0B"/>`,
+  },
+  "business process mapping": {
+    viewBox: "0 0 24 24",
+    inner: `<rect x="2" y="9" width="5" height="5" rx="1" fill="#3B82F6"/><polygon points="12,3 15,6 12,9 9,6" fill="#F59E0B"/><circle cx="20" cy="11.5" r="3" fill="#10B981"/><path d="M7 11.5h2M12 9v2.5h5" stroke="#64748B" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" fill="none"/>`,
+  },
+  "data governance": {
+    viewBox: "0 0 24 24",
+    inner: `<path d="M12 2L4 5v6c0 5 3.5 9.7 8 11 4.5-1.3 8-6 8-11V5l-8-3z" fill="#047857"/><path d="M12 8v5M12 16h.01" stroke="#FFF" strokeWidth="2.2" strokeLinecap="round"/>`,
+  },
+  "needs assessment": {
+    viewBox: "0 0 24 24",
+    inner: `<circle cx="10" cy="10" r="7" fill="none" stroke="#7C3AED" strokeWidth="2"/><path d="M15 15l6 6" stroke="#7C3AED" strokeWidth="2.5" strokeLinecap="round"/><path d="M8 10l1.5 1.5 3-3" stroke="#10B981" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>`,
+  },
+  "user training": {
+    viewBox: "0 0 24 24",
+    inner: `<rect x="3" y="3" width="18" height="12" rx="2" fill="none" stroke="#0284C7" strokeWidth="1.8"/><path d="M8 19l4-4 4 4" stroke="#0284C7" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/><circle cx="12" cy="8" r="2.5" fill="#F59E0B"/>`,
+  },
+  "data analysis": {
+    viewBox: "0 0 24 24",
+    inner: `<circle cx="11" cy="11" r="7" fill="none" stroke="#2563EB" strokeWidth="2"/><path d="M16 16l5 5" stroke="#2563EB" strokeWidth="2.5" strokeLinecap="round"/><rect x="8" y="11" width="1.5" height="3" fill="#3B82F6"/><rect x="10.5" y="9" width="1.5" height="5" fill="#10B981"/><rect x="13" y="7" width="1.5" height="7" fill="#F59E0B"/>`,
+  },
+  "data visualization": {
+    viewBox: "0 0 24 24",
+    inner: `<rect x="3" y="14" width="4" height="7" rx="1" fill="#3B82F6"/><rect x="10" y="8" width="4" height="13" rx="1" fill="#10B981"/><rect x="17" y="3" width="4" height="18" rx="1" fill="#F59E0B"/>`,
+  },
+  "data storytelling": {
+    viewBox: "0 0 24 24",
+    inner: `<path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" fill="none" stroke="#8B5CF6" strokeWidth="1.8"/><path d="M8 12l2.5-2.5 2 2 3.5-3.5" stroke="#F59E0B" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>`,
+  },
+
+  // Software Testing & QA Engineering
+  "black-box testing": {
+    viewBox: "0 0 24 24",
+    inner: `<rect x="5" y="5" width="14" height="14" rx="2.5" fill="#0F172A" stroke="#38BDF8" strokeWidth="1.8"/><path d="M2 12h3M19 12h3" stroke="#38BDF8" strokeWidth="2" strokeLinecap="round"/><path d="M10 9l3 3-3 3" stroke="#F59E0B" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/>`,
+  },
+  "functional testing": {
+    viewBox: "0 0 24 24",
+    inner: `<circle cx="12" cy="12" r="9" fill="none" stroke="#10B981" strokeWidth="2"/><path d="M8 12l3 3 5-5" stroke="#10B981" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>`,
+  },
+  "performance testing": {
+    viewBox: "0 0 24 24",
+    inner: `<path d="M12 4a8 8 0 0 0-8 8c0 2.2.9 4.2 2.3 5.7L8 16a5.5 5.5 0 1 1 8 0l1.7 1.7A8 8 0 0 0 12 4z" fill="#F59E0B"/><path d="M12 12l3-4" stroke="#EF4444" strokeWidth="2.5" strokeLinecap="round"/><circle cx="12" cy="12" r="2" fill="#0F172A"/>`,
+  },
+  "vulnerability testing": {
+    viewBox: "0 0 24 24",
+    inner: `<path d="M12 2L4 5v6c0 5 3.5 9.7 8 11 4.5-1.3 8-6 8-11V5l-8-3z" fill="none" stroke="#EF4444" strokeWidth="2"/><circle cx="12" cy="11" r="3" fill="#EF4444"/><path d="M12 8v3M10 13l4-4" stroke="#FFF" strokeWidth="1.5" strokeLinecap="round"/>`,
+  },
+  "user acceptance testing (uat)": {
+    viewBox: "0 0 24 24",
+    inner: `<circle cx="9" cy="8" r="3.5" fill="#3B82F6"/><path d="M3 18c0-3 2.5-5 6-5s6 2 6 5" fill="#3B82F6"/><circle cx="17" cy="14" r="5" fill="#10B981"/><path d="M15 14l1.5 1.5 2.5-2.5" stroke="#FFF" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/>`,
+  },
+  "equivalence partitioning": {
+    viewBox: "0 0 24 24",
+    inner: `<rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="#6366F1" strokeWidth="1.8"/><path d="M9 4v16M15 4v16" stroke="#6366F1" strokeWidth="1.5" strokeDasharray="3 2"/><path d="M6 12h.01M12 12h.01M18 12h.01" stroke="#F59E0B" strokeWidth="3" strokeLinecap="round"/>`,
+  },
+  "boundary value analysis": {
+    viewBox: "0 0 24 24",
+    inner: `<path d="M4 18h16M4 6v12M20 6v12" stroke="#0F172A" strokeWidth="2"/><path d="M9 10l3 4 3-4" stroke="#EF4444" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" fill="none"/><circle cx="4" cy="12" r="2.5" fill="#10B981"/><circle cx="20" cy="12" r="2.5" fill="#F59E0B"/><circle cx="12" cy="12" r="2.5" fill="#EF4444"/>`,
+  },
+  "test case design": {
+    viewBox: "0 0 24 24",
+    inner: `<rect x="4" y="3" width="16" height="18" rx="2" fill="none" stroke="#2563EB" strokeWidth="1.8"/><path d="M8 7h8M8 11h5" stroke="#2563EB" strokeWidth="1.8" strokeLinecap="round"/><rect x="8" y="15" width="2.5" height="2.5" rx="0.5" fill="#10B981"/><path d="M12 16.5h4" stroke="#64748B" strokeWidth="1.8" strokeLinecap="round"/>`,
+  },
+  "test scenario": {
+    viewBox: "0 0 24 24",
+    inner: `<circle cx="5" cy="6" r="2.5" fill="#3B82F6"/><circle cx="19" cy="6" r="2.5" fill="#10B981"/><circle cx="12" cy="18" r="2.5" fill="#F59E0B"/><path d="M7 7.5l3.5 8M17 7.5l-3.5 8M7.5 6h9" stroke="#94A3B8" strokeWidth="1.8" strokeLinecap="round" fill="none"/>`,
+  },
+  "bug identification": {
+    viewBox: "0 0 24 24",
+    inner: `<ellipse cx="12" cy="14" rx="4" ry="5" fill="#EF4444"/><circle cx="12" cy="7" r="2.5" fill="#0F172A"/><path d="M7 11l-3-2M7 14H3M7 17l-3 2M17 11l3-2M17 14h4M17 17l3 2" stroke="#EF4444" strokeWidth="1.8" strokeLinecap="round"/><circle cx="12" cy="14" r="1.5" fill="#FFF"/>`,
+  },
+  "regression testing": {
+    viewBox: "0 0 24 24",
+    inner: `<path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" fill="none" stroke="#8B5CF6" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/><path d="M3 3v5h5" fill="none" stroke="#8B5CF6" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/><path d="M9 12l2 2 4-4" stroke="#10B981" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>`,
+  },
+  "load testing": {
+    viewBox: "0 0 24 24",
+    inner: `<rect x="4" y="14" width="16" height="6" rx="2" fill="#334155"/><path d="M12 4v7M9 8l3 3 3-3" stroke="#F59E0B" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/><path d="M7 17h10" stroke="#38BDF8" strokeWidth="2" strokeLinecap="round"/>`,
+  },
+  "automated api testing": {
+    viewBox: "0 0 24 24",
+    inner: `<rect x="2" y="5" width="8" height="6" rx="1.5" fill="#0284C7"/><rect x="14" y="5" width="8" height="6" rx="1.5" fill="#10B981"/><path d="M10 8h4" stroke="#F59E0B" strokeWidth="2.5" strokeLinecap="round"/><path d="M7 11v5a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-5" fill="none" stroke="#64748B" strokeWidth="1.8"/><circle cx="12" cy="18" r="1.5" fill="#F59E0B"/>`,
+  },
+  "dashboard qa": {
+    viewBox: "0 0 24 24",
+    inner: `<rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="#059669" strokeWidth="2"/><path d="M3 9h18" stroke="#059669" strokeWidth="1.5"/><path d="M8 14l2.5 2.5 5.5-5.5" stroke="#10B981" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/>`,
+  },
+  "powershell": {
+    viewBox: "0 0 24 24",
+    inner: `<rect x="2" y="3" width="20" height="18" rx="2.5" fill="#012456" stroke="#0284C7" strokeWidth="1.5"/><path d="M6 8l4 4-4 4M12 16h6" stroke="#FFF" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>`,
+  },
+  "owasp top 10": {
+    viewBox: "0 0 24 24",
+    inner: `<path d="M12 2L4 5v6c0 5 3.5 9.7 8 11 4.5-1.3 8-6 8-11V5l-8-3z" fill="#B91C1C"/><path d="M9 10h1.5v6H9zm4 0h3v6h-3z" fill="#FFF"/><path d="M12 8a1 1 0 1 0 0-2 1 1 0 0 0 0 2z" fill="#F59E0B"/>`,
+  },
 };
 
 const ALIASES: Record<string, string> = {
@@ -593,6 +749,82 @@ const ALIASES: Record<string, string> = {
   "unit & integration testing": "unit testing",
   "analisis & desain ui/ux": "figma",
   "ui/ux": "figma",
+
+  // Aliases for Data & Operational Management
+  "excel": "microsoft excel",
+  "sheets": "google sheets",
+  "google sheets (advanced formulas & app script)": "google sheets",
+  "google apps script": "google apps script",
+  "google analytics api": "google analytics",
+  "data cleaning & data quality management": "data cleaning",
+  "data cleaning": "data cleaning",
+  "operational data management": "operational data",
+  "operational data": "operational data",
+  "kpi monitoring & operational reporting": "kpi monitoring",
+  "kpi monitoring": "kpi monitoring",
+  "etl (extract transform load)": "etl",
+  "etl": "etl",
+  "data integration & etl": "etl",
+  "data pipelines": "data pipelines",
+  "fleet & logistics data analysis": "fleet analytics",
+  "fleet data analytics": "fleet analytics",
+  "dashboard development (power bi / metabase / filament)": "dashboard development",
+  "dashboard development": "dashboard development",
+  "report template design (excel / google sheets)": "report template",
+  "report template design": "report template",
+  "business process mapping": "business process mapping",
+  "data governance & procedure writing": "data governance",
+  "data governance": "data governance",
+  "application needs assessment": "needs assessment",
+  "application needs assessment (kajian kebutuhan aplikasi)": "needs assessment",
+  "system user training & assistance": "user training",
+  "system user training & assistance (pendampingan pengguna)": "user training",
+  "data analysis": "data analysis",
+  "data visualization": "data visualization",
+  "data storytelling": "data storytelling",
+  "data storytelling & presentation": "data storytelling",
+
+  // Aliases for QA Testing & Methodologies
+  "playwright (end-to-end automated testing)": "playwright",
+  "playwright (end-to-end automated testing framework)": "playwright",
+  "playwright (automated e2e testing)": "playwright",
+  "black-box testing": "black-box testing",
+  "functional testing": "functional testing",
+  "performance testing": "performance testing",
+  "vulnerability testing / security testing": "vulnerability testing",
+  "vulnerability testing": "vulnerability testing",
+  "user acceptance testing (uat)": "user acceptance testing (uat)",
+  "uat": "user acceptance testing (uat)",
+  "equivalence partitioning (ep)": "equivalence partitioning",
+  "equivalence partitioning": "equivalence partitioning",
+  "boundary value analysis (bva)": "boundary value analysis",
+  "boundary value analysis": "boundary value analysis",
+  "test case design & execution": "test case design",
+  "test case design": "test case design",
+  "test scenario analysis": "test scenario",
+  "test scenario": "test scenario",
+  "bug identification & documentation": "bug identification",
+  "bug documentation": "bug identification",
+  "regression testing": "regression testing",
+  "load testing & stress testing": "load testing",
+  "load testing": "load testing",
+  "automated api testing": "automated api testing",
+  "dashboard qa reporting": "dashboard qa",
+  "dashboard qa": "dashboard qa",
+  "powershell scripting": "powershell",
+  "powershell scripting (ps1)": "powershell",
+  "powershell": "powershell",
+  "software testing (qa)": "software qa",
+  "qa": "software qa",
+  "quality assurance (qa)": "software qa",
+  "owasp top 10": "owasp top 10",
+  "owasp": "owasp top 10",
+  "problem solving & complex troubleshooting": "problem solving",
+  "adaptability & growth mindset": "adaptability",
+  "end-to-end project execution": "rad",
+  "product & user-centric focus": "figma",
+  "team & cross-functional collaboration": "teamwork & collaboration",
+  "strategic planning": "analytical thinking",
 };
 
 export function getTechSvg(name: string): SvgDef | null {

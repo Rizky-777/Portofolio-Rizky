@@ -1,0 +1,415 @@
+================================================================================
+PANDUAN LENGKAP REVISI DOSEN: SKRIPSI RIZKY MAULANA HARAHAP
+(PEMINDAHAN KRITERIA INTERPRETASI SKOR, PERUBAHAN REFERENSI UAT, 
+STANDARISASI KBBI, FORMAT KATA CETAK MIRING / ITALIC, DAN DAFTAR PUSTAKA)
+================================================================================
+
+Dokumen ini disusun khusus sebagai panduan praktis siap pakai bagi Anda untuk 
+melakukan revisi naskah skripsi di Microsoft Word sesuai instruksi dosen pembimbing/penguji.
+
+Daftar Isi Panduan:
+BAGIAN 1: REVISI PEMINDAHAN KRITERIA INTERPRETASI SKOR KE BAB II (SUBBAB 2.1.5)
+BAGIAN 2: PENYESUAIAN JUDUL & ISI DI BAB IV (SUBBAB 4.4.5)
+BAGIAN 3: PENGGANTIAN REFERENSI UAT PADA BAB II DAN BAB III (SUBBAB 3.5)
+BAGIAN 4: REVISI DAFTAR PUSTAKA (DAFTAR REFERENSI) & POSISI PENEMPATANNYA
+BAGIAN 5: AUDIT LENGKAP KBBI (KATA BELUM BAKU VS SUDAH BAKU + FAKTA KUITANSI)
+BAGIAN 6: AUDIT LENGKAP ISTILAH ASING WAJIB CETAK MIRING (ITALIC) + TRIK WORD
+
+================================================================================
+BAGIAN 1: REVISI PEMINDAHAN KRITERIA INTERPRETASI SKOR KE BAB II
+================================================================================
+
+[ALASAN REVISI DOSEN]
+Kriteria Interpretasi Skor (persentase kelayakan 0%-100% dan rumus perhitungan Mean 
+serta Persentase) merupakan landasan teori/metodologi evaluasi sistem. Oleh karena 
+itu, kriteria ini TIDAK boleh ditaruh di Bab IV sebagai hasil penelitian, melainkan 
+HARUS ditempatkan di BAB II (di bawah subbab 2.1.5 User Acceptance Testing).
+
+[LETAK PENEMPATAN DI WORD]
+Buka file Word Skripsi -> BAB II -> Subbab 2.1.5 User Acceptance Testing (UAT).
+Tepat di bawah Tabel 2.1 (Bobot Penilaian Skala Likert), masukkan teks, rumus, 
+dan tabel kriteria interpretasi skor berikut (Perhatikan: keterangan rumus dibuat 
+tanpa tanda bullet agar sesuai standar penulisan skripsi):
+
+--------------------------------------------------------------------------------
+TEKS YANG DIMASUKKAN KE BAB II (SUBBAB 2.1.5):
+--------------------------------------------------------------------------------
+
+Data yang diperoleh dari hasil pengisian kuesioner evaluasi oleh responden diolah 
+secara kuantitatif untuk mengukur tingkat penerimaan dan kelayakan sistem. 
+Kalkulasi dilakukan dengan menghitung nilai rata-rata (mean) dari setiap butir 
+pernyataan yang kemudian dikonversikan ke dalam bentuk persentase kelayakan berskala 
+universal (0% – 100%) mengacu pada formula perhitungan UAT (Aliyah et al., 2025; 
+Risma et al., 2026), sebagai berikut:
+
+             Total Skor Jawaban
+Nilai Mean = -------------------                                    (2.1)
+               Total Responden
+
+              /   Nilai Mean   \
+Persentase = | ---------------- | x 100%                            (2.2)
+              \ Bobot Maksimum /
+
+dengan:
+Nilai Mean      = skor rata-rata perolehan penilaian pada setiap butir pernyataan;
+Total Skor      = akumulasi bobot jawaban responden (jumlah responden dikalikan bobot skala);
+Total Responden = banyaknya partisipan pengguna yang mengisi kuesioner pengujian;
+Bobot Maksimum  = bobot skor tertinggi pada skala Likert yang digunakan (yaitu bernilai 5).
+
+Hasil persentase yang diperoleh selanjutnya diinterpretasikan ke dalam kategori 
+kelayakan sistem berdasarkan pedoman kriteria interpretasi skor (Aliyah et al., 2025; 
+Risma et al., 2026), sebagaimana disajikan pada Tabel 2.2 berikut:
+
+Tabel 2. 2 Kriteria Interpretasi Skor Kelayakan UAT
++---------------------+--------------------------------------------------------+
+|   Rentang Skor (%)  |                      Keterangan                        |
++---------------------+--------------------------------------------------------+
+|     0% – 20%        | Sangat Kurang Baik (Tidak Layak)                       |
+|    21% – 40%        | Kurang Baik (Kurang Layak)                             |
+|    41% – 60%        | Cukup Baik (Cukup Layak)                               |
+|    61% – 80%        | Baik (Layak / Diterima)                                |
+|    81% – 100%       | Sangat Baik (Sangat Layak / Sangat Diterima)           |
++---------------------+--------------------------------------------------------+
+(Sumber: Aliyah et al., 2025; Risma et al., 2026)
+
+Berdasarkan pedoman Tabel 2.2, ambang batas minimum sistem dinyatakan layak diterima 
+dan memenuhi kebutuhan operasional pengguna adalah apabila mencapai persentase minimal 
+61% (kategori Baik), serta mendapat predikat optimal apabila melampaui 80% (kategori 
+Sangat Baik).
+
+Mengacu pada pemaparan bobot penilaian skala Likert dan kriteria interpretasi skor 
+(Aliyah et al., 2025; Risma et al., 2026), instrumen evaluasi User Acceptance Testing 
+(UAT) kemudian disusun ke dalam dua puluh satu butir pernyataan utama yang disesuaikan 
+secara proporsional berdasarkan tiga peran (role) pengguna, yaitu Administrator, 
+Staf Pengawasan, dan Pengemudi. Sub-sub pertanyaan tersebut dikurasi dengan saksama 
+dan terbagi menjadi kelompok aspek fungsionalitas, kinerja, pengalaman, dan efisiensi 
+sistem, seperti yang tersaji secara komprehensif pada Tabel 2.3 berikut:
+
+(Catatan Penomoran: Tabel Daftar Pertanyaan Kuesioner otomatis bergeser nomornya 
+menjadi Tabel 2.3).
+
+===============================================================================
+BAGIAN 2: PENYESUAIAN JUDUL & ISI DI BAB IV (SUBBAB 4.4.5)
+===============================================================================
+
+[USULAN PERUBAHAN JUDUL SUBBAB 4.4.5]
+Judul Lama : 4.4.5 Interpretasi Skor dan Persetujuan
+Judul Baru : 4.4.5 Analisis Persentase Kelayakan Aspek UAT
+             (Atau: 4.4.5 Perhitungan dan Persentase Kelayakan Aspek UAT)
+
+Alasan Penggantian Judul:
+Judul baru ini sangat representatif dan selaras dengan struktur isi poin-poin di dalamnya, yaitu:
+- A. Persentase Fungsionalitas Sistem
+- B. Persentase Kinerja Sistem
+- C. Persentase Pengalaman Sistem
+- D. Persentase Efisiensi Sistem
+- E. Rekapitulasi Akhir dan Persetujuan (Sign-Off)
+
+[YANG HARUS DIHAPUS & DIUBAH DI SUBBAB 4.4.5]
+1. HAPUS teks "A. Kriteria Interpretasi Skor" beserta Tabel 4.13 Interpretasi Skor 
+   dan Rumus (4.1) serta (4.2), karena seluruh materi teori tersebut sudah dipindahkan ke Bab II.
+2. GANTI narasi pembuka subbab 4.4.5 menjadi kalimat perujukan yang menghubungkan 
+   hasil kuesioner dengan rumus yang ada di Bab II:
+
+--------------------------------------------------------------------------------
+TEKS REVISI UNTUK BAB IV (SUBBAB 4.4.5):
+--------------------------------------------------------------------------------
+
+4.4.5 Analisis Persentase Kelayakan Aspek UAT
+Hasil akumulasi frekuensi kuantitatif dari kuesioner evaluasi yang telah diisi oleh 
+ketujuh responden dikonversikan ke dalam bentuk persentase kelayakan menggunakan 
+rumus mean dan persentase yang telah dipaparkan pada Bab II (Persamaan 2.1 dan 2.2). 
+Nilai persentase yang diperoleh selanjutnya diinterpretasikan mengacu pada standar 
+pedoman klasifikasi kriteria kelayakan sistem pada Tabel 2.2 (Bab II) guna menentukan 
+tingkat keberterimaan dan kelayakan sistem secara komprehensif.
+
+A. Persentase Fungsionalitas Sistem
+Rumus persentase diaplikasikan pertama kali pada himpunan data skor komponen 
+fungsionalitas. Hasil konversinya menjadi persentase dijabarkan dengan rinci pada 
+Tabel 4.13 [sesuaikan penomoran tabel di Word].
+
+[... Lanjutkan langsung ke tabel hasil perhitungan fungsionalitas, kinerja, pengalaman, 
+efisiensi, dan rekapitulasi akhir UAT ...].
+
+================================================================================
+BAGIAN 3: PENGGANTIAN REFERENSI UAT PADA BAB II DAN BAB III (SUBBAB 3.5)
+================================================================================
+
+Dosen meminta referensi UAT diperbarui menggunakan 2 jurnal acuan:
+1. Aliyah, N. Hartono, & A. A. Muin (2025) - Switch: Jurnal Sains dan Teknologi Informasi.
+2. Anisa Risma, H. K. Saputra, A. Hadi, & D. Novaliendry (2026) - Journal of Authentic Research.
+
+Berikut kalimat-kalimat di Bab II dan Bab III yang perlu Anda ganti sitasinya di Word:
+
+--------------------------------------------------------------------------------
+A. PADA BAB II (SUBBAB 2.1.5 UAT):
+--------------------------------------------------------------------------------
+
+1. Paragraf 1 (Halaman II-10):
+   [SEBELUM]:
+   "Tujuan utama UAT adalah memvalidasi apakah perangkat lunak telah secara akurat 
+   memenuhi kebutuhan fungsional dan alur bisnis perusahaan sebelum sistem 
+   didistribusikan ke lingkungan operasional (Yakub & Pratama, 2024)."
+
+   [SESUDAH DIREVISI]:
+   "Tujuan utama UAT adalah memvalidasi apakah perangkat lunak telah secara akurat 
+   memenuhi kebutuhan fungsional dan alur bisnis perusahaan sebelum sistem 
+   didistribusikan ke lingkungan operasional (Aliyah et al., 2025; Risma et al., 2026)."
+
+2. Paragraf 2 (Halaman II-10):
+   [SEBELUM]:
+   "...evaluasi ini menerjemahkan tingkat kemudahan dan kepuasan pengguna menjadi 
+   metrik yang konkret (Saputra & Wibowo, 2023)."
+
+   [SESUDAH DIREVISI]:
+   "...evaluasi ini menerjemahkan tingkat kemudahan, kepuasan, fungsionalitas, dan 
+   kinerja sistem menjadi metrik kuantitatif yang konkret (Aliyah et al., 2025; 
+   Risma et al., 2026)."
+
+3. Paragraf Penutup Tabel Kuesioner (Halaman II-13):
+   [SEBELUM]:
+   "...guna mengukur tingkat penerimaan pengguna akhir secara empiris (Yakub & Pratama, 2024)."
+
+   [SESUDAH DIREVISI]:
+   "...guna mengukur tingkat penerimaan pengguna akhir secara empiris pada sistem 
+   multi-peran (multi-role) berbasis web (Risma et al., 2026)."
+
+--------------------------------------------------------------------------------
+B. PADA BAB III (SUBBAB 3.5 EVALUASI):
+--------------------------------------------------------------------------------
+
+1. Paragraf 2 (Halaman III-26):
+   [SEBELUM]:
+   "...Setiap butir pertanyaan dinilai menggunakan skala Likert lima tingkat (1 = Sangat 
+   Tidak Setuju hingga 5 = Sangat Setuju) guna mengukur persepsi penerimaan pengguna 
+   secara kuantitatif (Yakub & Pratama, 2024)."
+
+   [SESUDAH DIREVISI]:
+   "...Setiap butir pertanyaan dinilai menggunakan skala Likert lima tingkat (1 = Sangat 
+   Tidak Setuju hingga 5 = Sangat Setuju) guna mengukur persepsi penerimaan pengguna 
+   secara kuantitatif (Aliyah et al., 2025; Risma et al., 2026)."
+
+2. Poin Tahapan 1 (Halaman III-27):
+   [SEBELUM]:
+   "1. Rencana pengujian UAT disusun meliputi penentuan skenario pengujian, tujuan, 
+   prosedur pengisian, serta aspek yang akan diuji guna memvalidasi penerimaan sistem 
+   secara terstruktur (Saputra & Wibowo, 2023) berdasarkan 21 butir pernyataan..."
+
+   [SESUDAH DIREVISI]:
+   "1. Rencana pengujian UAT disusun meliputi penentuan skenario pengujian, tujuan, 
+   prosedur pengisian, serta aspek yang akan diuji guna memvalidasi penerimaan sistem 
+   secara terstruktur (Aliyah et al., 2025; Risma et al., 2026) berdasarkan 21 butir 
+   pernyataan yang telah dibagi ke dalam empat aspek evaluasi utama."
+
+3. Poin Tahapan 3 (Halaman III-27):
+   [SEBELUM]:
+   "...sehingga dapat diketahui hasil akhir persetujuan (sign-off) dari pengujian 
+   kelayakan sistem (Yakub & Pratama, 2024; Saputra & Wibowo, 2023)."
+
+   [SESUDAH DIREVISI]:
+   "...sehingga dapat diketahui hasil akhir persetujuan (sign-off) serta kategori 
+   kelayakan dari pengujian sistem informasi (Aliyah et al., 2025; Risma et al., 2026)."
+
+================================================================================
+BAGIAN 4: REVISI DAFTAR PUSTAKA (DAFTAR REFERENSI) & POSISI PENEMPATANNYA
+================================================================================
+
+[YANG DIHAPUS DARI DAFTAR REFERENSI]
+Buka halaman DAFTAR PUSTAKA / DAFTAR REFERENSI di file Word Anda. Hapus entri ini:
+- HAPUS:
+  Saputra, A., & Wibowo, S. (2023). Penggunaan User Acceptance Testing (UAT) 
+  pada pengujian sistem informasi pengelolaan keuangan dan inventaris barang. 
+  Switch: Jurnal Sains dan Teknologi Informasi, 3(1), 45–52. 
+  https://doi.org/10.62951/switch.v3i1.330
+  (Alasan: Penulis aslinya adalah Aliyah, Hartono, & Muin, bukan Saputra & Wibowo).
+
+--------------------------------------------------------------------------------
+YANG DITAMBAHKAN DAN POSISI LETAK PENEMPATANNYA (URUTAN ABJAD A-Z):
+--------------------------------------------------------------------------------
+
+1. TAMBAHKAN REFERENSI 1: Aliyah et al. (2025)
+   Format APA Style:
+   Aliyah, Hartono, N., & Muin, A. A. (2025). Penggunaan User Acceptance Testing 
+       (UAT) Pada Pengujian Sistem Informasi Pengelolaan Keuangan Dan Inventaris 
+       Barang. Switch: Jurnal Sains dan Teknologi Informasi, 3(2), 42–58. 
+       https://doi.org/10.62951/switch.v3i1.330
+
+   >>> POSISI PENEMPATAN:
+   Letakkan di urutan huruf "A", tepat:
+   - SETELAH: Adhim, M. F., Minardi, J., & Saputro, H. (2025)...
+   - SEBELUM : Balqis, S., & Sembiring, J. (2025)...
+
+2. TAMBAHKAN REFERENSI 2: Risma et al. (2026)
+   Format APA Style:
+   Risma, A., Saputra, H. K., Hadi, A., & Novaliendry, D. (2026). Penerapan User 
+       Acceptance Testing (UAT) pada Pengujian Sistem Informasi Manajemen 
+       Operasional Studio Foto Berbasis Client-Server. Journal of Authentic 
+       Research, 5(2), 2396–2410. https://doi.org/10.36312/svscqg16
+
+   >>> POSISI PENEMPATAN:
+   Letakkan di urutan huruf "R", tepat:
+   - SETELAH: Ridwan, M., Sulaiman, H., & Saragih, T. K. (2021)...
+   - SEBELUM : Sudirman, S., & Lase, D. (2021)...
+
+================================================================================
+BAGIAN 5: AUDIT LENGKAP KBBI (KATA BELUM BAKU VS SUDAH BAKU)
+================================================================================
+
+Hasil audit digital dari 197 halaman file naskah skripsi Anda menunjukkan hasil 
+sebagai berikut:
+
+--------------------------------------------------------------------------------
+1. FAKTA ILMIAH TENTANG KATA "KUITANSI" (KLARIFIKASI UNTUK DOSEN)
+--------------------------------------------------------------------------------
+Pertanyaan Anda: "kaya kuintasi, pake jadi kwintasni harusnya kata dosen saya".
+FAKTA RESMI KBBI:
+- Menurut KBBI V Daring Resmi Badan Pengembangan dan Pembinaan Bahasa Kemendikbud:
+  * Bentuk BAKU adalah: "kuitansi" (ejaan: k-u-i-t-a-n-s-i).
+  * Kata "kwitansi", "kuintasi", atau "kwintansi" adalah bentuk TIDAK BAKU / SALAH.
+- HASIL PENGECEKAN NASKAH ANDA:
+  Di naskah skripsi Anda, kata "kuitansi" muncul sebanyak 29 kali (misal di halaman 
+  12, 13, 14, 15, 60, 61, 62, 115, dll.).
+  Seluruh 29 kata tersebut SUDAH TERTULIS "kuitansi" SECARA BENAR DAN BAKU!
+  TIDAK DITEMUKAN satupun kata "kwitansi" atau "kuintasi" di file Anda.
+  -> KESIMPULAN: Penulisan di naskah Anda SUDAH 100% BENAR. Jika dosen menyinggung 
+     hal ini, Anda bisa menyampaikan dengan sopan bahwa naskah sudah mengikuti 
+     bentuk baku resmi KBBI yaitu "kuitansi".
+
+--------------------------------------------------------------------------------
+2. KATA YANG BELUM BAKU DI NASKAH & HARUS ANDA UBAH DI WORD
+--------------------------------------------------------------------------------
+Berikut kata/frasa yang terdeteksi tidak baku atau mengalami kesalahan ketik/spasi:
+
+a. "standard" (Bahasa Inggris) -> GANTI MENJADI: "standar" (Baku KBBI)
+   - Lokasi: Halaman 137.
+   - Cara ubah di Word: Tekan Ctrl + F, cari "standard", ganti menjadi "standar".
+
+b. "tol ak ukur" (Salah spasi pemenggalan) -> GANTI MENJADI: "tolak ukur"
+   - Lokasi: Halaman 34.
+   - Cara ubah di Word: Cari "tol ak ukur", ganti menjadi "tolak ukur".
+
+c. "rata -rata" (Spasi salah sebelum tanda hubung) -> GANTI MENJADI: "rata-rata"
+   - Lokasi: Halaman 32, 121, 133, 134, 135, 136, 137 (ada 7 titik).
+   - Cara ubah di Word: Tekan Ctrl + H, cari "rata -rata", ganti jadi "rata-rata".
+
+d. "masing -masing" (Spasi salah sebelum tanda hubung) -> GANTI MENJADI: "masing-masing"
+   - Lokasi: Halaman 35, 156.
+   - Cara ubah di Word: Cari "masing -masing", ganti jadi "masing-masing".
+
+e. "fungsi -fungsi" (Spasi salah sebelum tanda hubung) -> GANTI MENJADI: "fungsi-fungsi"
+   - Lokasi: Halaman 37.
+   - Cara ubah di Word: Cari "fungsi -fungsi", ganti jadi "fungsi-fungsi".
+
+f. "di -" (Spasi pemenggalan salah pada awalan pasif) -> GANTI MENJADI: "di-"
+   - Lokasi: Halaman 70, 117, 139, 155, 172, 191.
+   - Perbaiki agar awalan kata kerja pasif tersambung tanpa spasi (misal: "diuji", "dijalankan").
+
+--------------------------------------------------------------------------------
+3. KATA YANG SUDAH BAKU DI NASKAH (SUDAH BENAR 100%, JANGAN DIUBAH!)
+--------------------------------------------------------------------------------
+Naskah Anda sudah sangat rapi dan telah menggunakan bentuk baku untuk kata-kata berikut:
+- kuitansi (29x)    - BUKAN kwitansi/kuintasi
+- analisis (19x)    - BUKAN analisa
+- persentase (22x)  - BUKAN presentase / prosentase
+- kuesioner (16x)   - BUKAN kuisioner
+- respons (7x)      - BUKAN respon
+- efektivitas (1x)  - BUKAN efektifitas
+- aktivitas (12x)   - BUKAN aktifitas
+- objektif (4x)     - BUKAN obyektif
+- kategori (14x)    - BUKAN katagori
+- praktik (5x)      - BUKAN praktek
+- risiko (8x)       - BUKAN resiko
+- frekuensi (6x)    - BUKAN frekwensi
+- koordinat (82x)   - BUKAN kordinat
+- izin (9x)         - BUKAN ijin
+- sistem (439x)     - BUKAN sistim
+- mengubah (11x)    - BUKAN merubah
+- di mana (10x)     - BUKAN dimana (sudah dipisah dengan benar)
+- terima kasih (3x) - BUKAN terimakasih (sudah dipisah dengan benar)
+- jadwal (7x)       - BUKAN jadual
+- menyinkronkan(1x) - BUKAN mensinkronkan
+
+================================================================================
+BAGIAN 6: AUDIT LENGKAP ISTILAH ASING WAJIB CETAK MIRING (ITALIC)
+================================================================================
+
+Menurut pedoman EYD V dan tata tulis karya ilmiah perguruan tinggi, istilah asing 
+(terutama bahasa Inggris) yang belum diserap resmi ke dalam bahasa Indonesia WAJIB 
+dicetak miring (italic).
+
+Berikut daftar kata asing yang ditemukan di naskah Anda beserta jumlah kemunculan 
+dan contoh nomor halamannya di Word/PDF:
+
++----+--------------------------------+--------+---------------------------------------+
+| No | Istilah Asing (Bahasa Inggris) | Jumlah | Contoh Halaman di Dokumen             |
++----+--------------------------------+--------+---------------------------------------+
+| 1  | User Acceptance Testing        | 15x    | Hal: 5, 7, 12, 18, 34, 44             |
+| 2  | Fleet Monitoring System        | 33x    | Hal: 1, 2, 3, 4, 6, 7                 |
+| 3  | Rapid Application Development  | 12x    | Hal: 5, 6, 7, 18, 33, 43              |
+| 4  | Geofencing                     | 56x    | Hal: 5, 6, 7, 10, 16, 18              |
+| 5  | Black-Box Testing / Black-Box  | 15x    | Hal: 5, 10, 20, 50, 115, 118, 140     |
+| 6  | Haversine Algorithm            | 2x     | Hal: 7                                |
+| 7  | Model-View-Controller / MVC    | 4x     | Hal: 11, 37                           |
+| 8  | framework                      | 6x     | Hal: 11, 37, 41, 62, 91, 145          |
+| 9  | backend                        | 3x     | Hal: 37, 61, 62                       |
+| 10 | frontend                       | 1x     | Hal: 38                               |
+| 11 | server                         | 10x    | Hal: 26, 44, 50, 118, 120, 125        |
+| 12 | dashboard                      | 7x     | Hal: 36, 115, 118, 162, 163, 164      |
+| 13 | layout                         | 2x     | Hal: 36, 165                          |
+| 14 | tracking                       | 5x     | Hal: 7, 36, 39, 61, 144               |
+| 15 | driver                         | 7x     | Hal: 7, 36, 124, 150, 165, 186        |
+| 16 | smartphone                     | 3x     | Hal: 36, 123, 151                     |
+| 17 | mobile                         | 15x    | Hal: 36, 39, 40, 42, 48, 122          |
+| 18 | bug                            | 2x     | Hal: 34, 121                          |
+| 19 | input                          | 15x    | Hal: 10, 36, 116, 117, 118, 119       |
+| 20 | cutover                        | 11x    | Hal: 5, 7, 11, 18, 19, 44             |
+| 21 | baseline data                  | 3x     | Hal: 121, 126, 162                    |
+| 22 | human error                    | 1x     | Hal: 52                               |
+| 23 | sign-off                       | 3x     | Hal: 51, 129, 136                     |
+| 24 | mean (istilah rumus rata-rata) | 4x     | Hal: 134, 135, 136                    |
+| 25 | role / multi-role              | 6x     | Hal: 12, 35, 61, 123, 162             |
+| 26 | login                          | 11x    | Hal: 21, 22, 60, 74, 83, 93           |
+| 27 | real-time                      | 2x     | Hal: 10, 41                           |
+| 28 | offline / online               | 2x     | Hal: 142                              |
+| 29 | Google Forms                   | 4x     | Hal: 50, 122                           |
+| 30 | spreadsheet                    | 3x     | Hal: 123, 124                          |
++----+--------------------------------+--------+---------------------------------------+
+
+--------------------------------------------------------------------------------
+TRIK PINTAR MEMBUAT KATA JADI CETAK MIRING OTOMATIS DI MICROSOFT WORD (5 DETIK):
+--------------------------------------------------------------------------------
+Anda tidak perlu mencari satu per satu secara manual. Gunakan fitur "Replace Format" di Word:
+1. Buka file Word skripsi Anda.
+2. Tekan tombol [Ctrl + H] di keyboard (Menu Find and Replace).
+3. Pada kolom "Find what" : Ketik kata yang mau dimiringkan (contoh: Geofencing).
+4. Pada kolom "Replace with": Ketik kata yang sama (contoh: Geofencing).
+5. Klik tombol "More >>" di kiri bawah dialog box.
+6. Klik cursor di dalam kotak "Replace with", lalu klik tombol "Format" di paling bawah -> pilih "Font...".
+7. Pada pilihan "Font style", pilih "Italic", lalu klik OK.
+8. Sekarang di bawah kotak Replace with akan tertulis "Format: Font: Italic".
+9. Klik "Replace All".
+10. Selesai! Semua kata tersebut di seluruh dokumen (dari halaman 1 s.d. 197) langsung 
+    berubah menjadi cetak miring dalam 1 detik!
+Ulangi langkah di atas untuk kata-kata kunci lainnya seperti "Fleet Monitoring System", 
+"User Acceptance Testing", "dashboard", "tracking", "driver", "mobile", dll.
+
+================================================================================
+RINGKASAN CHECKLIST REVISI CEPAT UNTUK ANDA
+================================================================================
+[ ] 1. BAB II: Masukkan Kriteria Interpretasi Skor (Tabel persentase kelayakan 0%-100% 
+       dan Rumus Mean) tepat setelah Tabel 2.1 (Skala Likert).
+[ ] 2. BAB IV (4.4.5): Ganti nama subbab menjadi "4.4.5 Analisis Persentase Kelayakan 
+       Aspek UAT", hapus rumus dan tabel interpretasi lama, ganti narasi pengantar 
+       agar merujuk ke Bab II.
+[ ] 3. BAB II & BAB III: Ganti sitasi UAT lama menjadi (Aliyah et al., 2025; Risma et al., 2026).
+[ ] 4. DAFTAR PUSTAKA: Hapus Saputra & Wibowo (2023), masukkan Aliyah et al. (2025) 
+       di urutan A, dan masukkan Risma et al. (2026) di urutan R.
+[ ] 5. PERBAIKAN KBBI: Ganti "standard" -> "standar" (hal 137), hilangkan spasi pada 
+       "rata -rata" -> "rata-rata", "masing -masing", "tol ak ukur" -> "tolak ukur".
+       Kata "kuitansi" sudah baku 100%, jangan diubah!
+[ ] 6. FORMAT ITALIC: Terapkan trik Ctrl + H di Word untuk memiringkan istilah asing 
+       (User Acceptance Testing, Fleet Monitoring System, Geofencing, dashboard, tracking, dll.).
+
+================================================================================
+SELESAI - SEMUA PANDUAN LENGKAP & DETAIL SIAP ANDA GUNAKAN DI WORD!
+================================================================================

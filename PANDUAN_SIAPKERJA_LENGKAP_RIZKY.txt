@@ -47,7 +47,17 @@ KP. BABAKAN
 
 Tentang Kamu (Singkat, Padat, Profesional):
 --------------------------------------------------------------------------------
-Software Developer dan AI Engineer lulusan S1 Sistem Informasi Universitas Siliwangi (IPK 3.75). Berpengalaman dalam pengembangan aplikasi web dan otomatisasi data. Memiliki surat rekomendasi kerja dari Brighton Real Estate, mengikuti program pelatihan PIJAK AI Engineer, serta memiliki publikasi riset di jurnal Sinta 5. Portofolio lengkap: https://portofolio-rizky-psi.vercel.app
+Sarjana Sistem Informasi Universitas Siliwangi (IPK 3.75) dengan kompetensi lintas bidang: manajemen data operasional, software & QA testing, pengembangan sistem informasi berbasis web full-stack, kecerdasan buatan, dan keamanan aplikasi — siap berkontribusi nyata dari hari pertama kerja.
+
+Memimpin secara mandiri perancangan dan pengembangan Fleet Monitoring System berbasis web (Laravel, MySQL, Leaflet Maps, Geofencing Haversine 500m) untuk memantau 10+ armada truk distribusi secara real-time — termasuk pembersihan dan pengelolaan data operasional, penyusunan dashboard kinerja, pembuatan template laporan otomatis, serta pengujian sistem lengkap (UAT, Black-Box Testing, Equivalence Partitioning, Boundary Value Analysis, Playwright E2E) dengan dokumentasi bug terstruktur menggunakan PowerShell (PS1).
+
+Meraih nilai evaluasi kinerja 97.86/100 (Predikat A+) beserta Surat Rekomendasi Kerja Resmi dari Business Manager PT Brighton Real Estate Indonesia atas akurasi tinggi dalam manajemen integritas database properti. Mempublikasikan riset ilmiah pada Jurnal JITET Sinta 2 Universitas Lampung. Meraih IPK 3.75 / 4.00 (Dean's List, Fakultas Teknik Universitas Siliwangi).
+
+Tersertifikasi internasional dengan nilai sempurna: Test Automation University / Applitools — QA Engineering (100), ISC2 — Cybersecurity (100), AWS Educate — Generative AI (100), IBM SkillsBuild — Professional Readiness (100), Dicoding — Production MLOps (100). Lulus Samsung Innovation Campus Batch 7 (97/100, 300+ jam) dan Program PIJAK AI Engineer IBM × Dicoding (Capstone 96/100, 900+ jam: ML, Deep Learning, NLP LinearSVC 93.78%, MLOps CI/CD).
+
+Kompeten dalam: Python, SQL, MySQL, PostgreSQL, Power BI, Excel, ETL, Data Cleaning, KPI Reporting, Fleet & Logistics Data Analysis, Dashboard Development, Business Process Mapping, Laravel, PHP, JavaScript, React.js, Next.js, Docker, Git/GitHub, Playwright, Black-Box Testing, EP, BVA, UAT, Bug Documentation, Penetration Testing (Burp Suite, SQLmap, Nmap, MobSF, OWASP Top 10), NLP, MLOps, RESTful API, dan Agile Methodology.
+
+📂 Portofolio: https://portofolio-rizky-psi.vercel.app | 💬 wa.me/6289519851142 | 📧 riskimaulanu2002@gmail.com
 --------------------------------------------------------------------------------
 
 
@@ -353,100 +363,75 @@ Dokumen Terkait (File Upload):
 ================================================================================
 BAGIAN 7: KEAHLIAN (SKILLS)
 ================================================================================
-(Pilih satu per satu di kotak pencarian SIAPkerja Kemnaker)
 
-1. Python
-2. Machine Learning
-3. Deep Learning
-4. Natural Language Processing (NLP)
-5. Computer Vision
-6. Scikit-Learn
-7. TensorFlow
-8. Pandas
-9. NumPy
-10. Data Analysis
-11. Data Visualization
-12. Power BI
-13. Microsoft Excel
-14. SQL
-15. MySQL
-16. PostgreSQL
-17. PHP
-18. Laravel
-19. JavaScript
-20. TypeScript
-21. HTML
-22. CSS
-23. Tailwind CSS
-24. React.js
-25. React Native
-26. RESTful API
-27. Web Development
-28. Git
-29. GitHub
-30. Postman
-31. Docker
-32. Linux
-33. CI/CD
-34. Cybersecurity
-35. Penetration Testing
-36. Wireshark
-37. Nmap
-38. Burp Suite
-39. Software Testing
-40. Quality Assurance (QA)
-41. IoT (Internet of Things)
-42. Cloud Computing
-43. AWS
-44. Business Process Automation
-45. n8n
-46. Problem Solving
-47. Analytical Thinking
-48. Agile Methodology
-49. Technical Documentation
-50. Team Collaboration
+!!! HASIL CROSS-CHECK — 3 SKILL INI BELUM DITAMBAHKAN KE SIAPKERJA, TAMBAHKAN SEKARANG:
+  1. Equivalence Partitioning (EP)
+  2. Boundary Value Analysis (BVA)
+  3. PowerShell Scripting (PS1)
+Semua skill lainnya di bawah ini sudah tercatat di profil SIAPkerja kamu.
+================================================================================
 
---------------------------------------------------------------------------------
-KEAHLIAN TAMBAHAN (SPESIFIK SESUAI EKOSISTEM PORTOFOLIO & TEKNOLOGI ANDA):
---------------------------------------------------------------------------------
-(Dapat diketikkan di kolom pencarian SIAPkerja jika tersedia di database Kemnaker)
+[SUDAH ADA DI SIAPKERJA — REFERENSI LENGKAP]
 
-51. MLOps
-52. MLflow
-53. GitHub Actions
-54. Prometheus
-55. Grafana
-56. Next.js
-57. LlamaParse
-58. OpenAI API
-59. Gemini AI Integration
-60. Google Sheets
-61. Google Apps Script
-62. Google Analytics API
-63. Odoo
-64. ETL (Extract Transform Load)
-65. Data Pipelines
-66. Data Preprocessing
-67. Web Scraping
-68. Matplotlib
-69. Seaborn
-70. TF-IDF
-71. Recommendation Systems
-72. Automated API Testing
-73. Encore.ts
-74. Microservices
-75. Relational Databases
-76. Ethical Hacking
-77. OWASP Top 10
-78. Android Pentesting
-79. Active Directory
-80. Webhooks
-81. Data Storytelling
-82. Strategic Planning
-83. End-to-End Project Execution
-84. Adaptability & Growth Mindset
-85. Attention to Detail
-86. Product & User-Centric Focus
+[AI & MACHINE LEARNING]
+Python, Machine Learning, Deep Learning, Natural Language Processing (NLP),
+Computer Vision, Recommendation Systems, TF-IDF, Scikit-Learn, TensorFlow,
+Pandas, NumPy, Matplotlib, Seaborn, Data Preprocessing, Web Scraping,
+LlamaParse, OpenAI API, Gemini AI Integration, IoT Integration
+
+[MLOPS & INFRASTRUKTUR AI]
+MLOps, MLflow, CI/CD Workflows (GitHub Actions), System Monitoring & Logging
+(Prometheus, Grafana), Data Pipelines, ETL (Extract Transform Load),
+MLOps Pipelines & Architecture, MLflow Tracking & Registry
+
+[DATA & ANALITIK]
+Data Analysis, Data Visualization, Power BI, Microsoft Excel, SQL, MySQL,
+PostgreSQL, Database Management & Design, Relational Databases,
+Database Administration, Data Cleaning & Data Quality Management,
+Operational Data Management, Data Integration & ETL,
+KPI Monitoring & Operational Reporting, Fleet & Logistics Data Analysis,
+Dashboard Development (Power BI / Metabase / Filament), Data Storytelling,
+Data Storytelling & Presentation, Report Template Design (Excel / Google Sheets),
+Business Process Mapping, Data Governance & Procedure Writing,
+Application Needs Assessment (Kajian Kebutuhan Aplikasi),
+System User Training & Assistance (Pendampingan Pengguna)
+
+[SOFTWARE TESTING & QUALITY ASSURANCE]
+Software Testing (QA), Quality Assurance (QA), Playwright (End-to-End
+Automated Testing Framework), Black-Box Testing, Functional Testing,
+Performance Testing, Vulnerability Testing / Security Testing,
+User Acceptance Testing (UAT), Test Case Design & Execution,
+Test Scenario Analysis, Bug Identification & Documentation,
+Regression Testing, Load Testing & Stress Testing,
+Automated API Testing, Dashboard QA Reporting
+
+[KEAMANAN SIBER & PENETRATION TESTING]
+Cybersecurity, Penetration Testing, Ethical Hacking, OWASP Top 10,
+Burp Suite, Wireshark, Nmap, SQLmap, MobSF (Mobile Security Framework),
+Android Pentesting, Active Directory
+
+[WEB DEVELOPMENT & BACKEND]
+Web Development, PHP, Laravel, JavaScript, TypeScript, HTML, CSS,
+Tailwind CSS, React.js, React Native, Mobile App Development (React Native),
+Next.js, RESTful API, Backend & Microservices, Encore.ts, Microservices,
+Web Architecture, Webhooks, Postman, Docker, Git, GitHub, Linux
+
+[TOOLS & PLATFORM]
+Google Sheets (Advanced Formulas & App Script), Google Apps Script,
+Google Analytics API, Odoo, n8n (Advanced Workflow & Webhooks),
+Business Process Automation, Cloud Computing, AWS Services,
+RAD Methodology (Rapid Application Development)
+
+[SOFT SKILLS & METODOLOGI KERJA]
+Agile Methodology, Analytical Thinking, Problem Solving & Complex
+Troubleshooting, Strategic Planning, Technical Documentation,
+Team & Cross-Functional Collaboration, End-to-End Project Execution,
+Adaptability & Growth Mindset, Attention to Detail,
+Product & User-Centric Focus, Data Storytelling
+
+================================================================================
+SELESAI - DATA SUDAH SESUAI DENGAN SELURUH CV & PERMINTAAN ANDA!
+================================================================================
 
 ================================================================================
 SELESAI - DATA SUDAH SESUAI DENGAN SELURUH CV & PERMINTAAN ANDA!

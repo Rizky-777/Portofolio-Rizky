@@ -60,7 +60,7 @@ def add_header(doc):
     p1.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p1.paragraph_format.space_before = Pt(0)
     p1.paragraph_format.space_after = Pt(1.5)
-    r1 = p1.add_run("AI ENGINEER & FULL-STACK SOFTWARE DEVELOPER")
+    r1 = p1.add_run("DATA MANAGEMENT SPECIALIST · QA TESTING ENGINEER")
     set_font(r1, size_pt=8.8, bold=True)
 
     p2 = doc.add_paragraph()
@@ -74,7 +74,7 @@ def add_header(doc):
     p3.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p3.paragraph_format.space_before = Pt(0)
     p3.paragraph_format.space_after = Pt(3.0)
-    r3 = p3.add_run("linkedin.com/in/rizky-maulana-harahap-6198342a0 • github.com/Rizky-777 • timely-wisp-5cdb20.netlify.app")
+    r3 = p3.add_run("linkedin.com/in/rizky-maulana-harahap-6198342a0 • github.com/Rizky-777 • portofolio-rizky-psi.vercel.app")
     set_font(r3, size_pt=8.3, bold=False)
 
     pBdr = parse_xml(r'<w:pBdr %s><w:bottom w:val="single" w:color="000000" w:sz="6" w:space="2"/></w:pBdr>' % nsdecls('w'))
@@ -181,7 +181,7 @@ add_header(doc)
 add_heading(doc, "RINGKASAN PROFESIONAL")
 add_body(
     doc,
-    "Mahasiswa S1 Sistem Informasi dari Universitas Siliwangi (IPK 3.74 / 4.00) dengan keahlian mendalam pada rekayasa perangkat lunak full-stack, arsitektur Autonomous Multi-Agent Systems, orkestrasi Multi-CLI AI Agents (Claude Code CLI, Aider, OpenHands, Goose), integrasi Model Context Protocol (MCP), otomatisasi web cerdas (Browser-Use & Stagehand), AI Business Process Automation (n8n, OpenClaw, Hermes Agent, Obsidian, Ponytail), rekayasa balik (reverse engineering), keamanan siber, dan pemodelan AI terapan. Berpengalaman langsung memimpin perancangan sistem produksi—mulai dari Rancang Bangun Fleet Monitoring System dengan Algoritma Haversine & Geofencing otomatis di PT Humala Giat Mandiri (Skripsi S1) menggunakan metode Rapid Application Development (RAD), implementasi 50+ automasi alur kerja agen otonom cerdas (ekstraksi dokumen & sinkronisasi Google Workspace), pengembangan aplikasi mobile AI PlantCare pada Samsung Innovation Campus, hingga otomatisasi pipeline MLOps bersama IBM SkillsBuild dan audit penetrasi siber bersama ID-Networkers. Memiliki predikat kinerja istimewa (Nilai 97.86 / 100 serta Surat Rekomendasi Kerja resmi dari Brighton Real Estate) dan komitmen tinggi merancang solusi AI end-to-end berkinerja tinggi, aman, dan berdampak nyata bagi organisasi."
+    "Sarjana Sistem Informasi dari Universitas Siliwangi (IPK 3.75 / 4.00) dengan keahlian mendalam pada Manajemen Data Operasional, Dashboard Kinerja KPI, dan Rekayasa Pengujian Perangkat Lunak (Software QA Testing), didukung penguasaan sistem web dan kecerdasan buatan terapan. Berpengalaman memimpin perancangan Fleet Monitoring System (Laravel 12, MySQL, Leaflet Maps, Geofencing Haversine 500m) untuk 10+ armada truk distribusi harian di PT Humala Giat Mandiri menggunakan metodologi RAD—mencakup pembersihan data operasional, perancangan dashboard kinerja, pembuatan template laporan berkala, kajian kebutuhan aplikasi, serta pelaksanaan siklus pengujian penuh (UAT, Black-Box Testing, Equivalence Partitioning, Boundary Value Analysis, Playwright E2E automation) dan dokumentasi bug terstruktur dengan PowerShell (PS1). Meraih nilai evaluasi kinerja istimewa 97.86 / 100 (Predikat A+) beserta Surat Rekomendasi Kerja resmi dari Brighton Real Estate atas integritas dan akurasi tinggi dalam manajemen database properti. Penulis riset ilmiah terpublikasi di Jurnal JITET Sinta 2 Universitas Lampung. Tersertifikasi internasional: Test Automation University (100), ISC2 Cybersecurity (100), AWS Generative AI (100), IBM SkillsBuild (100), Dicoding Production MLOps (100), serta Test of English Language Proficiency (TELP Band Score 443)."
 )
 
 # 2. PENGALAMAN KERJA & REKAYASA INDUSTRI
@@ -273,21 +273,23 @@ add_2col_grid(doc, prestasi_items)
 # 7. SERTIFIKASI RESMI (2-KOLOM)
 add_heading(doc, "SERTIFIKASI RESMI")
 sertifikasi_items = [
-    "Samsung Innovation Campus Batch 7 — Samsung Electronics Indonesia (2025–2026)",
-    "AI Engineer Program (900+ Jam) — Pijak × IBM SkillsBuild (2026)",
+    "Test of English Language Proficiency (TELP) — Band Score 443 (2026)",
+    "Test Automation & QA Engineering Specialization — TAU (2024)",
+    "Samsung Innovation Campus Batch 7 — Nilai 97.00 (2025–2026)",
+    "AI Engineer Program (900+ Jam) — Capstone 96, IBM × Dicoding (2026)",
     "AWS re/Start Graduate — Amazon Web Services (2025)",
     "Cyber Security Penetration Testing — ID-Networkers (2026)",
-    "JavaScript Mobile Path — Test Automation University (2022)",
-    "Rest API Testing Automation & QA — Udemy (2023)"
+    "ISC2 Candidate — Certified in Cybersecurity (2024)",
+    "Membangun Sistem Machine Learning — Nilai 100, Dicoding (2026)"
 ]
 add_2col_grid(doc, sertifikasi_items)
 
 # 8. KEAHLIAN TEKNIS (TECHNICAL SKILLS)
 add_heading(doc, "KEAHLIAN TEKNIS (TECHNICAL SKILLS)")
-add_body(doc, "AI Business Automation, Multi-CLI & Agentic Systems: Multi-Agent Swarms, Multi-CLI Orchestration (Claude Code CLI, Aider, OpenHands, Goose, AGY CLI), Model Context Protocol (MCP Servers & Tools), Autonomous Browser Automation (Browser-Use, Stagehand, Playwright AI), OpenClaw (Autonomous Gateway & Browser Scraping), n8n (Advanced Workflows & Webhooks), Hermes Agent, Ponytail, Obsidian (AI PKM & Knowledge Vaults), Deep Research Workflows, LlamaParse, Vector Databases (Qdrant, Pinecone RAG), Google Workspace & Sheets API, Notion API.")
-add_body(doc, "Cybersecurity, Reverse Engineering & Sysadmin: Reverse Engineering (JADX & Apktool APK Decompilation, Network Protocol & API Reverse Engineering), Penetration Testing (Burp Suite, Nmap, Wireshark, SQLmap, BloodHound, Impacket), Proxmox VE, VMware, Linux/Ubuntu Server (CLI & Permissions), Windows Server, Metasploitable 2, Cisco Packet Tracer (Subnetting, Switching).")
-add_body(doc, "AI, Machine Learning & MLOps: Algoritma Haversine, Geofencing Otomatis, Machine Learning, Deep Learning, Natural Language Processing (NLP), Computer Vision, Scikit-learn, TF-IDF, PyTorch, Pandas, NumPy, MLOps (MLflow Autolog, CI/CD GitHub Actions & GitLab CI), Prometheus, Grafana, Google Gemini AI API, OpenAI API.")
-add_body(doc, "Software, Web & Cloud Engineering: React Native (Cross-Platform Mobile), React, Next.js, Vue.js, Laravel 12, Filament v3, Django, Flask, Encore.ts, TypeScript, JavaScript, HTML5/CSS3, Tailwind CSS, Leaflet Maps, Geolocation API, AWS Cloud (re/Start Graduate), PostgreSQL, MySQL, Docker, Postman, Rest Assured (API QA Testing), Power BI, Rapid Application Development (RAD).")
+add_body(doc, "Manajemen Data Operasional & Analitik: Data Cleaning & Quality Management, Operational Data Management, Power BI, Microsoft Excel (Advanced Formulas & Data Validation), ETL Pipelines & Data Integration, KPI Monitoring & Operational Reporting, Fleet & Logistics Data Analysis, Dashboard Development (Power BI, Metabase, Filament), Desain Template Laporan Operasional, Pemetaan Proses Bisnis (Business Process Mapping), Kajian Kebutuhan Aplikasi, Data Governance & SOP Prosedur, Pendampingan Pengguna Sistem, Google Sheets & Apps Script, Google Analytics API, Odoo, Data Storytelling, SQL, MySQL, PostgreSQL.")
+add_body(doc, "Software Testing & Quality Assurance (QA): Software Testing (QA), Playwright (End-to-End Automated Testing), Black-Box Testing, Functional Testing, Performance Testing, User Acceptance Testing (UAT), Equivalence Partitioning (EP), Boundary Value Analysis (BVA), Test Case Design & Execution, Test Scenario Analysis, Bug Identification & Documentation, Regression Testing, Load & Stress Testing, Automated API Testing, Dashboard QA Reporting, PowerShell Scripting (PS1), Rest Assured, Postman, MobSF (Mobile Security Framework), SQLmap, OWASP Top 10, STLC & SDLC.")
+add_body(doc, "Software, Web & Cloud Engineering: Laravel 12, Filament v3, PHP, MySQL, PostgreSQL, React Native, React.js, Next.js, Vue.js, Django, Flask, Encore.ts, TypeScript, JavaScript, HTML5/CSS3, Tailwind CSS, Leaflet Maps, Geolocation API, AWS Cloud, Docker, RESTful APIs, Git, GitHub, Linux/Ubuntu Server, Proxmox VE, Cisco Packet Tracer, Rapid Application Development (RAD).")
+add_body(doc, "Keamanan Siber & Otomasi Cerdas: Penetration Testing (Burp Suite, Nmap, Wireshark, SQLmap), Ethical Hacking, Reverse Engineering (JADX, Apktool), n8n (Advanced Workflows & Webhooks), LlamaParse, Multi-Agent Swarms, Multi-CLI Orchestration, Model Context Protocol (MCP), Machine Learning (Scikit-Learn, TensorFlow, MLOps, MLflow, Prometheus, Grafana).")
 
 doc.save(OUTPUT_DOCX)
 # Simpan juga ke copy CV_Rizky_Maulana_Harahap_Apple_Academy.docx

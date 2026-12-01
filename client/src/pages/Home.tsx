@@ -595,17 +595,17 @@ function DocumentationShowcase({
 
 const heroRoles = [
   {
-    title: "AI Engineer",
+    title: "Data Management Specialist",
     sub: {
-      en: "Autonomous Multi-Agent Swarms & Applied AI",
-      id: "Swarm Agen Multi-Agen Otonom & AI Terapan",
+      en: "Operational Data Cleaning, KPI Dashboards & Power BI",
+      id: "Pembersihan Data Operasional, Dashboard KPI & Power BI",
     },
   },
   {
-    title: "Full-Stack Software Developer",
+    title: "QA Testing Engineer",
     sub: {
-      en: "Laravel 12, React, TypeScript & Fast APIs",
-      id: "Laravel 12, React, TypeScript & API Skalabel",
+      en: "Black-Box, UAT, EP, BVA, Playwright E2E & STLC",
+      id: "Black-Box, UAT, EP, BVA, Otomasi Playwright & STLC",
     },
   },
   {
@@ -616,10 +616,10 @@ const heroRoles = [
     },
   },
   {
-    title: "Autonomous Agent Specialist",
+    title: "Database Operations Analyst",
     sub: {
-      en: "Hermes Agent, MCP, Multi-CLI & n8n Swarms",
-      id: "Hermes Agent, MCP, Multi-CLI & Swarm n8n",
+      en: "Brighton 97.86/100, SQL Integrity, ETL & KPI Reporting",
+      id: "Brighton 97.86/100, Integritas SQL, ETL & Laporan KPI",
     },
   },
 ] as const;

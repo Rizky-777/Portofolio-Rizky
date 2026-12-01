@@ -16,45 +16,45 @@ export const translations = {
     hero: {
       availability: "OPEN TO WORK",
       greeting: "Hello, I’m",
-      role: "AI & Machine Learning Developer · Full-Stack Software Engineer",
-      roleSub: "Machine Learning, Deep Learning, Full-Stack Systems & Agile/RAD",
+      role: "Data Management Specialist · QA Testing Engineer",
+      roleSub: "Operational Data Management, KPI Dashboards & Software QA Testing",
       headline:
-        "**AI & Machine Learning Developer · Full-Stack Software Engineer** specializing in *Machine Learning*, *Deep Learning*, *Full-Stack Systems*, and *Agile/RAD methodologies* — turning algorithmic models and real-time systems into scalable real-world solutions.",
+        "**Data Management Specialist · QA Testing Engineer** specializing in *Operational Data Management*, *KPI Dashboard Development*, *Software Quality Assurance*, and *Automated Testing* — transforming raw operational telemetry into verified, high-impact business systems.",
       exploreBtn: "Explore Projects",
       contactBtn: "Direct Contact",
     },
     about: {
       kicker: "PROFILE & FOCUS",
-      title: "Developing intelligent algorithms and full-stack systems for measurable industry impact.",
+      title: "Engineering reliable operational data systems and rigorous QA testing for measurable industry impact.",
       fieldPortrait: "FIELD PORTRAIT / 01",
-      badge: "RMH-26 / AI & FULL-STACK",
+      badge: "RMH-26 / DATA & QA",
       aboutText:
-        "Information Systems Graduate from Universitas Siliwangi (GPA 3.75/4.00) with a strong foundation in Artificial Intelligence Engineering, Machine Learning, Deep Learning, and Full-Stack Software Development. Experienced in developing enterprise fleet monitoring with the Haversine Algorithm (PT Humala Giat Mandiri, RAD methodology), machine learning movie recommender systems published in Jurnal JITET, mobile AI diagnostics with React Native (Samsung Innovation Campus), and full-lifecycle MLOps. Strong background in Agile & RAD development, software quality assurance, cybersecurity auditing, and property data operations (Brighton Real Estate 97.86/100, Surat Rekomendasi Kerja No: 001/DM/BRBP-04/9/2025).",
+        "Information Systems Graduate from Universitas Siliwangi (GPA 3.75/4.00) with a proven track record in Operational Data Management and Software QA Testing. Built enterprise Fleet Monitoring System (Laravel 12, MySQL, Leaflet Maps, Haversine Geofencing 500m) for 10+ daily industrial trucks at PT Humala Giat Mandiri — managing data cleaning, KPI performance dashboards, report template design, and complete QA testing cycles (UAT, Black-Box Testing, Equivalence Partitioning, Boundary Value Analysis, Playwright E2E, PowerShell automation). Achieved 97.86/100 performance score (Grade A+) with official Recommendation Letter at Brighton Real Estate for high-accuracy property database operations. Published peer-reviewed research in Jurnal JITET Sinta 2. Certified: Test Automation University (100), ISC2 Cybersecurity (100), AWS Generative AI (100), IBM SkillsBuild (100), Dicoding Production MLOps (100), and TELP Band Score 443.",
       shortBio:
-        "Developing high-impact Machine Learning models, Deep Learning architectures, and robust full-stack software systems utilizing Agile and RAD methodologies.",
+        "Specializing in Operational Data Management, KPI Dashboard Engineering, and Software QA Testing with rigorous test case design and automated execution.",
       paragraphs: [
-        "Information Systems Graduate from **Universitas Siliwangi (GPA 3.75/4.00)** with a core specialization in **Artificial Intelligence Engineering, Machine Learning, Deep Learning, and Full-Stack Software Development**, backed by real-world enterprise deployments and peer-reviewed research.",
-        "Lead developer of **Fleet Monitoring System** at PT Humala Giat Mandiri, implementing the **Haversine Algorithm** and **500m geofencing** with Laravel 12 & Filament v3 under **Rapid Application Development (RAD)** methodology. Engineering expertise spanning **Python, TensorFlow, Scikit-learn, React Native, MLflow, Docker, and Proxmox VE**.",
-        "Author of peer-reviewed scientific research published in **Jurnal JITET Universitas Lampung** (Content-Based Filtering Movie Recommender System), Samsung Innovation Campus AI cohort, and recognized with an exceptional **97.86/100 performance score and official Surat Rekomendasi Kerja** from **Brighton Real Estate**.",
+        "Information Systems Graduate from **Universitas Siliwangi (GPA 3.75/4.00)** specializing in **Operational Data Management, KPI Dashboards, and Software QA Testing**, backed by real-world enterprise deployments and peer-reviewed research.",
+        "Lead developer of **Fleet Monitoring System** at PT Humala Giat Mandiri, implementing automated **Haversine 500m geofencing**, operational data cleaning, performance KPI dashboards, and structured report templates with Laravel 12 & MySQL. Executed complete QA testing cycles: **UAT, Black-Box Testing, Equivalence Partitioning (EP), Boundary Value Analysis (BVA), and Playwright E2E automation** with PowerShell scripting.",
+        "Recognized with an exceptional **97.86/100 performance evaluation score and official Surat Rekomendasi Kerja** from **Brighton Real Estate** for database integrity, author of peer-reviewed research in **Jurnal JITET Sinta 2**, and certified across Test Automation University, ISC2, AWS, IBM, and TELP (Band Score 443).",
       ],
       focus: {
         build: {
-          label: "Machine Learning & Recommender Systems",
-          detail: "Developing predictive ML models, Content-Based Filtering, Cosine Similarity, TF-IDF vectorization, and scientific publication in Jurnal JITET.",
+          label: "Operational Data Management & Dashboard KPI",
+          detail: "Managing fleet & logistics operational data — data cleaning, ETL pipelines, KPI dashboard development (Power BI/Filament), report template design, and business process mapping.",
         },
         analyze: {
           label: "Fleet Tracking & Haversine Geofencing",
           detail: "Engineering real-time fleet monitoring platforms with 500m geofencing using Laravel 12, Filament v3, Leaflet Maps, and Rapid Application Development (RAD).",
         },
         lead: {
-          label: "Deep Learning & MLOps Infrastructure",
-          detail: "Training computer vision models (>96% accuracy), NLP sentiment analysis, and full-lifecycle MLOps tracking with MLflow, Prometheus & Grafana.",
+          label: "Software QA Testing & Security Assessment",
+          detail: "Full STLC execution: Black-Box Testing, UAT, Equivalence Partitioning (EP), Boundary Value Analysis (BVA), Playwright E2E automation, Vulnerability Testing, and penetration testing.",
         },
       },
       facts: [
         ["Location", "Bekasi, Jawa Barat, Indonesia"],
         ["Education", "Information Systems Graduate, Universitas Siliwangi (GPA 3.75 / 4.00)"],
-        ["Core Specialisation", "Machine Learning, Deep Learning, Full-Stack Engineering, Agile/RAD"],
+        ["Core Specialisation", "Data Management, Software QA Testing, KPI Dashboards, Agile/RAD"],
         ["Status", "Open to full-time roles & high-impact projects"],
       ] as const,
     },
@@ -64,6 +64,8 @@ export const translations = {
       copy: "The programming languages, frameworks, AI agent architectures, and cloud platforms I rely on daily to ship reliable software.",
       filters: {
         all: "All Technologies",
+        "data-ops": "Data & Operations",
+        "qa-testing": "QA & Software Testing",
         "ai-tools": "Autonomous AI & Multi-CLI",
         languages: "Languages",
         frontend: "Frontend",
@@ -76,6 +78,14 @@ export const translations = {
         softskills: "Professional Skills",
       } as Record<string, string>,
       categories: {
+        "data-ops": {
+          title: "Data Management & Operational Analytics",
+          description: "Operational data management, KPI dashboards, ETL pipelines, fleet analytics, and business process mapping for logistics and enterprise systems.",
+        },
+        "qa-testing": {
+          title: "Software Testing & QA Engineering",
+          description: "Full STLC cycle: automated and manual testing, security testing, mobile QA, and structured bug reporting for enterprise and web systems.",
+        },
         "ai-tools": {
           title: "Autonomous AI, Multi-CLI & Agentic Systems",
           description: "Enterprise workflow automation, multi-CLI agent orchestration, and autonomous agentic execution frameworks.",
@@ -164,7 +174,7 @@ export const translations = {
     credentials: {
       kicker: "CERTIFICATIONS",
       title: "Certifications, Evaluations, and Credentials",
-      copy: "Verified credentials from Brighton Real Estate, Samsung, IBM, AWS Educate, ID-Networkers, and Dicoding Indonesia.",
+      copy: "Verified credentials from Brighton Real Estate, Test Automation University, Samsung, IBM SkillsBuild, AWS Educate, ID-Networkers, Siliwangi Language Centre (TELP), and Dicoding Indonesia.",
       viewBtn: "View Certificate",
     },
     contact: {
@@ -218,45 +228,45 @@ export const translations = {
     hero: {
       availability: "SIAP BERKOLABORASI",
       greeting: "Halo, saya",
-      role: "Pengembang AI & Machine Learning · Full-Stack Software Engineer",
-      roleSub: "Machine Learning, Deep Learning, Sistem Full-Stack & Metodologi Agile/RAD",
+      role: "Spesialis Manajemen Data · QA Testing Engineer",
+      roleSub: "Manajemen Data Operasional, Dashboard KPI & Software QA Testing",
       headline:
-        "**Pengembang AI & Machine Learning · Full-Stack Software Engineer** yang berfokus pada *Machine Learning*, *Deep Learning*, *Sistem Rekayasa Perangkat Lunak Full-Stack*, serta *Metodologi Agile & RAD* — mentransformasikan model algoritmik dan telemetri menjadi solusi industri nyata yang terukur.",
+        "**Spesialis Manajemen Data · QA Testing Engineer** yang berfokus pada *Manajemen Data Operasional*, *Penyusunan Dashboard KPI*, *Software Quality Assurance*, serta *Otomatisasi Pengujian* — mentransformasikan data operasional mentah menjadi sistem bisnis yang andal, akurat, dan terverifikasi penuh.",
       exploreBtn: "Jelajahi Proyek",
       contactBtn: "Hubungi Langsung",
     },
     about: {
       kicker: "PROFIL & FOKUS",
-      title: "Mengembangkan algoritma cerdas dan sistem full-stack untuk dampak nyata yang terukur.",
+      title: "Membangun sistem data operasional andal dan pengujian QA presisi tinggi untuk efisiensi bisnis nyata.",
       fieldPortrait: "DOKUMENTASI REKAYASA / 01",
-      badge: "RMH-26 / AI & FULL-STACK",
+      badge: "RMH-26 / DATA & QA",
       aboutText:
-        "Lulusan S1 Sistem Informasi Universitas Siliwangi (IPK 3.75/4.00) dengan fondasi keilmuan kuat dalam Artificial Intelligence Engineering, Machine Learning, Deep Learning, dan Rekayasa Perangkat Lunak Full-Stack. Berpengalaman membangun sistem pemantauan armada dengan Algoritma Haversine (PT Humala Giat Mandiri, metodologi RAD), sistem rekomendasi film terpublikasi di Jurnal JITET, aplikasi mobile AI PlantCare (Samsung Innovation Campus), serta pipeline MLOps terintegrasi. Menguasai pengembangan berbasis Agile & RAD, penjaminan kualitas perangkat lunak (QA), audit keamanan siber, dan manajemen data properti (Brighton Real Estate 97.86/100, Surat Rekomendasi Kerja No: 001/DM/BRBP-04/9/2025).",
+        "Lulusan S1 Sistem Informasi Universitas Siliwangi (IPK 3.75/4.00) dengan rekam jejak terbukti dalam Manajemen Data Operasional dan Software QA Testing. Memimpin perancangan Fleet Monitoring System (Laravel 12, MySQL, Leaflet Maps, Geofencing Haversine 500m) untuk 10+ truk distribusi harian di PT Humala Giat Mandiri — mencakup pembersihan data operasional, perancangan dashboard kinerja KPI, pembuatan template laporan berkala, serta pelaksanaan siklus pengujian QA menyeluruh (UAT, Black-Box Testing, Equivalence Partitioning, Boundary Value Analysis, Playwright E2E, dan otomasi PowerShell). Meraih nilai evaluasi kinerja 97.86/100 (Predikat A+) beserta Surat Rekomendasi Kerja resmi dari Brighton Real Estate atas integritas dan akurasi tinggi dalam manajemen database properti. Mempublikasikan riset ilmiah terakreditasi di Jurnal JITET Sinta 2 Universitas Lampung. Tersertifikasi: Test Automation University (100), ISC2 Cybersecurity (100), AWS Generative AI (100), IBM SkillsBuild (100), Dicoding Production MLOps (100), dan TELP Bahasa Inggris (Band Score 443).",
       shortBio:
-        "Mengembangkan model Machine Learning berdampak tinggi, arsitektur Deep Learning, dan sistem perangkat lunak full-stack tangguh menggunakan metodologi Agile dan RAD.",
+        "Spesialis Manajemen Data Operasional, Dashboard KPI, dan Software QA Testing dengan perancangan skenario pengujian komprehensif dan eksekusi otomatis.",
       paragraphs: [
-        "Lulusan S1 Sistem Informasi di **Universitas Siliwangi (IPK 3.75/4.00)** dengan spesialisasi utama dalam **Artificial Intelligence Engineering, Machine Learning, Deep Learning, dan Rekayasa Perangkat Lunak Full-Stack**, didukung penerapan sistem industri nyata serta riset terpublikasi.",
-        "Lead developer **Fleet Monitoring System** di PT Humala Giat Mandiri, mengimplementasikan **Algoritma Haversine** dan **geofencing otomatis radius 500 meter** dengan Laravel 12 & Filament v3 menggunakan metodologi **Rapid Application Development (RAD)**. Menguasai arsitektur **Python, TensorFlow, Scikit-learn, React Native, MLflow, Docker, dan Proxmox VE**.",
-        "Penulis riset ilmiah terpublikasi di **Jurnal JITET Universitas Lampung** (Sistem Rekomendasi Film Berbasis Content-Based Filtering), peserta Samsung Innovation Campus AI cohort, serta peraih nilai evaluasi kinerja luar biasa **97.86/100 dan Surat Rekomendasi Kerja resmi** dari **Brighton Real Estate**.",
+        "Lulusan S1 Sistem Informasi di **Universitas Siliwangi (IPK 3.75/4.00)** dengan spesialisasi utama dalam **Manajemen Data Operasional, Penyusunan Dashboard KPI, dan Software QA Testing**, didukung pengalaman langsung pada proyek armada industri nyata serta riset terpublikasi.",
+        "Lead developer **Fleet Monitoring System** di PT Humala Giat Mandiri, mengimplementasikan **geofencing otomatis Haversine radius 500 meter**, pembersihan data operasional, penyusunan dashboard KPI kinerja armada, dan pembuatan template laporan operasional berbasis Laravel 12 & MySQL. Menjalankan siklus pengujian software lengkap: **UAT, Black-Box Testing, Equivalence Partitioning (EP), Boundary Value Analysis (BVA), dan Playwright E2E automation** dengan scripting PowerShell.",
+        "Dianugerahi nilai evaluasi kinerja luar biasa **97.86/100 dan Surat Rekomendasi Kerja resmi** dari **Brighton Real Estate** atas akurasi manajemen database, penulis riset ilmiah di **Jurnal JITET Sinta 2**, serta tersertifikasi internasional dari Test Automation University, ISC2, AWS, IBM, dan TELP Unsil (Band Score 443).",
       ],
       focus: {
         build: {
-          label: "Machine Learning & Sistem Rekomendasi",
-          detail: "Mengembangkan model prediktif ML, Content-Based Filtering, Cosine Similarity, TF-IDF, serta publikasi ilmiah di Jurnal JITET.",
+          label: "Manajemen Data Operasional & Dashboard KPI",
+          detail: "Pengelolaan dan pembersihan data operasional armada, penyusunan dashboard kinerja (Power BI/Filament), perancangan template laporan operasional, dan pemetaan proses bisnis.",
         },
         analyze: {
-          label: "Fleet Tracking & Geofencing Haversine",
-          detail: "Merancang sistem pemantauan armada logistik real-time dengan geofencing 500m menggunakan Laravel 12, Filament v3, Leaflet Maps, dan RAD.",
+          label: "Pelacakan Armada & Geofencing Haversine",
+          detail: "Merancang sistem pemantauan armada logistik real-time dengan geofencing otomatis radius 500 meter menggunakan Laravel 12, Filament v3, Leaflet Maps, dan RAD.",
         },
         lead: {
-          label: "Deep Learning & Infrastruktur MLOps",
-          detail: "Pelatihan model computer vision (>96% akurasi), analisis sentimen NLP, serta pemantauan siklus penuh MLOps dengan MLflow, Prometheus & Grafana.",
+          label: "Software QA Testing & Audit Keamanan",
+          detail: "Siklus penuh STLC: Black-Box Testing, UAT, Equivalence Partitioning (EP), Boundary Value Analysis (BVA), otomatisasi Playwright E2E, Vulnerability Testing, dan penetration testing.",
         },
       },
       facts: [
         ["Domisili", "Bekasi, Jawa Barat, Indonesia"],
         ["Pendidikan", "S1 Sistem Informasi, Universitas Siliwangi (IPK 3.75 / 4.00)"],
-        ["Spesialisasi", "Machine Learning, Deep Learning, Full-Stack Engineering, Agile/RAD"],
+        ["Spesialisasi", "Manajemen Data, Software QA Testing, Dashboard KPI, Agile/RAD"],
         ["Ketersediaan", "Terbuka untuk posisi Full-Time & Proyek Berdampak Tinggi"],
       ] as const,
     },
@@ -266,6 +276,8 @@ export const translations = {
       copy: "Kumpulan bahasa pemrograman, framework, arsitektur agen AI, dan platform cloud yang saya gunakan dalam merancang dan mengembangkan perangkat lunak berkualitas tinggi.",
       filters: {
         all: "Semua Teknologi",
+        "data-ops": "Manajemen Data & Operasional",
+        "qa-testing": "QA & Software Testing",
         "ai-tools": "Autonomous AI & Multi-CLI",
         languages: "Bahasa Pemrograman",
         frontend: "Frontend",
@@ -278,6 +290,14 @@ export const translations = {
         softskills: "Keahlian Profesional",
       } as Record<string, string>,
       categories: {
+        "data-ops": {
+          title: "Manajemen Data & Analitik Operasional",
+          description: "Pengelolaan data operasional armada, dashboard KPI, pipeline ETL, analitik logistik, dan perancangan template laporan operasional terstruktur.",
+        },
+        "qa-testing": {
+          title: "Rekayasa Pengujian Perangkat Lunak (QA Testing)",
+          description: "Siklus pengujian lengkap (STLC): Black-Box Testing, UAT, Equivalence Partitioning, Boundary Value Analysis, Playwright E2E, audit kerentanan, dan pelaporan bug terstruktur.",
+        },
         "ai-tools": {
           title: "Autonomous AI, Multi-CLI & Sistem Agentic",
           description: "Otomasi alur kerja enterprise, orkestrasi agen multi-CLI, dan kerangka kerja eksekusi agen cerdas otonom.",
@@ -366,7 +386,7 @@ export const translations = {
     credentials: {
       kicker: "SERTIFIKASI",
       title: "Sertifikasi, Evaluasi, dan Kredensial",
-      copy: "Kredensial terverifikasi dari Brighton Real Estate, Samsung, IBM, AWS Educate, ID-Networkers, dan Dicoding Indonesia.",
+      copy: "Kredensial terverifikasi dari Brighton Real Estate, Test Automation University, Samsung, IBM SkillsBuild, AWS Educate, ID-Networkers, Pusat Bahasa Unsil (TELP), dan Dicoding Indonesia.",
       viewBtn: "Lihat Sertifikat",
     },
     contact: {

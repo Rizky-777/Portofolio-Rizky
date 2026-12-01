@@ -1,6 +1,6 @@
 /**
  * Signal Ledger content system — Rizky Maulana Harahap Portfolio Data
- * AI Engineer & Full-Stack Software Developer
+ * Data Management Specialist & QA Testing Engineer
  */
 
 export const assetUrls = {
@@ -38,9 +38,9 @@ export const links = {
 
 export const person = {
   name: "Rizky Maulana Harahap",
-  role: "AI & Machine Learning Developer · Full-Stack Software Engineer",
+  role: "Data Management Specialist · QA Testing Engineer",
   headline:
-    "Information Systems specialist from Universitas Siliwangi (GPA 3.75/4.00) focused on Applied Artificial Intelligence, Machine Learning, Deep Learning, and Full-Stack Software Engineering — combining Agile and RAD methodologies with rigorous algorithmic implementation to solve real-world industry challenges.",
+    "Information Systems Graduate from Universitas Siliwangi (GPA 3.75/4.00) specializing in Operational Data Management, KPI Dashboards, and Software QA Testing — experienced in data cleaning, ETL pipelines, UAT, Black-Box Testing, Equivalence Partitioning, Boundary Value Analysis, Playwright automation, and agile systems engineering.",
   education: "Information Systems Graduate @ Universitas Siliwangi (GPA 3.75/4.00)",
   location: "Bekasi, Jawa Barat, Indonesia",
   email: "riskimaulanu2002@gmail.com",
@@ -48,15 +48,15 @@ export const person = {
   phone: "+62 895-1985-1142",
   availability: "Open to Work",
   about:
-    "Information Systems Graduate from Universitas Siliwangi (GPA 3.75/4.00) with a strong foundation in Artificial Intelligence Engineering, Machine Learning, Deep Learning, and Full-Stack Software Development. Experienced in developing enterprise fleet monitoring with the Haversine Algorithm (PT Humala Giat Mandiri, RAD methodology), machine learning movie recommender systems published in Jurnal JITET, mobile AI diagnostics with React Native (Samsung Innovation Campus), natural language processing sentiment analysis (LinearSVC 93.78%), and full-lifecycle MLOps Credit Scoring system with Dicoding Indonesia. Strong background in Agile & RAD development, software quality assurance, cybersecurity auditing, and property data operations (Brighton Real Estate 97.86/100, Surat Rekomendasi Kerja No: 001/DM/BRBP-04/9/2025).",
+    "Information Systems Graduate from Universitas Siliwangi (GPA 3.75/4.00) with proven expertise in Operational Data Management and Software QA Testing. Built enterprise Fleet Monitoring System (Laravel, MySQL, Leaflet Maps, Haversine Geofencing 500m) for 10+ trucks at PT Humala Giat Mandiri — including operational data cleaning, KPI dashboard creation, operational reporting templates, and complete QA testing cycles (UAT, Black-Box Testing, Equivalence Partitioning, Boundary Value Analysis, Playwright E2E, PowerShell automation). Achieved 97.86/100 performance score (Grade A+) with official Recommendation Letter at Brighton Real Estate for high-accuracy property database management and operational integrity. Published peer-reviewed research in Jurnal JITET Sinta 2. Certified: Test Automation University (100), ISC2 Cybersecurity (100), AWS Generative AI (100), IBM SkillsBuild (100), Dicoding Production MLOps (100), and TELP Band Score 443.",
   shortBio:
-    "Developing high-impact Machine Learning models, Deep Learning architectures, and robust full-stack software systems utilizing Agile and RAD methodologies.",
+    "Specializing in Operational Data Management, KPI Dashboard Engineering, and Software QA Testing with rigorous test case design and automated execution.",
 } as const;
 
 export const focusAreas = [
   {
-    label: "Machine Learning & Recommender Systems",
-    detail: "Developing predictive ML models, Content-Based Filtering, Cosine Similarity, TF-IDF vectorization, and scientific publication in Jurnal JITET.",
+    label: "Operational Data Management & Dashboard KPI",
+    detail: "Managing fleet & logistics operational data — data cleaning, ETL pipelines, KPI dashboard development (Power BI/Filament), report template design, and business process mapping for real-time operational insight.",
     index: "01",
   },
   {
@@ -65,8 +65,8 @@ export const focusAreas = [
     index: "02",
   },
   {
-    label: "Deep Learning & MLOps Infrastructure",
-    detail: "Training computer vision models (>96% accuracy), NLP sentiment analysis (93.78%), and full-lifecycle MLOps tracking with MLflow, Prometheus & Grafana.",
+    label: "Software QA Testing & Security Assessment",
+    detail: "Full STLC execution: Black-Box Testing, UAT, Equivalence Partitioning (EP), Boundary Value Analysis (BVA), Playwright E2E automation, Vulnerability Testing, PowerShell scripting, and bug documentation — plus penetration testing with Burp Suite, Nmap, MobSF, OWASP Top 10.",
     index: "03",
   },
 ] as const;
@@ -240,6 +240,21 @@ export const techStackCategories: readonly TechCategory[] = [
       "Requirements Engineering",
       "Analisis & Desain UI/UX",
       "Git & GitHub Version Control",
+      "Playwright (Automated E2E Testing)",
+      "Black-Box Testing",
+      "Equivalence Partitioning (EP)",
+      "Boundary Value Analysis (BVA)",
+      "PowerShell Scripting",
+      "Functional Testing",
+      "Performance Testing",
+      "Vulnerability Testing",
+      "User Acceptance Testing (UAT)",
+      "Regression Testing",
+      "Load Testing & Stress Testing",
+      "Test Case Design & Execution",
+      "Bug Identification & Documentation",
+      "Dashboard QA Reporting",
+      "Automated API Testing",
     ],
   },
   {
@@ -250,7 +265,7 @@ export const techStackCategories: readonly TechCategory[] = [
     description: "Core professional strengths in problem solving, analytical thinking, and team collaboration.",
     skills: [
       "Analytical Thinking",
-      "Problem Solving",
+      "Problem Solving & Complex Troubleshooting",
       "Critical Thinking",
       "Attention to Detail",
       "Time Management",
@@ -258,7 +273,77 @@ export const techStackCategories: readonly TechCategory[] = [
       "Leadership",
       "Effective Communication",
       "Technical Documentation",
-      "Adaptability",
+      "Adaptability & Growth Mindset",
+      "Strategic Planning",
+      "End-to-End Project Execution",
+      "Business Process Automation",
+      "Data Storytelling",
+      "Product & User-Centric Focus",
+      "Team & Cross-Functional Collaboration",
+    ],
+  },
+  {
+    id: "data-ops",
+    filterKey: "data-ops",
+    title: "Data Management & Operational Analytics",
+    code: "11",
+    description: "Operational data management, KPI dashboards, ETL pipelines, fleet analytics, and business process mapping for logistics and enterprise systems.",
+    skills: [
+      "Power BI",
+      "Data Cleaning & Data Quality Management",
+      "Operational Data Management",
+      "KPI Monitoring & Operational Reporting",
+      "ETL (Extract Transform Load)",
+      "Data Pipelines",
+      "Fleet & Logistics Data Analysis",
+      "Dashboard Development (Power BI / Metabase / Filament)",
+      "Report Template Design (Excel / Google Sheets)",
+      "Business Process Mapping",
+      "Data Governance & Procedure Writing",
+      "Application Needs Assessment",
+      "System User Training & Assistance",
+      "Data Integration & ETL",
+      "Data Analysis",
+      "Data Visualization",
+      "Data Storytelling & Presentation",
+      "Microsoft Excel",
+      "Google Sheets (Advanced Formulas & App Script)",
+      "Google Apps Script",
+      "Google Analytics API",
+      "Odoo",
+      "Matplotlib",
+      "Seaborn",
+    ],
+  },
+  {
+    id: "qa-testing",
+    filterKey: "qa-testing",
+    title: "Software Testing & QA Engineering",
+    code: "12",
+    description: "Full STLC cycle: automated and manual testing, security testing, mobile QA, and structured bug reporting for enterprise and web systems.",
+    skills: [
+      "Playwright (End-to-End Automated Testing)",
+      "Black-Box Testing",
+      "Functional Testing",
+      "Performance Testing",
+      "Vulnerability Testing / Security Testing",
+      "User Acceptance Testing (UAT)",
+      "Equivalence Partitioning (EP)",
+      "Boundary Value Analysis (BVA)",
+      "Test Case Design & Execution",
+      "Test Scenario Analysis",
+      "Bug Identification & Documentation",
+      "Regression Testing",
+      "Load Testing & Stress Testing",
+      "MobSF (Mobile Security Framework)",
+      "SQLmap",
+      "Automated API Testing",
+      "Dashboard QA Reporting",
+      "PowerShell Scripting",
+      "Rest Assured",
+      "Postman",
+      "OWASP Top 10",
+      "Software Testing (QA)",
     ],
   },
 ] as const;
@@ -285,14 +370,16 @@ export const featuredProjects: readonly Project[] = [
     title: "Fleet Monitoring System & Geofencing Real-Time — PT Humala Giat Mandiri (Skripsi S1)",
     date: "Mei 2026 – Nov 2026",
     shortDescription:
-      "Integrated fleet tracking platform built with Laravel 12, Filament v3, and the Haversine Algorithm featuring automated 500m geofencing, cutting driver reporting delays from 65% to 0%.",
+      "Integrated fleet tracking platform built with Laravel 12, Filament v3, and the Haversine Algorithm — automating 500m geofencing, operational data management, KPI dashboard, and report templates, cutting driver reporting delays from 65% to 0%.",
     description:
-      "**Architected and developed an enterprise web-based Fleet Monitoring System** for PT Humala Giat Mandiri to track 10–15 daily industrial distribution trucks in real time.\n\nImplemented the **Haversine Algorithm** to calculate precise spherical distances between mobile GPS coordinates and client delivery destinations, automating **500-meter radius geofencing** and completely eliminating manual status calls (reducing reporting delays from 65% down to 0%).\n\nBuilt with **Laravel 12, Filament v3, and MySQL** using **Rapid Application Development (RAD)**, integrated with **HTML5 Geolocation API, Leaflet Maps**, and automated digital delivery document archival.",
+      "**Architected and developed an enterprise web-based Fleet Monitoring System** for PT Humala Giat Mandiri to track 10–15 daily industrial distribution trucks in real time.\n\nImplemented the **Haversine Algorithm** to calculate precise spherical distances between mobile GPS coordinates and client delivery destinations, automating **500-meter radius geofencing** and completely eliminating manual status calls (reducing reporting delays from 65% down to 0%).\n\nBuilt with **Laravel 12, Filament v3, and MySQL** using **Rapid Application Development (RAD)**, integrated with **HTML5 Geolocation API, Leaflet Maps**, automated digital delivery document archival, **operational data cleaning & KPI dashboard**, and structured report templates. Full QA cycle executed: UAT, Black-Box Testing, Equivalence Partitioning (EP), and Boundary Value Analysis (BVA).",
     highlights: [
       "Engineered automated **Haversine Geofencing (500m radius)** reducing delivery reporting delays from 65% to 0%.",
       "Built real-time route tracing with **Leaflet Maps and HTML5 Geolocation API**.",
       "Delivered full-stack administrative portal using **Laravel 12 and Filament v3**.",
       "Applied **Rapid Application Development (RAD)** methodology for iterative stakeholder validation.",
+      "Executed full QA cycle: **UAT, Black-Box Testing, EP, BVA** with structured bug documentation.",
+      "Developed **KPI dashboard and operational report templates** for fleet & logistics data management.",
     ],
     result:
       "Successfully deployed across 50 industrial distribution truck units at PT Humala Giat Mandiri with 100% automated arrival detection.",
@@ -821,6 +908,16 @@ export const awards = [
 ] as const;
 
 export const certifications = [
+  {
+    name: "Test of English Language Proficiency (TELP) — Band Score 443",
+    issuer: "Siliwangi University Language Centre",
+    date: "Apr 2026",
+    tag: "English Proficiency",
+    description:
+      "Official TELP certificate (No: 043868SULCUN58766RIZ) with Overall Band Score 443 — Listening 45, Structure & Written Expression 42, Reading Comprehension 46. Valid until April 2028.",
+    credential: "/certificates/cert-telp-unsil.webp",
+    verifyUrl: "https://drive.google.com/file/d/1ICN0AaUilBWeMsoFt11gcOvU4pB83UQm/view?usp=sharing",
+  },
   {
     name: "Cyber Security Penetration Testing Bootcamp",
     issuer: "ID-Networkers (PT Integrasi Data Nusantara)",
