@@ -676,6 +676,7 @@ export const otherProjects: readonly Project[] = [
     categoryId: "Komputasi Awan & Web SaaS",
     art: "/documentation/evidence-supermarket-saas.png",
     links: {
+      demo: "https://supermarket-rizkym.wasmer.app",
       source: "https://github.com/Rizky-777/Supermarket-MultiTenant-SaaS",
     },
   },
