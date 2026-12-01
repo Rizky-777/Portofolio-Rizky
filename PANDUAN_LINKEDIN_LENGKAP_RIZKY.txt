@@ -1,0 +1,288 @@
+================================================================================
+PANDUAN LENGKAP PENGISIAN PROFIL LINKEDIN
+DATA RESMI & KREDENSIAL: RIZKY MAULANA HARAHAP
+================================================================================
+LinkedIn URL       : https://www.linkedin.com/in/rizky-maulana-harahap-6198342a0/
+Website Portofolio : https://portofolio-rizky-psi.vercel.app
+Doc Portofolio PDF : https://drive.google.com/file/d/1d7dhzhnszV7WIDE0yJ5RfH3MIADFNYie/view?usp=sharing
+GitHub             : https://github.com/Rizky-777
+Credly             : https://www.credly.com/users/rizky-maulana-harahap
+Email              : riskimaulanu2002@gmail.com
+WhatsApp           : +62 895-1985-1142
+
+================================================================================
+BAGIAN 1: EDIT INTRO (PROFIL UTAMA)
+================================================================================
+Nama depan         : Rizky
+Nama belakang      : Maulana Harahap
+Moto Profesional (Headline):
+Data Management Specialist & QA Testing Engineer | Information Systems (GPA 3.75) | SQL, Power BI, Playwright, Black-Box, UAT | Ex-Brighton Real Estate
+
+Negara/Wilayah     : Indonesia
+Kota               : Bekasi, Jawa Barat
+Pendidikan         : Universitas Siliwangi
+Industri           : Layanan TI dan Konsultasi TI
+Informasi Kontak:
+- Situs Web        : https://portofolio-rizky-psi.vercel.app
+- Email            : riskimaulanu2002@gmail.com
+- Telepon          : +62 895-1985-1142
+
+================================================================================
+BAGIAN 2: TENTANG / ABOUT (MAKS 2.600 KARAKTER — TINGGAL COPY-PASTE)
+================================================================================
+Sarjana Sistem Informasi Universitas Siliwangi (IPK 3.75/4.00) dengan kompetensi lintas bidang pada Manajemen Data Operasional, Software Testing & Quality Assurance (QA), serta pengembangan sistem informasi berbasis web.
+
+Berpengalaman merancang dan membangun Fleet Monitoring System berbasis web (Laravel 12, Filament v3, MySQL, Leaflet Maps, Algoritma Haversine Geofencing 500m) untuk memantau 10+ armada truk distribusi harian di PT Humala Giat Mandiri (Evaluasi 98.5/100). Mencakup pembersihan data operasional, penyusunan dashboard kinerja KPI, pembuatan template laporan otomatis, serta pelaksanaan siklus pengujian penuh (UAT, Black-Box Testing, Equivalence Partitioning, Boundary Value Analysis, Playwright E2E) dengan dokumentasi bug terstruktur menggunakan PowerShell (PS1).
+
+Meraih nilai evaluasi kinerja 97.86/100 (Predikat A+) beserta Surat Rekomendasi Kerja Resmi dari PT Brighton Real Estate Indonesia atas akurasi tinggi dalam manajemen database properti. Mempublikasikan riset ilmiah di Jurnal JITET Sinta 5 Universitas Lampung.
+
+Tersertifikasi: Test Automation University (100), ISC2 Cybersecurity (100), AWS Educate Generative AI (100), IBM SkillsBuild (100), Dicoding Production MLOps (100), Orbit Future Academy, serta TELP Bahasa Inggris (Band Score 443). Lulus Samsung Innovation Campus Batch 7 (97/100) dan PIJAK AI Engineer IBM × Dicoding (Capstone 96/100, 900+ jam).
+
+Keahlian Utama:
+• Data & Analitik: SQL, MySQL, PostgreSQL, Power BI, Microsoft Excel, Google Sheets & Apps Script, ETL, Data Cleaning, Data Validation, Operational Data Management, KPI Monitoring & Reporting, Fleet & Logistics Data Analysis, Dashboard Development, Report Template Design, Business Process Mapping, Data Governance, Odoo, Python (Pandas, NumPy, Matplotlib, Seaborn).
+• Software Testing & QA: Playwright (E2E), Black-Box Testing, Functional Testing, Performance Testing, User Acceptance Testing (UAT), Equivalence Partitioning (EP), Boundary Value Analysis (BVA), Regression Testing, Load Testing, Automated API Testing (Postman, Rest Assured), Bug Documentation, PowerShell (PS1), STLC/SDLC.
+• Web, AI & Keamanan Siber: Laravel 12, Filament v3, PHP, JavaScript, TypeScript, React.js, Next.js, React Native, Encore.ts, Docker, Git/GitHub, Linux, AWS, MLOps (MLflow, Prometheus, Grafana, GitHub Actions), NLP, Machine Learning, Penetration Testing (OWASP Top 10, Burp Suite, SQLmap, Nmap, Wireshark, MobSF), n8n, Agile/RAD.
+
+Portofolio Online: https://portofolio-rizky-psi.vercel.app
+WhatsApp: https://wa.me/6289519851142
+Email: riskimaulanu2002@gmail.com
+
+[5 Keahlian Terbaik di bawah About]:
+1. Data Management
+2. Quality Assurance
+3. Playwright
+4. Power BI
+5. SQL
+
+================================================================================
+BAGIAN 3: PENGALAMAN / EXPERIENCE (URUTAN TERBARU KE TERLAMA)
+================================================================================
+
+--------------------------------------------------------------------------------
+PENGALAMAN 1:
+--------------------------------------------------------------------------------
+Posisi pekerjaan   : Lead System Developer, Data Operations & QA Tester
+Organisasi         : PT Humala Giat Mandiri
+Lokasi             : Bekasi, Jawa Barat, Indonesia
+Jenis lokasi       : Gabungan (Hybrid)
+Jenis pekerjaan    : Kontrak
+Tanggal            : Mei 2026 – November 2026
+Deskripsi          :
+• Memimpin perancangan dan pengembangan Fleet Monitoring System berbasis web secara end-to-end menggunakan Laravel 12, Filament v3, dan MySQL untuk memantau 10–15 armada truk distribusi industri secara real-time (Evaluasi: 98.5/100).
+• Mengimplementasikan geofencing otomatis radius 500 meter berbasis Algoritma Haversine, memangkas keterlambatan pelaporan supir dari 65% menjadi 0% tanpa intervensi manual.
+• Mengelola pembersihan data operasional armada, penyusunan dashboard kinerja KPI, dan pembuatan template laporan operasional otomatis berformat PDF & spreadsheet.
+• Melaksanakan siklus pengujian QA lengkap menggunakan metodologi RAD: User Acceptance Testing (UAT), Black-Box Testing, Equivalence Partitioning (EP), Boundary Value Analysis (BVA), dan Playwright E2E dengan dokumentasi bug terstruktur.
+
+Keahlian           : Laravel, MySQL, Data Management, Quality Assurance, Black-Box Testing, UAT, Playwright, Power BI
+Media              : https://skripsi-rizkym.wasmer.app/hgm-masuk/login
+
+--------------------------------------------------------------------------------
+PENGALAMAN 2:
+--------------------------------------------------------------------------------
+Posisi pekerjaan   : AI Engineering Cohort & Lead MLOps Engineer
+Organisasi         : Pijak × IBM SkillsBuild
+Lokasi             : Jakarta Selatan, Indonesia
+Jenis lokasi       : Jarak jauh (Remote)
+Jenis pekerjaan    : Magang / Pelatihan Industri
+Tanggal            : Februari 2026 – Juli 2026
+Deskripsi          :
+• Menyelesaikan 900+ jam pelatihan terstruktur bidang Machine Learning, Deep Learning, Computer Vision, Natural Language Processing (NLP), dan MLOps skala enterprise (Capstone Score: 96/100).
+• Melatih model klasifikasi citra (>96% akurasi) serta modul analisis sentimen NLP multibahasa (LinearSVC & TF-IDF) dengan akurasi 93.78%.
+• Membangun arsitektur MLOps siklus penuh menggunakan MLflow Autolog, CI/CD GitHub Actions, serta pemantauan metrik real-time via Prometheus & Grafana.
+
+Keahlian           : Python, Machine Learning, Deep Learning, NLP, MLOps, MLflow, Prometheus, Grafana, GitHub Actions
+
+--------------------------------------------------------------------------------
+PENGALAMAN 3:
+--------------------------------------------------------------------------------
+Posisi pekerjaan   : Cyber Security & Penetration Testing Specialist
+Organisasi         : ID-Networkers (PT Integrasi Data Nusantara)
+Lokasi             : Jakarta, Indonesia
+Jenis lokasi       : Jarak jauh (Remote)
+Jenis pekerjaan    : Pelatihan / Proyek
+Tanggal            : Januari 2026 – Februari 2026
+Deskripsi          :
+• Melakukan pengujian keamanan aplikasi web secara menyeluruh mencakup kerentanan OWASP Top 10 (SQL Injection, XSS, CSRF, IDOR).
+• Melaksanakan uji penetrasi aplikasi mobile serta dekompilasi APK Android menggunakan JADX, MobSF, dan Apktool.
+• Menjalankan analisis protokol jaringan dan inspeksi paket data menggunakan Wireshark, Nmap, SQLmap, dan Burp Suite serta menyusun laporan remediasi CVSS.
+
+Keahlian           : Penetration Testing, OWASP Top 10, Burp Suite, SQLmap, MobSF, Nmap, Wireshark, Kali Linux
+
+--------------------------------------------------------------------------------
+PENGALAMAN 4:
+--------------------------------------------------------------------------------
+Posisi pekerjaan   : Cohort Participant & Mobile Software Developer
+Organisasi         : Samsung Electronics Indonesia (Samsung Innovation Campus Batch 7)
+Lokasi             : Indonesia
+Jenis lokasi       : Jarak jauh (Remote)
+Jenis pekerjaan    : Pelatihan Industri
+Tanggal            : Agustus 2025 – Januari 2026
+Deskripsi          :
+• Menuntaskan 300+ jam pelatihan intensif rekayasa perangkat lunak, algoritma, kecerdasan buatan (AI), dan perancangan produk mobile terapan (Nilai Akhir: 97.00/100).
+• Merancang aplikasi mobile PlantCare menggunakan React Native (TypeScript) terintegrasi dengan Google Gemini AI API.
+• Membangun arsitektur backend microservices berperforma tinggi menggunakan Encore.ts dan PostgreSQL untuk telemetri real-time.
+
+Keahlian           : Python, React Native, TypeScript, Encore.ts, PostgreSQL, Google Gemini AI API
+
+--------------------------------------------------------------------------------
+PENGALAMAN 5:
+--------------------------------------------------------------------------------
+Posisi pekerjaan   : Intern Data Manager & Digital Operations
+Organisasi         : Brighton Real Estate (Brighton Paradise Unit PD 04)
+Lokasi             : Denpasar, Bali, Indonesia
+Jenis lokasi       : Jarak jauh (Remote)
+Jenis pekerjaan    : Magang
+Tanggal            : Juni 2025 – September 2025
+Deskripsi          :
+• Meraih Nilai Evaluasi Kinerja 97.86 / 100 (Predikat Sangat Memuaskan / A+) dengan skor sempurna 100 pada Penguasaan Materi Pekerjaan, Inisiatif Kerja, serta Kerjasama Tim & Komunikasi.
+• Menerima Surat Rekomendasi Kerja Resmi (No: 001/DM/BRBP-04/9/2025) yang ditandatangani oleh Business Manager Copernicus Ivanojulio, ST, C.CT.
+• Mengelola pembersihan, validasi, dan konversi database properti ke Brighton Apps secara konsisten melampaui target harian.
+
+Keahlian           : Data Management, Data Cleaning, Database Integrity, Microsoft Excel, Operational Reporting
+Media              : https://drive.google.com/file/d/1MxibRl5NqOGUtlBOk7PK_lxEAmTDRd_A/view?usp=sharing
+
+--------------------------------------------------------------------------------
+PENGALAMAN 6:
+--------------------------------------------------------------------------------
+Posisi pekerjaan   : Intern Desain Grafis & Digital Marketing
+Organisasi         : PT Gudha Pranahara
+Lokasi             : Kota Bandung, Jawa Barat, Indonesia
+Jenis lokasi       : Gabungan (Hybrid)
+Jenis pekerjaan    : Magang
+Tanggal            : Mei 2025 – Juli 2025
+Deskripsi          :
+• Merancang materi visual promosi digital, grafis kampanye pemasaran, dan infografis presentasi klien sesuai panduan merek.
+• Mengelola tata letak konten visual media sosial guna menjaga konsistensi identitas visual di seluruh kanal distribusi.
+
+--------------------------------------------------------------------------------
+PENGALAMAN 7:
+--------------------------------------------------------------------------------
+Posisi pekerjaan   : Asisten Praktikum Laboratorium & Peneliti
+Organisasi         : Universitas Siliwangi
+Lokasi             : Tasikmalaya, Jawa Barat, Indonesia
+Jenis lokasi       : Di lokasi (On-site)
+Jenis pekerjaan    : Paruh waktu
+Tanggal            : 2023 – 2025
+Deskripsi          :
+• Mendampingi praktikum Pemrograman Web, Sistem Basis Data, dan Pemrograman Berorientasi Objek untuk 100+ mahasiswa.
+• Membimbing tim proyek mahasiswa dalam membangun aplikasi web dan menerapkan normalisasi basis data SQL.
+• Mempublikasikan riset terapan machine learning pada Jurnal Ilmiah Teknologi Informasi Terapan (JITET) Terakreditasi Sinta 5.
+
+--------------------------------------------------------------------------------
+PENGALAMAN 8:
+--------------------------------------------------------------------------------
+Posisi pekerjaan   : Intern Technical Support & Industrial Maintenance
+Organisasi         : PT Epson Indonesia
+Lokasi             : Cikarang, Bekasi, Jawa Barat, Indonesia
+Jenis lokasi       : Di lokasi (On-site)
+Jenis pekerjaan    : Magang
+Tanggal            : Januari 2020 – Maret 2020
+Deskripsi          :
+• Melakukan pemeliharaan preventif rutin dan troubleshooting teknis pada mesin pendingin industri presisi serta unit HVAC.
+• Menyusun log servis pemeliharaan berkala sesuai standar operasional manufaktur industri.
+
+--------------------------------------------------------------------------------
+PENGALAMAN 9:
+--------------------------------------------------------------------------------
+Posisi pekerjaan   : Intern Electrical Infrastructure Technician
+Organisasi         : PT PLN (Persero)
+Lokasi             : Bekasi, Jawa Barat, Indonesia
+Jenis lokasi       : Di lokasi (On-site)
+Jenis pekerjaan    : Magang
+Tanggal            : Agustus 2019 – Oktober 2019
+Deskripsi          :
+• Berpartisipasi dalam instalasi, inspeksi keselamatan, dan pemeliharaan preventif sistem distribusi listrik tegangan rendah dengan mematuhi standar K3 ketenagalistrikan.
+
+================================================================================
+BAGIAN 4: PENDIDIKAN / EDUCATION
+================================================================================
+1. Universitas Siliwangi
+   Gelar           : Sarjana Sistem Informasi (S.Kom)
+   Tanggal         : Agustus 2022 – 2026
+   Nilai           : IPK 3.75 / 4.00
+   Aktivitas       : Asisten Praktikum Lab Web & Basis Data, Peneliti Jurnal JITET (Sinta 5)
+
+2. SMK Karya Guna Bhakti 1 Bekasi
+   Gelar           : Teknik Elektronika Industri
+   Tanggal         : Agustus 2019 – Juni 2021
+   Nilai           : 83.21 / 100
+
+================================================================================
+BAGIAN 5: LISENSI & SERTIFIKASI (LICENSES & CERTIFICATIONS — TANPA BNSP)
+================================================================================
+1. Test of English Language Proficiency (TELP) — Band Score 443
+   Penerbit        : Siliwangi University Language Centre
+   Terbit          : April 2026 | Kedaluwarsa: April 2028
+   ID Kredensial   : 043868SULCUN58766RIZ
+   URL Kredensial  : https://drive.google.com/file/d/1ICN0AaUilBWeMsoFt11gcOvU4pB83UQm/view?usp=sharing
+
+2. Test Automation & Quality Engineering Specialization (Score 100)
+   Penerbit        : Test Automation University / Applitools
+   Terbit          : Juni 2024
+   ID Kredensial   : 343b439d
+   URL Kredensial  : https://testautomationu.applitools.com/certificate/?id=343b439d
+
+3. Program PIJAK AI Engineer — Lulus Penuh (Capstone 96/100)
+   Penerbit        : Pijar × IBM SkillsBuild × Dicoding Indonesia
+   Terbit          : Juli 2026
+   ID Kredensial   : PIJAK/GRAD/XXVI-07/APC313D6Y0022
+   URL Kredensial  : https://drive.google.com/file/d/1-Xo_686e8yIMQ3uIX2_c_sqO7DOLp82m/view?usp=sharing
+
+4. Membangun Sistem Machine Learning — Production MLOps (Score 100)
+   Penerbit        : Dicoding Indonesia
+   Terbit          : Juni 2026 | Kedaluwarsa: Juni 2029
+   ID Kredensial   : MEPJOGLKLZ3V
+   URL Kredensial  : https://www.dicoding.com/certificates/MEPJOGLKLZ3V
+
+5. Cyber Security Penetration Testing Bootcamp
+   Penerbit        : ID-Networkers (PT Integrasi Data Nusantara)
+   Terbit          : Februari 2026
+   URL Kredensial  : https://drive.google.com/file/d/1F_C8pvpTqmpOJ2jit3DYZZvqKaup8dqa/view?usp=sharing
+
+6. Samsung Innovation Campus Batch 7 — Code Kickstart: Python & AI (Score 97.00)
+   Penerbit        : Samsung Electronics Indonesia
+   Terbit          : Oktober 2025
+   ID Kredensial   : 1454/SEIN-CC-SIC7/CP/Mahasiswa/2025-2026
+   URL Kredensial  : https://drive.google.com/file/d/1Pujt1tn8vDDk3oxP3yrgFo_AzgrYdXdZ/view?usp=sharing
+
+7. IBM SkillsBuild: Career Management Essentials (Score 100)
+   Penerbit        : IBM
+   Terbit          : Juli 2025
+   URL Kredensial  : https://www.credly.com/badges/d1703236-4bb4-4ade-9f00-65956fc1c3d6/public_url
+
+8. Orbit Future Academy — Digital Transformation & Climate Tech
+   Penerbit        : Orbit Future Academy (Dr.-Ing. Ilham Habibie)
+   Terbit          : Juli 2025
+   URL Kredensial  : https://drive.google.com/drive/folders/1TSaxu1arYS3Zr8dsd3w5zraQgRY_2DNQ?usp=sharing
+
+9. ISC2 Candidate — Certified in Cybersecurity (Score 100)
+   Penerbit        : ISC2
+   Terbit          : November 2024 | Kedaluwarsa: November 2027
+   URL Kredensial  : https://www.credly.com/badges/0b78d3b8-c59f-4937-bb5a-4f78b65aa8c6/public_url
+
+10. AWS Educate — Introduction to Generative AI (Score 100)
+    Penerbit       : Amazon Web Services (AWS)
+    Terbit         : Oktober 2024
+    URL Kredensial : https://www.credly.com/badges/89003619-0b25-47eb-a42b-42fe05123f8a/public_url
+
+================================================================================
+BAGIAN 6: PUBLIKASI / PUBLICATIONS
+================================================================================
+Judul              : Rancang Bangun Sistem Rekomendasi Film Berbasis Konten Menggunakan Algoritma Cosine Similarity dan TF-IDF
+Penerbit           : Jurnal Ilmiah Teknologi Informasi Terapan (JITET) — Universitas Lampung (Sinta 5)
+Tanggal Terbit     : April 2025
+URL Publikasi      : https://journal.eng.unila.ac.id/index.php/jitet/article/view/6577
+Deskripsi          : Penelitian dan implementasi sistem rekomendasi film berbasis Content-Based Filtering menggunakan vektorisasi TF-IDF dan Cosine Similarity pada aplikasi web Python Flask.
+
+================================================================================
+BAGIAN 7: KEAHLIAN / SKILLS LENGKAP (TAMBAHKAN DI PROFIL LINKEDIN)
+================================================================================
+[Data & Analitik]
+Data Management, Operational Data Management, Data Cleaning, Data Validation, Power BI, Microsoft Excel, SQL, MySQL, PostgreSQL, ETL, Data Pipelines, KPI Monitoring, Operational Reporting, Dashboard Development, Business Process Mapping, Data Governance, Odoo, Google Sheets, Google Apps Script, Google Analytics API, Data Visualization, Data Storytelling, Python, Pandas, NumPy, Matplotlib, Seaborn
+
+[Software Testing & QA]
+Quality Assurance (QA), Software Testing, Playwright, Black-Box Testing, Functional Testing, Performance Testing, User Acceptance Testing (UAT), Equivalence Partitioning (EP), Boundary Value Analysis (BVA), Test Case Design, Test Scenario Analysis, Bug Tracking & Documentation, Regression Testing, Load Testing, Automated API Testing, Postman, Rest Assured, PowerShell Scripting (PS1), STLC, SDLC
+
+[Web, AI, MLOps & Security]
+Laravel, PHP, JavaScript, TypeScript, React.js, Next.js, React Native, Encore.ts, Docker, Git, GitHub, Linux, AWS, MLOps, MLflow, Prometheus, Grafana, GitHub Actions, Machine Learning, Deep Learning, Natural Language Processing (NLP), Computer Vision, Penetration Testing, OWASP Top 10, Burp Suite, SQLmap, Nmap, Wireshark, MobSF, n8n, Agile Methodology, Rapid Application Development (RAD)
+================================================================================

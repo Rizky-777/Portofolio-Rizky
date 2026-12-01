@@ -491,7 +491,7 @@ export const featuredProjects: readonly Project[] = [
     art: "/documentation/evidence-nlp-komentar.png",
     featured: true,
     links: {
-      demo: "https://drive.google.com/file/d/1H0fu_vYHM5zdO3-SLN5Br1QV6LroqTad/view?usp=sharing",
+      demo: "https://drive.google.com/file/d/1EzhtCif_9c9gPz52hkzDy69sVKJ0uqqW/view?usp=sharing",
       source: "https://github.com/Rizky-777/NLP-Sentiment-Analysis-IBM-Pijak",
     },
   },
