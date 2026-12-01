@@ -1676,21 +1676,8 @@ export default function Home() {
                           onClick={(e) => e.stopPropagation()}
                         >
                           {project.links?.demo || project.links?.source ? (
-                            <div className="flex items-center gap-2">
-                              {project.links?.journal ? (
-                            <a
-                              href={project.links.journal}
-                              target="_blank"
-                              rel="noreferrer"
-                              className="inline-flex items-center gap-1 rounded border border-emerald-300 dark:border-emerald-700 bg-emerald-50/70 dark:bg-emerald-950/40 px-2 py-1 text-[0.65rem] font-semibold text-emerald-900 dark:text-emerald-200 shadow-2xs transition hover:border-emerald-700"
-                            >
-                              <FileText className="h-3 w-3 shrink-0 text-emerald-600" />
-                              <span>Jurnal JITET</span>
-                              <ArrowUpRight className="h-2.5 w-2.5 shrink-0 text-emerald-500" />
-                            </a>
-                          ) : null}
-
-                          {project.links?.demo ? (
+                            <div className="flex flex-wrap items-center gap-2">
+                              {project.links?.demo ? (
                                 <a
                                   href={project.links.demo}
                                   target="_blank"
