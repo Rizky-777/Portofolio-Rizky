@@ -714,6 +714,124 @@ export const featuredProjects: readonly Project[] = [
       caseStudy: "https://github.com/Rizky-777/HGM-Fleet-QA-Suite/blob/main/03-security-owasp-qa/SECURITY_AUDIT_REPORT.md",
     },
   },
+  {
+    title: "Web E2E, Accessibility & Performance QA Suite — ZiuLabs Digital Catalog",
+    titleId: "Suite QA E2E Web, Aksesibilitas & Performa — ZiuLabs Digital Catalog",
+    date: "Dec 2026",
+    dateId: "Des 2026",
+    shortDescription:
+      "Playwright E2E (10/10 passed), 26-SKU catalog & Cmd+K search verification, WCAG 2.1 axe-core audit, Chromium CDP Core Web Vitals, IEEE 829 reports (.md/.docx/.txt), and Live HTML Report.",
+    shortDescriptionId:
+      "Suite QA Playwright E2E (10/10 lulus), verifikasi 26 SKU katalog & pencarian Cmd+K, audit WCAG 2.1 axe-core, Chromium CDP Core Web Vitals, laporan IEEE 829 (.md/.docx/.txt), dan Live HTML Report.",
+    description:
+      "**Engineered a full-stack Web E2E, Accessibility, and Core Web Vitals QA Suite** targeting the live ZiuLabs Digital Catalog (`https://ziulabs.biz.id/catalog/`).\n\nExecuted **10 automated Playwright tests** across Desktop (`1440×900`) and Mobile (`390×844`) verifying all **26 SKUs** (1 in-stock + 25 sold-out WhatsApp CTAs), 6 category filters, `#catalog-search` & `Cmd+K` palette, unauthenticated add-to-cart auth-gate redirect, checkout modal CSRF/validation, and Clerk Google OAuth initiation (post-login gated by External Google OAuth Gate). Measured **Chromium CDP Core Web Vitals** (TTFB `244ms`, FCP/LCP `664ms`, CLS `0.0017`, 0px mobile overflow) and documented **6 genuine defects** (CSP blocking Clerk JS, HTTP login downgrade, 4 WCAG 2.1 violations, duplicate SKU `CR-ADB-12M`) in IEEE 829 `.md`, `.docx`, and `.txt` reports.",
+    descriptionId:
+      "**Merancang Suite QA Web E2E, Aksesibilitas, dan Core Web Vitals** pada ZiuLabs Digital Catalog (`https://ziulabs.biz.id/catalog/`).\n\nMenjalankan **10 pengujian otomatis Playwright** pada Desktop (`1440×900`) & Mobile (`390×844`) yang memverifikasi **26 SKU** (1 tersedia + 25 CTA WhatsApp stok habis), 6 filter kategori, pencarian `#catalog-search` & palette `Cmd+K`, pengalihan auth-gate keranjang, validasi & token CSRF modal checkout, serta inisiasi Clerk Google OAuth. Mengukur **Core Web Vitals Chromium CDP** (TTFB `244ms`, FCP/LCP `664ms`, CLS `0.0017`, 0px overflow mobile) dan mendokumentasikan **6 temuan bug nyata** pada laporan IEEE 829 `.md`, `.docx`, dan `.txt`.",
+    highlights: [
+      "**10/10 Playwright E2E tests passed** across 26 SKUs, 6 category tabs, `Cmd+K` search, checkout modal, and WhatsApp CTAs.",
+      "Measured **Chromium CDP Core Web Vitals** (TTFB `244ms`, FCP/LCP `664ms`, CLS `0.0017`, 0px overflow at `390px` & `1440px`).",
+      "Uncovered **6 genuine defects** including CSP blocking `clerk.ziulabs.biz.id`, HTTP login redirect downgrade, 4 WCAG 2.1 rules (`71` contrast nodes), and duplicate SKU `CR-ADB-12M`.",
+      "Delivered **IEEE 829 reports** (`TEST_SUMMARY_REPORT`, `TEST_CASES`, `BUG_REPORT`) in `.md`, `.docx`, and `.txt` plus Live HTML Report.",
+    ],
+    highlightsId: [
+      "**10/10 pengujian Playwright E2E lulus** mencakup 26 SKU, 6 tab kategori, pencarian `Cmd+K`, modal checkout, dan CTA WhatsApp.",
+      "Mengukur **Core Web Vitals Chromium CDP** (TTFB `244ms`, FCP/LCP `664ms`, CLS `0.0017`, 0px overflow di `390px` & `1440px`).",
+      "Menemukan **6 cacat nyata** termasuk pemblokiran CSP terhadap `clerk.ziulabs.biz.id`, penurunan protokol ke HTTP saat login, 4 pelanggaran WCAG 2.1 (`71` node kontras), dan duplikasi SKU `CR-ADB-12M`.",
+      "Menghasilkan **laporan standar IEEE 829** dalam format `.md`, `.docx`, dan `.txt` beserta Live HTML Report interaktif.",
+    ],
+    result:
+      "100% automated E2E suite pass rate (10/10) with 6 actionable UI/A11y/CSP/data defects documented and live Playwright HTML report deployed.",
+    resultId:
+      "Tingkat kelulusan suite E2E 100% (10/10) dengan 6 temuan cacat UI/A11y/CSP/data terdokumentasi dan Live HTML Report aktif.",
+    technologies: ["Playwright", "Chromium CDP", "axe-core", "IEEE 829", "TypeScript", "WCAG 2.1", "Matplotlib"],
+    category: "QA Engineering & E2E Automation",
+    categoryId: "QA Engineering & Otomasi E2E",
+    art: "/documentation/evidence-ziulabs-e2e-qa.jpg",
+    featured: true,
+    links: {
+      demo: "/qa-report-ziulabs/index.html",
+      source: "https://github.com/Rizky-777/ZiuLabs-Catalog-QA-Suite/tree/main/01-e2e-ui-qa",
+      caseStudy: "https://github.com/Rizky-777/ZiuLabs-Catalog-QA-Suite/blob/main/01-e2e-ui-qa/TEST_SUMMARY_REPORT.md",
+    },
+  },
+  {
+    title: "Automated API & Load Testing Suite — ZiuLabs Digital Catalog",
+    titleId: "Suite Pengujian API Otomatis & Load Testing — ZiuLabs Digital Catalog",
+    date: "Dec 2026",
+    dateId: "Des 2026",
+    shortDescription:
+      "Playwright APIRequestContext (6/6), Postman/Newman CLI (9/9 assertions), PowerShell latency sampler (60 req), and 10-VU concurrent load benchmark (160 req, 42.49 RPS, 0% errors).",
+    shortDescriptionId:
+      "Playwright APIRequestContext (6/6), Postman/Newman CLI (9/9 asersi), PowerShell latency sampler (60 req), dan benchmark beban konkuren 10 VU (160 req, 42.49 RPS, 0% error).",
+    description:
+      "**Built an automated API contract and concurrent load testing suite** for the ZiuLabs Digital Catalog (`https://ziulabs.biz.id`).\n\nCombined **Playwright `APIRequestContext` (6/6 passed)**, **Postman Collection v2.1 via Newman CLI (5 requests, 9/9 assertions passed, avg 306ms)**, **PowerShell `.ps1` sequential latency sampling (60 requests across 4 endpoints, avg 215.87–246.13ms)**, a **k6 load script**, and a **Node.js 10-VU concurrent load runner (160 requests, 42.49 RPS, 0.00% error rate, P50 204.89ms, P95 449.38ms)**.",
+    descriptionId:
+      "**Membangun suite pengujian kontrak API otomatis dan uji beban konkuren** untuk ZiuLabs Digital Catalog (`https://ziulabs.biz.id`).\n\nMenggabungkan **Playwright `APIRequestContext` (6/6 lulus)**, **Postman Collection via Newman CLI (5 request, 9/9 asersi lulus, rata-rata 306ms)**, **PowerShell `.ps1` sequential latency sampler (60 request pada 4 endpoint, rata-rata 215.87–246.13ms)**, **skrip k6**, serta **load runner konkuren 10 VU (160 request, 42.49 RPS, 0.00% error, P50 204.89ms, P95 449.38ms)**.",
+    highlights: [
+      "**6/6 Playwright API contract tests passed** verifying `/catalog/`, `/`, `/dashboard/`, `/api/checkout.php`, and 404 boundaries.",
+      "Executed **Postman Collection via Newman CLI** (5 requests, **9/9 assertions passed**, avg `306ms`).",
+      "Ran **160 concurrent requests (10 VUs)** achieving **42.49 RPS** with **0.00% error rate** (`P50 204.89ms`, `P95 449.38ms`).",
+      "Delivered `API_LOAD_TEST_REPORT` in `.md`, `.docx`, and `.txt` with matplotlib latency percentile charts.",
+    ],
+    highlightsId: [
+      "**6/6 pengujian kontrak API Playwright lulus** memverifikasi `/catalog/`, `/`, `/dashboard/`, `/api/checkout.php`, dan batas 404.",
+      "Menjalankan **Postman Collection via Newman CLI** (5 request, **9/9 asersi lulus**, rata-rata `306ms`).",
+      "Menjalankan **160 request konkuren (10 VU)** dengan throughput **42.49 RPS** dan **0.00% error** (`P50 204.89ms`, `P95 449.38ms`).",
+      "Menghasilkan `API_LOAD_TEST_REPORT` (`.md`, `.docx`, `.txt`) lengkap dengan grafik persentil latensi.",
+    ],
+    result:
+      "Verified 0% error rate under 10-VU concurrent load (160 requests, 42.49 RPS) and 100% Postman/Newman & Playwright API contract pass rate.",
+    resultId:
+      "Terbukti 0% error rate pada beban konkuren 10 VU (160 request, 42.49 RPS) serta kelulusan 100% kontrak API.",
+    technologies: ["Postman", "Newman", "Playwright API", "k6", "PowerShell", "Load Testing", "Node.js"],
+    category: "API & Performance Load QA",
+    categoryId: "QA API & Pengujian Beban",
+    art: "/documentation/evidence-ziulabs-api-load.png",
+    featured: true,
+    links: {
+      source: "https://github.com/Rizky-777/ZiuLabs-Catalog-QA-Suite/tree/main/02-api-load-qa",
+      caseStudy: "https://github.com/Rizky-777/ZiuLabs-Catalog-QA-Suite/blob/main/02-api-load-qa/API_LOAD_TEST_REPORT.md",
+    },
+  },
+  {
+    title: "Web Security & OWASP QA Audit Suite — ZiuLabs Digital Catalog",
+    titleId: "Suite Audit Keamanan Web & OWASP QA — ZiuLabs Digital Catalog",
+    date: "Dec 2026",
+    dateId: "Des 2026",
+    shortDescription:
+      "OWASP Top 10 & Nuclei v3.11.1 security audit (42 templates, 22 matches) covering Chromium CDP cookie flags, 10 missing HTTP security headers, HTTP login downgrade, and meta CSP mismatch.",
+    shortDescriptionId:
+      "Audit keamanan OWASP Top 10 & Nuclei v3.11.1 (42 template, 22 temuan) mencakup atribut cookie Chromium CDP, 10 HTTP security headers yang hilang, downgrade HTTP login, dan kesalahan meta CSP.",
+    description:
+      "**Conducted a live OWASP Top 10 & Nuclei v3.11.1 security audit** against ZiuLabs Digital Catalog (`https://ziulabs.biz.id/catalog/`).\n\nExecuted **Nuclei v3.11.1** (`nuclei-templates v10.5.3`, 42 signed templates, 11.34s, 22 matches) alongside **4/4 Playwright OWASP checks** and Chromium CDP cookie inspection. Verified 0 sensitive file exposures (`.git/config`, `.env`, `phpinfo.php`, `composer.json`) and 0 reflected XSS, while uncovering **HTTPS-to-HTTP downgrade on `/auth/login.php`**, **meta CSP blocking `clerk.ziulabs.biz.id`**, **10 missing HTTP security headers**, and **TLS 1.0/1.1 weak CBC cipher suites**.",
+    descriptionId:
+      "**Melaksanakan audit keamanan OWASP Top 10 & Nuclei v3.11.1** pada ZiuLabs Digital Catalog (`https://ziulabs.biz.id/catalog/`).\n\nMenjalankan **Nuclei v3.11.1** (`nuclei-templates v10.5.3`, 42 template, 11.34 detik, 22 temuan) bersama **4/4 pengujian OWASP Playwright** dan inspeksi cookie Chromium CDP. Memastikan 0 eksposur berkas sensitif dan 0 Reflected XSS, sekaligus mengungkap **downgrade HTTPS ke HTTP pada `/auth/login.php`**, **meta CSP memblokir `clerk.ziulabs.biz.id`**, **10 HTTP security headers hilang**, serta **cipher TLS 1.0/1.1 CBC**.",
+    highlights: [
+      "**Nuclei v3.11.1** (42 signed templates, 11.34s, 22 matches): detected TLS 1.0/1.1 weak CBC suites & 10 missing HTTP security headers.",
+      "**4/4 Playwright OWASP checks passed**: exposed HTTP login redirect downgrade (`http://ziulabs.biz.id/auth/login.php`) and meta CSP blocking Clerk JS.",
+      "Audited Chromium CDP cookies (`__test`, `csrf_token`) missing `Secure` and `HttpOnly` flags.",
+      "Verified **0 `.git`/`.env` exposures** and **0 Reflected XSS**; delivered `SECURITY_AUDIT_REPORT` in `.md`, `.docx`, and `.txt`.",
+    ],
+    highlightsId: [
+      "**Nuclei v3.11.1** (42 template, 11.34s, 22 temuan): mendeteksi cipher TLS 1.0/1.1 CBC & 10 HTTP security headers hilang.",
+      "**4/4 pengujian OWASP Playwright lulus**: mengungkap downgrade HTTP pada pengalihan login dan meta CSP yang memblokir Clerk JS.",
+      "Mengaudit cookie Chromium CDP (`__test`, `csrf_token`) yang belum memiliki flag `Secure` dan `HttpOnly`.",
+      "Memastikan **0 eksposur `.git`/`.env`** dan **0 Reflected XSS**; menyusun `SECURITY_AUDIT_REPORT` dalam `.md`, `.docx`, dan `.txt`.",
+    ],
+    result:
+      "0 sensitive file exposures and 0 reflected XSS verified; critical HTTP login downgrade, CSP misconfiguration, and 10 missing security headers documented.",
+    resultId:
+      "0 eksposur berkas sensitif dan 0 Reflected XSS terverifikasi; temuan downgrade HTTP login, kesalahan CSP, dan 10 header keamanan terdokumentasi.",
+    technologies: ["OWASP Top 10", "Nuclei", "Playwright", "Chromium CDP", "PowerShell", "CSP", "TLS", "Cookie Security"],
+    category: "Web Security & OWASP QA",
+    categoryId: "Keamanan Web & Audit OWASP",
+    art: "/documentation/evidence-ziulabs-security-owasp.png",
+    featured: true,
+    links: {
+      source: "https://github.com/Rizky-777/ZiuLabs-Catalog-QA-Suite/tree/main/03-security-owasp-qa",
+      caseStudy: "https://github.com/Rizky-777/ZiuLabs-Catalog-QA-Suite/blob/main/03-security-owasp-qa/SECURITY_AUDIT_REPORT.md",
+    },
+  },
 ];
 
 export const otherProjects: readonly Project[] = [

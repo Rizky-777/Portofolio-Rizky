@@ -25,7 +25,7 @@
       "destination": "/qa-report/data/$1"
     },
     {
-      "source": "/((?!assets/|certificates/|documentation/|qa-report/|.*\\..*).*)",
+      "source": "/((?!assets/|certificates/|documentation/|qa-report/|qa-report-ziulabs/|.*\\..*).*)",
       "destination": "/index.html"
     }
   ]
