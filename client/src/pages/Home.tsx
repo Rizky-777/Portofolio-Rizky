@@ -2078,10 +2078,15 @@ export default function Home() {
                                   <FileText className="h-3 w-3 shrink-0 text-emerald-600" />
                                   <span>Jurnal JITET</span>
                                 </>
+                              ) : project.links.demo.includes("colab.research.google.com") ? (
+                                <>
+                                  <ExternalLink className="h-3 w-3 shrink-0 text-amber-600" />
+                                  <span>Colab</span>
+                                </>
                               ) : project.links.demo.includes("drive.google.com") ? (
                                 <>
                                   <ExternalLink className="h-3 w-3 shrink-0 text-blue-600" />
-                                  <span>Colab</span>
+                                  <span>Drive</span>
                                 </>
                               ) : (
                                 <>
