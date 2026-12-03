@@ -681,9 +681,9 @@ export const featuredProjects: readonly Project[] = [
     date: "Dec 2026",
     dateId: "Des 2026",
     shortDescription:
-      "OWASP Top 10 security audit covering Chromium CDP cookie flags, HTTP security headers, CSRF enforcement, RBAC 403 isolation, and PowerShell .ps1 scanning.",
+      "OWASP Top 10 & Nuclei v3.11.1 security audit covering Chromium CDP cookie flags, HTTP security headers, CSRF enforcement, RBAC 403 isolation, and PowerShell .ps1 scanning.",
     shortDescriptionId:
-      "Audit keamanan OWASP Top 10 mencakup atribut cookie Chromium CDP, HTTP security headers, validasi CSRF, isolasi RBAC 403, dan skrip PowerShell .ps1.",
+      "Audit keamanan OWASP Top 10 & Nuclei v3.11.1 mencakup atribut cookie Chromium CDP, HTTP security headers, validasi CSRF, isolasi RBAC 403, dan skrip PowerShell .ps1.",
     description:
       "**Conducted a live OWASP Top 10 security & access control audit** against PT Humala Giat Mandiri's Fleet Monitoring System.\n\nVerified **session cookie hardening** via Chromium CDP (`trukku-session` `HttpOnly: true`, `Secure: true`, `SameSite: Lax`), confirmed **RBAC isolation (OWASP A01)** blocking cross-role escalation (`staf` → `/users` and `supir` → `/hgm-masuk/*` returned **403 Forbidden**), and exposed **6 missing HTTP Security Headers (OWASP A05)** plus unauthenticated `/driver/dashboard` → `/login` redirect mismatch.",
     descriptionId:
@@ -691,20 +691,20 @@ export const featuredProjects: readonly Project[] = [
     highlights: [
       "**4/4 Playwright Security tests passed**: CDP cookie audit, CSRF check, RBAC 403 isolation, and redirect audit.",
       "Confirmed **RBAC isolation (OWASP A01)** with HTTP 403 Forbidden on all cross-role escalation attempts.",
-      "Detected **6 missing OWASP A05 Security Headers** (`HSTS`, `CSP`, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`).",
+      "Detected **6+ missing OWASP A05 Security Headers** (`HSTS`, `CSP`, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`) via PowerShell & **Nuclei v3.11.1** (42 templates, 18 matches, 0 `.git` exposure).",
       "Documented local CLI readiness (`SonarQube`, `TestMu AI`, `Rook`) and remediation steps in `.md` & `.docx`.",
     ],
     highlightsId: [
       "**4/4 pengujian keamanan Playwright lulus**: audit cookie CDP, cek CSRF, isolasi RBAC 403, dan audit redirect.",
       "Memastikan **isolasi RBAC (OWASP A01)** mengembalikan HTTP 403 Forbidden pada akses lintas peran.",
-      "Mendeteksi **6 OWASP A05 Security Headers yang belum terpasang** (`HSTS`, `CSP`, `X-Frame-Options`, dll.).",
+      "Mendeteksi **6+ OWASP A05 Security Headers yang belum terpasang** melalui PowerShell & **Nuclei v3.11.1** (42 template, 18 temuan, 0 eksposur `.git`).",
       "Mendokumentasikan status kesiapan CLI (`SonarQube`, `TestMu AI`, `Rook`) serta rekomendasi mitigasi (`.md` & `.docx`).",
     ],
     result:
       "100% RBAC 403 enforcement and HttpOnly/Secure session cookies verified; 6 missing security headers and redirect anomalies documented for hardening.",
     resultId:
       "Penegakan RBAC 403 dan cookie HttpOnly/Secure terverifikasi 100%; 6 header keamanan yang hilang terdokumentasi untuk hardening.",
-    technologies: ["OWASP Top 10", "Playwright", "Chromium CDP", "PowerShell", "RBAC", "CSRF", "Cookie Security"],
+    technologies: ["OWASP Top 10", "Nuclei", "Playwright", "Chromium CDP", "PowerShell", "RBAC", "CSRF", "Cookie Security"],
     category: "Web Security & OWASP QA",
     categoryId: "Keamanan Web & Audit OWASP",
     art: "/documentation/evidence-hgm-security-owasp.png",
