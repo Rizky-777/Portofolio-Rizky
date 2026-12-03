@@ -1138,8 +1138,8 @@ export const otherProjects: readonly Project[] = [
 
 export const experience = [
   {
-    type: "Work",
-    typeId: "Kerja",
+    type: "Internship / Project-Based",
+    typeId: "Magang / Project-Based",
     organization: "PT Humala Giat Mandiri",
     role: "Lead System Developer, Data Operations & QA Tester",
     roleId: "Lead System Developer, Manajemen Data & QA Tester",
