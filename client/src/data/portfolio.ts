@@ -596,6 +596,124 @@ export const featuredProjects: readonly Project[] = [
       source: "https://github.com/Rizky-777/Aplikasi-Presensi-Karyawan-BNSP",
     },
   },
+  {
+    title: "Web E2E, Accessibility & Performance QA Suite — HGM Fleet Monitoring",
+    titleId: "Suite QA E2E Web, Aksesibilitas & Performa — HGM Fleet Monitoring",
+    date: "Dec 2026",
+    dateId: "Des 2026",
+    shortDescription:
+      "Playwright E2E, multi-role RBAC, WCAG 2.1 axe-core, and Chromium CDP / Lighthouse QA suite with IEEE 829 reports (.md & .docx) and live HTML report demo.",
+    shortDescriptionId:
+      "Suite QA Playwright E2E, multi-role RBAC, aksesibilitas WCAG 2.1 axe-core, dan performa Chromium CDP / Lighthouse lengkap dengan laporan standar IEEE 829 (.md & .docx) serta Live HTML Report.",
+    description:
+      "**Engineered a full-stack Web E2E, Accessibility, and Core Web Vitals QA Suite** targeting the live PT Humala Giat Mandiri Fleet Monitoring System (`TrukKu`).\n\nExecuted **11 automated Playwright tests** across Desktop (`1440×900`) and Mobile (`390×844`) covering Admin, Staf, and Supir roles, Haversine calculation math, **WCAG 2.1 A/AA auditing (`@axe-core/playwright`)**, and **Chromium CDP / Lighthouse metrics** (LCP `528ms–2056ms`, CLS `≤ 0.0167`, 0 console/5xx errors). Documented **6 genuine UI/A11y/SEO defects** in IEEE 829 `TEST_SUMMARY_REPORT`, `TEST_CASES`, and `BUG_REPORT` (`.md` & `.docx`).",
+    descriptionId:
+      "**Merancang Suite QA Web E2E, Aksesibilitas, dan Core Web Vitals** untuk sistem Fleet Monitoring PT Humala Giat Mandiri (`TrukKu`).\n\nMenjalankan **11 pengujian otomatis Playwright** pada Desktop (`1440×900`) & Mobile (`390×844`) mencakup peran Admin, Staf, dan Supir, verifikasi matematis Haversine, **audit WCAG 2.1 A/AA (`@axe-core/playwright`)**, serta **metrik Chromium CDP / Lighthouse** (LCP `528ms–2056ms`, CLS `≤ 0.0167`, 0 error konsol/5xx). Mendokumentasikan **6 temuan bug nyata UI/A11y/SEO** pada laporan IEEE 829 `.md` & `.docx`.",
+    highlights: [
+      "**11/11 Playwright tests passed** across Admin, Staf, and Supir multi-role flows (1440×900 & 390×844).",
+      "Captured real **Chromium CDP Core Web Vitals** (TTFB 352–453ms, LCP 528–2056ms, CLS ≤ 0.0167).",
+      "Identified **6 real defects** via `@axe-core/playwright` & Lighthouse (400px mobile overflow, 44 color-contrast nodes, `user-scalable=no`).",
+      "Delivered **IEEE 829 reports** (`TEST_SUMMARY_REPORT`, `TEST_CASES`, `BUG_REPORT`) in `.md` & `.docx` plus Live HTML Report.",
+    ],
+    highlightsId: [
+      "**11/11 pengujian Playwright lulus** untuk alur multi-role Admin, Staf, dan Supir (1440×900 & 390×844).",
+      "Mengukur **Core Web Vitals Chromium CDP** secara langsung (TTFB 352–453ms, LCP 528–2056ms, CLS ≤ 0.0167).",
+      "Menemukan **6 bug nyata** melalui `@axe-core/playwright` & Lighthouse (overflow mobile 400px, 44 node kontras warna, `user-scalable=no`).",
+      "Menghasilkan **laporan standar IEEE 829** (`.md` & `.docx`) beserta Live HTML Report interaktif.",
+    ],
+    result:
+      "100% automated E2E suite pass rate (11/11) with 6 actionable UI/A11y/SEO defects documented and live Playwright HTML report deployed.",
+    resultId:
+      "Tingkat kelulusan suite E2E 100% (11/11) dengan 6 temuan bug UI/A11y/SEO tervalidasi dan laporan HTML Playwright aktif.",
+    technologies: ["Playwright", "Chromium CDP", "axe-core", "Lighthouse", "IEEE 829", "TypeScript", "WCAG 2.1"],
+    category: "QA Engineering & E2E Automation",
+    categoryId: "QA Engineering & Otomasi E2E",
+    art: "/documentation/evidence-hgm-e2e-qa.png",
+    featured: true,
+    links: {
+      demo: "/qa-report/index.html",
+      source: "https://github.com/Rizky-777/HGM-Fleet-QA-Suite/tree/main/01-e2e-ui-qa",
+      caseStudy: "https://github.com/Rizky-777/HGM-Fleet-QA-Suite/blob/main/01-e2e-ui-qa/TEST_SUMMARY_REPORT.md",
+    },
+  },
+  {
+    title: "Automated API & Load Testing Suite — HGM Fleet Monitoring",
+    titleId: "Suite Pengujian API Otomatis & Load Testing — HGM Fleet Monitoring",
+    date: "Dec 2026",
+    dateId: "Des 2026",
+    shortDescription:
+      "Postman/Newman CLI, Playwright APIRequestContext, PowerShell latency sampler, and 10-VU concurrent load benchmark (160 req, 0% errors, 13.64–17.21 RPS).",
+    shortDescriptionId:
+      "Pengujian kontrak API dengan Postman/Newman CLI, Playwright APIRequestContext, PowerShell latency sampler, dan benchmark beban 10 VU (160 request, 0% error, 13.64–17.21 RPS).",
+    description:
+      "**Built an automated API contract and concurrent load testing suite** for PT Humala Giat Mandiri's Fleet Monitoring System.\n\nCombined **Playwright `APIRequestContext` (6/6 passed)**, **Postman Collection v2.1 via Newman CLI (6/7 assertions passed)**, **PowerShell `.ps1` latency sampling (80 requests)**, a **k6 load script** for CI, and a **Node.js 10-VU concurrent load runner (160 requests, 0% error rate, 13.64–17.21 RPS, P50 ~510ms, P95 1.43s–1.76s)**.",
+    descriptionId:
+      "**Membangun suite pengujian kontrak API otomatis dan uji beban konkuren** untuk sistem Fleet Monitoring PT Humala Giat Mandiri.\n\nMenggabungkan **Playwright `APIRequestContext` (6/6 lulus)**, **Postman Collection via Newman CLI (6/7 asersi lulus)**, **PowerShell `.ps1` latency sampler (80 request)**, **skrip k6**, serta **load runner konkuren 10 VU (160 request, 0% error, 13.64–17.21 RPS, P50 ~510ms, P95 1.43s–1.76s)**.",
+    highlights: [
+      "**6/6 Playwright API contract tests passed** verifying auth guards, 404/405 handling, and authenticated Filament routes.",
+      "Executed **Postman Collection via Newman CLI** (5 requests, 6/7 assertions passed, avg 879ms).",
+      "Ran **160 concurrent requests (10 VUs)** achieving **13.64–17.21 RPS** with **0.00% error rate**.",
+      "Delivered `API_LOAD_TEST_REPORT` in `.md` & `.docx` with matplotlib latency percentile charts.",
+    ],
+    highlightsId: [
+      "**6/6 pengujian kontrak API Playwright lulus** memverifikasi auth guard, 404/405, dan rute terautentikasi.",
+      "Menjalankan **Postman Collection via Newman CLI** (5 request, 6/7 asersi lulus, rata-rata 879ms).",
+      "Menjalankan **160 request konkuren (10 VU)** dengan throughput **13.64–17.21 RPS** dan **0.00% error**.",
+      "Menghasilkan `API_LOAD_TEST_REPORT` (`.md` & `.docx`) lengkap dengan grafik persentil latensi.",
+    ],
+    result:
+      "Verified 0% error rate under 10-VU concurrent load (160 requests) and full API contract compliance across public and authenticated routes.",
+    resultId:
+      "Terbukti 0% error rate pada beban konkuren 10 VU (160 request) serta kepatuhan kontrak API penuh.",
+    technologies: ["Postman", "Newman", "Playwright API", "k6", "PowerShell", "Load Testing", "Node.js"],
+    category: "API & Performance Load QA",
+    categoryId: "QA API & Pengujian Beban",
+    art: "/documentation/evidence-hgm-api-load.png",
+    featured: true,
+    links: {
+      source: "https://github.com/Rizky-777/HGM-Fleet-QA-Suite/tree/main/02-api-load-qa",
+      caseStudy: "https://github.com/Rizky-777/HGM-Fleet-QA-Suite/blob/main/02-api-load-qa/API_LOAD_TEST_REPORT.md",
+    },
+  },
+  {
+    title: "Web Security & OWASP QA Audit Suite — HGM Fleet Monitoring",
+    titleId: "Suite Audit Keamanan Web & OWASP QA — HGM Fleet Monitoring",
+    date: "Dec 2026",
+    dateId: "Des 2026",
+    shortDescription:
+      "OWASP Top 10 security audit covering Chromium CDP cookie flags, HTTP security headers, CSRF enforcement, RBAC 403 isolation, and PowerShell .ps1 scanning.",
+    shortDescriptionId:
+      "Audit keamanan OWASP Top 10 mencakup atribut cookie Chromium CDP, HTTP security headers, validasi CSRF, isolasi RBAC 403, dan skrip PowerShell .ps1.",
+    description:
+      "**Conducted a live OWASP Top 10 security & access control audit** against PT Humala Giat Mandiri's Fleet Monitoring System.\n\nVerified **session cookie hardening** via Chromium CDP (`trukku-session` `HttpOnly: true`, `Secure: true`, `SameSite: Lax`), confirmed **RBAC isolation (OWASP A01)** blocking cross-role escalation (`staf` → `/users` and `supir` → `/hgm-masuk/*` returned **403 Forbidden**), and exposed **6 missing HTTP Security Headers (OWASP A05)** plus unauthenticated `/driver/dashboard` → `/login` redirect mismatch.",
+    descriptionId:
+      "**Melaksanakan audit keamanan OWASP Top 10 & kontrol akses** pada sistem Fleet Monitoring PT Humala Giat Mandiri.\n\nMemverifikasi **keamanan cookie sesi** via Chromium CDP (`trukku-session` `HttpOnly: true`, `Secure: true`, `SameSite: Lax`), memastikan **isolasi RBAC (OWASP A01)** memblokir akses lintas peran dengan **403 Forbidden**, serta mengidentifikasi **6 HTTP Security Headers yang belum terpasang (OWASP A05)**.",
+    highlights: [
+      "**4/4 Playwright Security tests passed**: CDP cookie audit, CSRF check, RBAC 403 isolation, and redirect audit.",
+      "Confirmed **RBAC isolation (OWASP A01)** with HTTP 403 Forbidden on all cross-role escalation attempts.",
+      "Detected **6 missing OWASP A05 Security Headers** (`HSTS`, `CSP`, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`).",
+      "Documented local CLI readiness (`SonarQube`, `TestMu AI`, `Rook`) and remediation steps in `.md` & `.docx`.",
+    ],
+    highlightsId: [
+      "**4/4 pengujian keamanan Playwright lulus**: audit cookie CDP, cek CSRF, isolasi RBAC 403, dan audit redirect.",
+      "Memastikan **isolasi RBAC (OWASP A01)** mengembalikan HTTP 403 Forbidden pada akses lintas peran.",
+      "Mendeteksi **6 OWASP A05 Security Headers yang belum terpasang** (`HSTS`, `CSP`, `X-Frame-Options`, dll.).",
+      "Mendokumentasikan status kesiapan CLI (`SonarQube`, `TestMu AI`, `Rook`) serta rekomendasi mitigasi (`.md` & `.docx`).",
+    ],
+    result:
+      "100% RBAC 403 enforcement and HttpOnly/Secure session cookies verified; 6 missing security headers and redirect anomalies documented for hardening.",
+    resultId:
+      "Penegakan RBAC 403 dan cookie HttpOnly/Secure terverifikasi 100%; 6 header keamanan yang hilang terdokumentasi untuk hardening.",
+    technologies: ["OWASP Top 10", "Playwright", "Chromium CDP", "PowerShell", "RBAC", "CSRF", "Cookie Security"],
+    category: "Web Security & OWASP QA",
+    categoryId: "Keamanan Web & Audit OWASP",
+    art: "/documentation/evidence-hgm-security-owasp.png",
+    featured: true,
+    links: {
+      source: "https://github.com/Rizky-777/HGM-Fleet-QA-Suite/tree/main/03-security-owasp-qa",
+      caseStudy: "https://github.com/Rizky-777/HGM-Fleet-QA-Suite/blob/main/03-security-owasp-qa/SECURITY_AUDIT_REPORT.md",
+    },
+  },
 ];
 
 export const otherProjects: readonly Project[] = [
