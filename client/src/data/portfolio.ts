@@ -668,12 +668,49 @@ export const featuredProjects: readonly Project[] = [
     technologies: ["Playwright", "Chromium CDP", "axe-core", "Postman", "Newman", "k6", "OWASP Top 10", "Nuclei", "IEEE 829"],
     category: "Full-Stack QA, API/Load & Security",
     categoryId: "QA Terpadu, API/Load & Keamanan",
-    art: "/documentation/evidence-ziulabs-e2e-qa.jpg",
+    art: "/documentation/evidence-ziulabs-e2e-qa.png",
     featured: true,
     links: {
       demo: "/qa-report-ziulabs/",
       source: "https://github.com/Rizky-777/ZiuLabs-Catalog-QA-Suite",
       caseStudy: "https://github.com/Rizky-777/ZiuLabs-Catalog-QA-Suite/blob/main/README.md",
+    },
+  },
+  {
+    title: "Fleet Operations, Dwell-Time & Telematics KPI Dashboard",
+    titleId: "Dashboard KPI Operasional Armada, Dwell-Time & Telematika",
+    date: "Dec 2026",
+    dateId: "Des 2026",
+    shortDescription:
+      "End-to-end Python ETL & interactive Chart.js BI dashboard analyzing 11 telematics sheets (49 anonymized units, 214,269.3 km, 930 trips, 2,089 dwell-time events) and flagging 17 real GPS/odometer/driver anomalies.",
+    shortDescriptionId:
+      "Pipeline ETL Python & dashboard BI interaktif Chart.js yang mengolah 11 sheet telematika (49 unit teranonimisasi, 214.269,3 km, 930 trip, 2.089 kejadian dwell-time) serta mendeteksi 17 anomali nyata GPS/odometer/driver.",
+    description:
+      "**Engineered an Operational Data Management & Telematics BI Dashboard** from multi-sheet logistics telematics exports (`11 Excel sheets`, January 2026), built specifically for transport & fleet Data Analyst workflows.\n\n**01 · Python ETL & Privacy Masking:** Parsed `Posisi Aktual`, `Trip Monitoring` (930 sub-trips), `jarak tempuh`, `Unit latest data`, and 5 parking dwell-time sheets (`Parkir 1 Jam` to `>5 Jam`), normalizing `days HH:MM:SS` durations and masking PII into `UNIT-01..49` and `DRV-XX`.\n\n**02 · Operational & Dwell-Time KPIs:** Tracked **214,269.3 km** total monthly mileage, **77.7h active driving vs 13.7h en-route parking**, and **2,089 dwell-time events totaling 6,402.4 idle hours** across Jabodetabek (40.8%) and Sumatra/Lampung (51.0%) corridors.\n\n**03 · Telemetry Data Quality Audit:** Automatically flagged **17 data integrity anomalies** — **6 unassigned drivers (`-----`)**, **10 zero-odometer units (`0.0 km`)**, and **1 stale GPS timestamp (2025)** — with live corridor/status filtering and CSV export.",
+    descriptionId:
+      "**Merancang Dashboard KPI Operasional Armada & Telematika BI** dari ekspor telematika multi-sheet (`11 sheet Excel`, Januari 2026), difokuskan untuk alur kerja Data Analyst transportasi & manajemen data operasional.\n\n**01 · Pipeline ETL Python & Anonimisasi PII:** Mengolah sheet `Posisi Aktual`, `Trip Monitoring` (930 sub-trip), `jarak tempuh`, `Unit latest data`, serta 5 sheet durasi parkir (`Parkir 1 Jam` hingga `>5 Jam`), menormalisasi durasi `days HH:MM:SS` dan menyamarkan plat/nama pengemudi menjadi `UNIT-01..49` dan `DRV-XX`.\n\n**02 · KPI Operasional & Analisis Dwell-Time:** Memetakan **214.269,3 km** total jarak tempuh bulanan, **77,7 jam berkendara aktif vs 13,7 jam parkir di rute**, serta **2.089 kejadian dwell-time (6.402,4 jam idle)** di koridor Jabodetabek (40,8%) dan Sumatera/Lampung (51,0%).\n\n**03 · Audit Kualitas Data Telematika:** Mendeteksi otomatis **17 anomali integritas data** — **6 pengemudi kosong (`-----`)**, **10 unit odometer nol (`0.0 km`)**, dan **1 GPS usang (2025)** — lengkap dengan filter koridor/status interaktif dan ekspor CSV.",
+    highlights: [
+      "**01 Python ETL & Privacy:** Automated 11-sheet Excel ingestion (`openpyxl`) with full PII anonymization (`UNIT-XX` / `DRV-XX`) and duration normalization.",
+      "**02 Fleet & Dwell-Time BI:** Visualized **49 units**, **214,269.3 km** mileage, **930 trips**, and **2,089 dwell events (6,402.4h idle)** using interactive Chart.js.",
+      "**03 Data Quality Audit:** Flagged **6 missing drivers**, **10 zero-odometer readings**, and **1 stale 2025 GPS coordinate** with one-click CSV export.",
+    ],
+    highlightsId: [
+      "**01 ETL Python & Privasi:** Otomatisasi ekstraksi 11 sheet Excel (`openpyxl`) dengan anonimisasi PII (`UNIT-XX` / `DRV-XX`) dan normalisasi durasi.",
+      "**02 BI Armada & Dwell-Time:** Memvisualisasikan **49 unit**, **214.269,3 km** jarak tempuh, **930 trip**, dan **2.089 kejadian parkir (6.402,4 jam idle)** dengan Chart.js interaktif.",
+      "**03 Audit Kualitas Data:** Menandai **6 driver kosong**, **10 odometer 0.0 km**, dan **1 koordinat GPS usang (2025)** lengkap dengan ekspor CSV.",
+    ],
+    result:
+      "Transformed 11 raw telematics Excel sheets into an interactive, privacy-safe KPI dashboard surfacing 6,402.4h idle dwell-time and 17 telemetry anomalies.",
+    resultId:
+      "Mengubah 11 sheet Excel telematika mentah menjadi dashboard KPI interaktif yang aman privasi, mengungkap 6.402,4 jam dwell-time & 17 anomali telemetri.",
+    technologies: ["Python", "openpyxl", "ETL Pipeline", "Chart.js", "Data Cleaning", "KPI Dashboard", "Telematics BI"],
+    category: "Operational Data & Telematics BI",
+    categoryId: "Data Operasional & Telematika BI",
+    art: "/documentation/evidence-fleet-analytics-kpi.png",
+    featured: true,
+    links: {
+      demo: "/fleet-analytics/",
+      source: "https://github.com/Rizky-777/Portofolio-Rizky",
     },
   },
 ];
