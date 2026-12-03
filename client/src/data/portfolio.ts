@@ -131,7 +131,7 @@ export const techStackCategories: readonly TechCategory[] = [
     title: "Frontend Technologies",
     code: "03",
     description: "Component frameworks, styling libraries, and modern mobile tooling for building responsive, accessible interfaces.",
-    skills: ["HTML5", "CSS3", "Tailwind CSS", "React.js", "Next.js", "Vue.js", "Bootstrap", "Flutter", "React Native"],
+    skills: ["HTML5", "CSS3", "Tailwind CSS", "React.js", "Next.js", "Vue.js", "Bootstrap", "Flutter", "React Native", "Leaflet Maps", "Geolocation API"],
   },
   {
     id: "backend",
@@ -192,8 +192,6 @@ export const techStackCategories: readonly TechCategory[] = [
       "AWS Cloud (re/Start)",
       "GitHub Actions",
       "CI/CD",
-      "Leaflet Maps",
-      "Geolocation API",
       "Cisco Packet Tracer",
     ],
   },
@@ -205,6 +203,7 @@ export const techStackCategories: readonly TechCategory[] = [
     description: "Security penetration testing, mobile decompilation, packet analysis, and system administration.",
     skills: [
       "Penetration Testing",
+      "OWASP Top 10",
       "Reverse Engineering",
       "JADX APK Decompilation",
       "Apktool",
@@ -325,7 +324,6 @@ export const techStackCategories: readonly TechCategory[] = [
       "PowerShell Scripting",
       "Rest Assured",
       "Postman",
-      "OWASP Top 10",
       "Software Testing (QA)",
     ],
   },
