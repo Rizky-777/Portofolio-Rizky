@@ -749,7 +749,7 @@ export const featuredProjects: readonly Project[] = [
     art: "/documentation/evidence-ziulabs-e2e-qa.jpg",
     featured: true,
     links: {
-      demo: "/qa-report-ziulabs/index.html",
+      demo: "/qa-report-ziulabs/",
       source: "https://github.com/Rizky-777/ZiuLabs-Catalog-QA-Suite/tree/main/01-e2e-ui-qa",
       caseStudy: "https://github.com/Rizky-777/ZiuLabs-Catalog-QA-Suite/blob/main/01-e2e-ui-qa/TEST_SUMMARY_REPORT.md",
     },
