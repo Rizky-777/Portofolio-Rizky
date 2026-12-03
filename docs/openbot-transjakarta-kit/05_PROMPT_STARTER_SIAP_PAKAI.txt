@@ -1,0 +1,62 @@
+================================================================================
+KUMPULAN PROMPT SIAP PAKAI UNTUK OPENBOT (OPENCODE / GEMINI CLI)
+Copy-paste salah satu prompt di bawah ini sesuai tahap pekerjaan yang diinginkan.
+================================================================================
+
+--------------------------------------------------------------------------------
+PROMPT 1: AUDIT DATA & ETL OTOMATIS (BULAN 1-2)
+--------------------------------------------------------------------------------
+Baca aturan di AGENTS.md. Saya menaruh file data telematika mentah di
+raw/2026-Jan.xlsx.
+Tugasmu:
+1. Buat script Python scripts/etl_telematics.py menggunakan openpyxl untuk
+   memproses seluruh 11 sheet tanpa mencetak isi mentah ke chat.
+2. Bersihkan anomali: Driver "-----" -> UNASSIGNED, Odometer 0.0 -> tandai
+   anomali, trailing newline (\n) di kolom lokasi, dan normalkan durasi
+   "X days, HH:MM:SS" ke jam desimal.
+3. Lakukan anonimisasi PII konsisten di semua sheet: plat nomor -> UNIT-01..N,
+   nama driver -> DRV-01..N.
+4. Simpan hasil ke cleaned/fleet_kpi_data.json dan cleaned/units_cleaned.csv.
+5. Jalankan script tersebut dan tampilkan ringkasan KPI serta jumlah anomali.
+
+--------------------------------------------------------------------------------
+PROMPT 2: BUAT DASHBOARD INTERAKTIF + PANDUAN POWER BI (BULAN 3)
+--------------------------------------------------------------------------------
+Gunakan data bersih di cleaned/fleet_kpi_data.json.
+Tugasmu:
+1. Bangun dashboard web statis ringan di dashboard/index.html menggunakan
+   Chart.js dengan filter Koridor, Status (Moving/Idle), Status Anomali,
+   pencarian instan, dan tombol Export CSV.
+2. Pastikan desain dark executive, kontras tinggi (WCAG AA), dan responsif
+   untuk desktop (1440px) serta mobile (390px).
+3. Buat juga file reports/panduan_powerbi_dax.md berisi skema relasi tabel,
+   kolom relasi, dan rumus DAX (Total Mileage, Active Drive Ratio, Dwell-Time
+   Hours, Data Anomaly Rate) agar saya bisa mereplikasi dashboard yang sama
+   di Microsoft Power BI Desktop (.pbix).
+
+--------------------------------------------------------------------------------
+PROMPT 3: TEMPLATE LAPORAN EXCEL & KAJIAN APLIKASI (BULAN 4)
+--------------------------------------------------------------------------------
+Berdasarkan data bersih di cleaned/fleet_kpi_data.json, buatkan:
+1. Script Python scripts/generate_report_excel.py yang menghasilkan
+   reports/Template_Laporan_Operasional_Bulanan.xlsx dengan 3 sheet rapi
+   (Executive_Summary, Corridor_Performance, Data_Quality_Audit_Log), lengkap
+   dengan header berwarna, freeze panes, auto-width kolom, dan formula Excel.
+2. Dokumen reports/Kajian_Kebutuhan_Aplikasi_Operasional.md yang memetakan:
+   - Proses bisnis As-Is vs To-Be pelaporan operasional armada
+   - Kebutuhan fungsional integrasi ke Modul Akuntansi Operasional (BBM, tol,
+     uang jalan, biaya idle) dan Modul Pemeliharaan Armada (preventive
+     maintenance berbasis odometer & anomali sensor).
+
+--------------------------------------------------------------------------------
+PROMPT 4: TATA KELOLA DATA, MATRIKS RBAC & CHECKLIST UAT (BULAN 5-6)
+--------------------------------------------------------------------------------
+Susun dokumen reports/Tata_Kelola_Data_dan_UAT.md untuk implementasi dashboard
+operasional ini di lingkungan transportasi publik (TransJakarta), mencakup:
+1. SOP Tata Kelola Data (ingestion, validasi, anonimisasi PII, retensi log).
+2. Matriks Hak Akses (RBAC) untuk peran: Admin Data Governance, Staf
+   Operasional/Dispatcher, Tim Akuntansi & Maintenance, dan Pramudi/Viewer.
+3. Tabel Checklist UAT (User Acceptance Testing) dengan minimal 10 test case
+   untuk memverifikasi akurasi KPI dashboard, filter, ekspor CSV, dan keamanan
+   akses antar peran.
+================================================================================

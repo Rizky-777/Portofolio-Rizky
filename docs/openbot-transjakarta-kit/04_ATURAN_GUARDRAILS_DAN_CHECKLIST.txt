@@ -1,0 +1,51 @@
+================================================================================
+ATURAN MAIN (RULES), GUARDRAILS & CHECKLIST PERSIAPAN OPENBOT
+Proyek: Manajemen Data (Sistem Informasi Operasional) - TransJakarta
+================================================================================
+
+A. CHECKLIST PERSIAPAN SEBELUM MENJALANKAN OPENBOT
+[ ] 1. Buat folder kerja terpisah, misal: C:\laragon\www\TransJakarta-Ops-BI\
+[ ] 2. Buat subfolder: raw\, cleaned\, scripts\, dashboard\, reports\
+[ ] 3. Letakkan file Excel mentah (2026-Jan.xlsx) ke dalam folder raw\
+[ ] 4. Buat .gitignore dan masukkan:
+       raw/
+       *.xlsx
+       __pycache__/
+       .env
+       (Tujuannya agar data mentah perusahaan tidak pernah bocor ke GitHub!)
+[ ] 5. Salin isi 02_PERSONA_SYSTEM_PROMPT.md ke AGENTS.md & GEMINI.md di root folder.
+[ ] 6. Install library Python ringan sekali saja:
+       pip install openpyxl pandas duckdb
+[ ] 7. Cek apakah opencode dan gemini CLI sudah bisa dipanggil dari terminal folder kerja.
+
+B. ATURAN KETAT UNTUK OPENBOT (WAJIB DIPATUHI AI)
+1. LARANGAN DATA MENTAH DI CHAT:
+   - AI dilarang mencetak seluruh isi sheet Excel ke terminal/chat.
+   - AI wajib menulis script Python untuk membaca struktur kolom, jumlah baris, dan
+     statistik agregat saja.
+2. ANONIMISASI OTOMATIS:
+   - Semua plat nomor (contoh: B 9017 KXW) dan nama driver asli wajib diubah menjadi
+     UNIT-01..UNIT-N dan DRV-01..DRV-N sebelum masuk ke cleaned/ atau dashboard/.
+3. VALIDASI INTEGRITAS DATA:
+   - Setiap proses ETL harus mencetak laporan:
+     * Total unit unik
+     * Total trip / sub-trip
+     * Total mileage (km)
+     * Jumlah anomali (Missing Driver, Zero Odometer, Stale GPS)
+4. HEMAT RESOURCE LAPTOP:
+   - Tidak boleh menyalakan dev server atau browser terus-menerus.
+   - Gunakan file HTML + Chart.js statis untuk preview cepat di browser biasa, atau
+     jalankan verifikasi Playwright sekali lalu langsung tutup.
+5. STANDAR DOKUMENTASI:
+   - Semua laporan & dokumen kajian kebutuhan aplikasi dibuat rapi dalam format
+     Markdown (.md) dan siap ekspor ke Excel (.xlsx) / Word (.docx).
+
+C. MODEL ROUTING CEPAT (BIAR HEMAT & CEPAT)
+- Gunakan model PRO / REASONING untuk:
+  * Merancang arsitektur ETL 11 sheet
+  * Menyusun kajian kebutuhan aplikasi Akuntansi & Maintenance Armada
+  * Menyusun dokumen Tata Kelola Data & Matriks RBAC
+- Gunakan model FLASH / FAST untuk:
+  * Menulis ulang script Python kecil / perbaikan bug parsing tanggal
+  * Generate template CSV/Excel atau merapikan dokumentasi .md
+================================================================================

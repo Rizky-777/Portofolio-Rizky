@@ -677,40 +677,79 @@ export const featuredProjects: readonly Project[] = [
     },
   },
   {
-    title: "Fleet Operations, Dwell-Time & Telematics KPI Dashboard",
-    titleId: "Dashboard KPI Operasional Armada, Dwell-Time & Telematika",
-    date: "Dec 2026",
-    dateId: "Des 2026",
+    title: "12-Month Fleet Operations, Dwell-Time & Telematics BI Dashboard",
+    titleId: "Dashboard BI Operasional Armada, Dwell-Time & Telematika 12 Bulan",
+    date: "Mar 2025 – Feb 2026",
+    dateId: "Mar 2025 – Feb 2026",
     shortDescription:
-      "End-to-end Python ETL & interactive Chart.js BI dashboard analyzing 11 telematics sheets (49 anonymized units, 214,269.3 km, 930 trips, 2,089 dwell-time events) and flagging 17 real GPS/odometer/driver anomalies.",
+      "End-to-end Python ETL & Google Apps Script telematics BI suite processing 12 monthly workbooks (132 Excel sheets, 50 anonymized units, 43 drivers, 2,618,431.7 km, 11,941 trips, 25,087 dwell events) with live MoM period switching.",
     shortDescriptionId:
-      "Pipeline ETL Python & dashboard BI interaktif Chart.js yang mengolah 11 sheet telematika (49 unit teranonimisasi, 214.269,3 km, 930 trip, 2.089 kejadian dwell-time) serta mendeteksi 17 anomali nyata GPS/odometer/driver.",
+      "Suite BI telematika Python ETL & Google Apps Script yang mengolah 12 workbook bulanan (132 sheet Excel, 50 unit & 43 pramudi teranonimisasi, 2.618.431,7 km, 11.941 trip, 25.087 kejadian dwell) dengan filter periode MoM.",
     description:
-      "**Engineered an Operational Data Management & Telematics BI Dashboard** from multi-sheet logistics telematics exports (`11 Excel sheets`, January 2026), built specifically for transport & fleet Data Analyst workflows.\n\n**01 · Python ETL & Privacy Masking:** Parsed `Posisi Aktual`, `Trip Monitoring` (930 sub-trips), `jarak tempuh`, `Unit latest data`, and 5 parking dwell-time sheets (`Parkir 1 Jam` to `>5 Jam`), normalizing `days HH:MM:SS` durations and masking PII into `UNIT-01..49` and `DRV-XX`.\n\n**02 · Operational & Dwell-Time KPIs:** Tracked **214,269.3 km** total monthly mileage, **77.7h active driving vs 13.7h en-route parking**, and **2,089 dwell-time events totaling 6,402.4 idle hours** across Jabodetabek (40.8%) and Sumatra/Lampung (51.0%) corridors.\n\n**03 · Telemetry Data Quality Audit:** Automatically flagged **17 data integrity anomalies** — **6 unassigned drivers (`-----`)**, **10 zero-odometer units (`0.0 km`)**, and **1 stale GPS timestamp (2025)** — with live corridor/status filtering and CSV export.",
+      "**Engineered a 12-Month Operational Data Management & Telematics BI Dashboard** from multi-month logistics telematics exports (`12 Excel workbooks / 132 sheets`, March 2025 – February 2026), built for transport & fleet Data Analyst workflows.\n\n**01 · Multi-Month ETL & Google Apps Script Sync:** Parsed `Posisi Aktual`, `Trip Monitoring` (11,941 sub-trips), `jarak tempuh`, `Unit latest data`, and 5 parking dwell-time tiers (`Parkir 1 Jam` to `>5 Jam`), normalizing `days HH:MM:SS` durations and deterministically masking PII into `UNIT-01..50` and `DRV-01..43`.\n\n**02 · 12-Month Operational & Dwell-Time KPIs:** Tracked **2,618,431.7 km** cumulative mileage, **62,189.8h active driving**, and **25,087 dwell-time events totaling 79,572.0 idle hours** with interactive Period Switcher (`ALL 12M` or any single month), Corridor/Status filters, and 4 Chart.js visualizations.\n\n**03 · Automated Anomaly & CSV Reporting:** Flagged **192 real telemetry & data integrity anomalies** across 12 months with one-click filtered CSV export and Looker Studio / Google Sheets Apps Script ingestion.",
     descriptionId:
-      "**Merancang Dashboard KPI Operasional Armada & Telematika BI** dari ekspor telematika multi-sheet (`11 sheet Excel`, Januari 2026), difokuskan untuk alur kerja Data Analyst transportasi & manajemen data operasional.\n\n**01 · Pipeline ETL Python & Anonimisasi PII:** Mengolah sheet `Posisi Aktual`, `Trip Monitoring` (930 sub-trip), `jarak tempuh`, `Unit latest data`, serta 5 sheet durasi parkir (`Parkir 1 Jam` hingga `>5 Jam`), menormalisasi durasi `days HH:MM:SS` dan menyamarkan plat/nama pengemudi menjadi `UNIT-01..49` dan `DRV-XX`.\n\n**02 · KPI Operasional & Analisis Dwell-Time:** Memetakan **214.269,3 km** total jarak tempuh bulanan, **77,7 jam berkendara aktif vs 13,7 jam parkir di rute**, serta **2.089 kejadian dwell-time (6.402,4 jam idle)** di koridor Jabodetabek (40,8%) dan Sumatera/Lampung (51,0%).\n\n**03 · Audit Kualitas Data Telematika:** Mendeteksi otomatis **17 anomali integritas data** — **6 pengemudi kosong (`-----`)**, **10 unit odometer nol (`0.0 km`)**, dan **1 GPS usang (2025)** — lengkap dengan filter koridor/status interaktif dan ekspor CSV.",
+      "**Merancang Dashboard BI Operasional Armada & Telematika 12 Bulan** dari ekspor telematika multi-periode (`12 workbook Excel / 132 sheet`, Maret 2025 – Februari 2026), difokuskan untuk alur kerja Data Analyst transportasi & manajemen data operasional.\n\n**01 · ETL Multi-Bulan & Sinkronisasi Google Apps Script:** Mengolah sheet `Posisi Aktual`, `Trip Monitoring` (11.941 sub-trip), `jarak tempuh`, `Unit latest data`, serta 5 tingkat durasi parkir (`Parkir 1 Jam` hingga `>5 Jam`), menormalisasi durasi `days HH:MM:SS` dan menganonimkan PII menjadi `UNIT-01..50` serta `DRV-01..43`.\n\n**02 · KPI Operasional & Dwell-Time 12 Bulan:** Memetakan **2.618.431,7 km** total jarak tempuh, **62.189,8 jam berkendara aktif**, dan **25.087 kejadian dwell-time (79.572,0 jam idle)** lengkap dengan Period Switcher (`ALL 12M` atau per bulan), filter koridor/status, serta 4 grafik Chart.js.\n\n**03 · Deteksi Anomali & Ekspor CSV:** Menandai **192 anomali integritas data** selama 12 bulan dengan ekspor CSV satu klik serta skrip Google Apps Script untuk sinkronisasi otomatis ke Google Sheets & Looker Studio.",
     highlights: [
-      "**01 Python ETL & Privacy:** Automated 11-sheet Excel ingestion (`openpyxl`) with full PII anonymization (`UNIT-XX` / `DRV-XX`) and duration normalization.",
-      "**02 Fleet & Dwell-Time BI:** Visualized **49 units**, **214,269.3 km** mileage, **930 trips**, and **2,089 dwell events (6,402.4h idle)** using interactive Chart.js.",
-      "**03 Data Quality Audit:** Flagged **6 missing drivers**, **10 zero-odometer readings**, and **1 stale 2025 GPS coordinate** with one-click CSV export.",
+      "**01 12-Month ETL & Apps Script:** Automated ingestion of 132 Excel sheets across 12 workbooks with deterministic PII masking (`UNIT-01..50` / `DRV-01..43`).",
+      "**02 Fleet & Dwell-Time BI:** Visualized **2,618,431.7 km** mileage, **11,941 sub-trips**, **62,189.8h driving**, and **25,087 dwell events (79,572.0h idle)**.",
+      "**03 Interactive Period & Audit:** Built live `ALL 12M` / monthly switcher, 4 Chart.js analytics views, **192 anomaly flags**, and one-click CSV export.",
     ],
     highlightsId: [
-      "**01 ETL Python & Privasi:** Otomatisasi ekstraksi 11 sheet Excel (`openpyxl`) dengan anonimisasi PII (`UNIT-XX` / `DRV-XX`) dan normalisasi durasi.",
-      "**02 BI Armada & Dwell-Time:** Memvisualisasikan **49 unit**, **214.269,3 km** jarak tempuh, **930 trip**, dan **2.089 kejadian parkir (6.402,4 jam idle)** dengan Chart.js interaktif.",
-      "**03 Audit Kualitas Data:** Menandai **6 driver kosong**, **10 odometer 0.0 km**, dan **1 koordinat GPS usang (2025)** lengkap dengan ekspor CSV.",
+      "**01 ETL 12 Bulan & Apps Script:** Otomatisasi ekstraksi 132 sheet Excel dari 12 workbook bulanan dengan anonimisasi PII deterministik (`UNIT-01..50` / `DRV-01..43`).",
+      "**02 BI Armada & Dwell-Time:** Memvisualisasikan **2.618.431,7 km** jarak tempuh, **11.941 sub-trip**, **62.189,8 jam berkendara**, dan **25.087 kejadian parkir (79.572,0 jam idle)**.",
+      "**03 Filter Periode & Audit:** Menyediakan switcher `ALL 12M` / per bulan, 4 visualisasi Chart.js, deteksi **192 anomali**, dan ekspor CSV satu klik.",
     ],
     result:
-      "Transformed 11 raw telematics Excel sheets into an interactive, privacy-safe KPI dashboard surfacing 6,402.4h idle dwell-time and 17 telemetry anomalies.",
+      "Unified 132 raw telematics Excel sheets (12 months) into a privacy-safe BI dashboard & Apps Script pipeline surfacing 2.61M+ km, 79,572h dwell-time, and 192 anomalies.",
     resultId:
-      "Mengubah 11 sheet Excel telematika mentah menjadi dashboard KPI interaktif yang aman privasi, mengungkap 6.402,4 jam dwell-time & 17 anomali telemetri.",
-    technologies: ["Python", "openpyxl", "ETL Pipeline", "Chart.js", "Data Cleaning", "KPI Dashboard", "Telematics BI"],
+      "Mengintegrasikan 132 sheet Excel telematika mentah (12 bulan) menjadi dashboard BI & pipeline Apps Script aman privasi, mengungkap 2,61 jt+ km, 79.572 jam dwell-time, & 192 anomali.",
+    technologies: ["Python", "openpyxl", "Google Apps Script", "Chart.js", "ETL Pipeline", "Looker Studio", "Telematics BI"],
     category: "Operational Data & Telematics BI",
     categoryId: "Data Operasional & Telematika BI",
     art: "/documentation/evidence-fleet-analytics-kpi.png",
     featured: true,
     links: {
       demo: "/fleet-analytics/",
-      source: "https://github.com/Rizky-777/Portofolio-Rizky",
+      source: "https://github.com/Rizky-777/Fleet-Ops-Telematics-BI",
+      caseStudy: "https://github.com/Rizky-777/Fleet-Ops-Telematics-BI/blob/main/README.md",
+    },
+  },
+  {
+    title: "Fleet Data Governance, Automated Reporting & Maintenance Suite (Apps Script)",
+    titleId: "Tata Kelola Data Armada, Pelaporan Otomatis & Kajian Pemeliharaan (Apps Script)",
+    date: "Mar 2025 – Feb 2026",
+    dateId: "Mar 2025 – Feb 2026",
+    shortDescription:
+      "Google Apps Script + Google Sheets governance & automated reporting platform scoring 50 fleet units (89.0% avg DQ), auditing 192 telemetry anomalies, mapping 4-role RBAC & Accounting/Maintenance BRD, and exporting 3-sheet Excel reports.",
+    shortDescriptionId:
+      "Platform tata kelola data & pelaporan otomatis Google Apps Script + Sheets yang menilai 50 unit armada (rata-rata DQ 89,0%), mengaudit 192 anomali, memetakan matriks RBAC 4 peran & BRD Akuntansi/Pemeliharaan, serta mengekspor laporan Excel 3 sheet.",
+    description:
+      "**Built an Operational Data Governance & Automated Reporting Suite** powered by Google Apps Script (`Code.gs`), structured around enterprise transport SOPs (Data Quality Scoring, RBAC Access Control, System UAT, and Accounting/Maintenance Integration).\n\n**01 · Google Apps Script Automation:** Implemented batch Drive ingestion (`onOpen` custom menu, `processMonthlyInbox`, `buildExecutiveSummary`, `sendWeeklyAnomalyDigest`) with SHA-256/pseudonymous PII masking and automated anomaly alerting.\n\n**02 · Data Quality Scorecard & Anomaly Audit:** Computed unit-level DQ scores across all **50 anonymized units** (averaging **89.0% DQ**), tracking **192 anomaly flags** (unassigned drivers, zero-odometer sensors, stale GPS timestamps) over 12 months (`Mar 2025 – Feb 2026`).\n\n**03 · RBAC Governance, Maintenance Readiness & 3-Sheet Excel:** Mapped a **4-role RBAC matrix** (Admin Sistem, Analis Operasional, Staf Pemeliharaan/Akuntansi, Manajemen), sensor calibration readiness, and generated a downloadable **3-sheet Excel governance report** (`Fleet_Ops_Governance_Report_12M.xlsx`).",
+    descriptionId:
+      "**Membangun Suite Tata Kelola Data Operasional & Pelaporan Otomatis** berbasis Google Apps Script (`Code.gs`), dirancang mengikuti standar SOP operasional transportasi (Skoring Kualitas Data, Kontrol Akses RBAC, UAT Sistem, dan Kajian Aplikasi Akuntansi/Pemeliharaan).\n\n**01 · Otomatisasi Google Apps Script:** Mengimplementasikan ekstraksi batch Google Drive (`onOpen` custom menu, `processMonthlyInbox`, `buildExecutiveSummary`, `sendWeeklyAnomalyDigest`) lengkap dengan penyamaran PII dan notifikasi anomali otomatis.\n\n**02 · Scorecard Kualitas Data & Audit Anomali:** Menghitung skor DQ per unit untuk seluruh **50 unit armada** (rata-rata **89,0% DQ**), memantau **192 temuan anomali** (driver kosong, odometer nol, GPS usang) selama 12 bulan (`Mar 2025 – Feb 2026`).\n\n**03 · Matriks RBAC, Kesiapan Pemeliharaan & Laporan Excel 3 Sheet:** Menyusun **matriks RBAC 4 peran** (Admin Sistem, Analis Operasional, Staf Pemeliharaan/Akuntansi, Manajemen), kesiapan kalibrasi sensor, serta laporan **Excel 3 sheet** siap unduh (`Fleet_Ops_Governance_Report_12M.xlsx`).",
+    highlights: [
+      "**01 Apps Script Pipeline:** Built `Code.gs` automation (`processMonthlyInbox`, `buildExecutiveSummary`, weekly digest) with zero-PII enforcement.",
+      "**02 Data Quality & Maintenance Audit:** Scored **50 units (89.0% avg DQ)** and audited **192 telemetry/sensor anomalies** across 12 consecutive months.",
+      "**03 RBAC & 3-Sheet Excel Reporting:** Delivered a **4-role RBAC governance matrix**, Accounting/Maintenance BRD mapping, and downloadable 3-sheet `.xlsx` report.",
+    ],
+    highlightsId: [
+      "**01 Pipeline Apps Script:** Membangun otomasi `Code.gs` (`processMonthlyInbox`, `buildExecutiveSummary`, ringkasan mingguan) dengan proteksi PII.",
+      "**02 Audit Kualitas Data & Sensor:** Menilai **50 unit (rata-rata DQ 89,0%)** dan mengaudit **192 anomali telemetri/sensor** selama 12 bulan berturut-turut.",
+      "**03 RBAC & Laporan Excel 3 Sheet:** Menyediakan **matriks RBAC 4 peran**, pemetaan kebutuhan aplikasi Akuntansi/Pemeliharaan, dan ekspor Excel 3 sheet.",
+    ],
+    result:
+      "Standardized 12-month fleet governance with 89.0% avg DQ score, 192 audited anomalies, 4-role RBAC SOP, and automated Google Apps Script + 3-sheet Excel reporting.",
+    resultId:
+      "Menstandarkan tata kelola data armada 12 bulan dengan skor DQ rata-rata 89,0%, audit 192 anomali, SOP RBAC 4 peran, serta pelaporan otomatis Apps Script & Excel 3 sheet.",
+    technologies: ["Google Apps Script", "Google Sheets", "Data Governance", "RBAC", "Python", "openpyxl", "Chart.js"],
+    category: "Data Governance & Apps Script",
+    categoryId: "Tata Kelola Data & Apps Script",
+    art: "/documentation/evidence-fleet-governance-kpi.png",
+    featured: true,
+    links: {
+      demo: "/fleet-governance/",
+      source: "https://github.com/Rizky-777/Fleet-Data-Governance-AppsScript",
+      caseStudy: "https://github.com/Rizky-777/Fleet-Data-Governance-AppsScript/blob/main/README.md",
     },
   },
 ];
