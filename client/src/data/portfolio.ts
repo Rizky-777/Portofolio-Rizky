@@ -597,239 +597,83 @@ export const featuredProjects: readonly Project[] = [
     },
   },
   {
-    title: "Web E2E, Accessibility & Performance QA Suite — HGM Fleet Monitoring",
-    titleId: "Suite QA E2E Web, Aksesibilitas & Performa — HGM Fleet Monitoring",
+    title: "Full-Stack QA, API/Load & OWASP Security Suite — HGM Fleet Monitoring",
+    titleId: "Suite QA, API/Load & Keamanan OWASP Terpadu — HGM Fleet Monitoring",
     date: "Dec 2026",
     dateId: "Des 2026",
     shortDescription:
-      "Playwright E2E, multi-role RBAC, WCAG 2.1 axe-core, and Chromium CDP / Lighthouse QA suite with IEEE 829 reports (.md & .docx) and live HTML report demo.",
+      "Unified 3-pillar QA suite: Playwright E2E (11/11), Chromium CDP/Lighthouse 97, axe-core WCAG 2.1, Postman/Newman API (7/7), 10-VU load benchmark (160 req, 0% errors), and OWASP/Nuclei v3.11.1 security audit with IEEE 829 reports & Live HTML Report.",
     shortDescriptionId:
-      "Suite QA Playwright E2E, multi-role RBAC, aksesibilitas WCAG 2.1 axe-core, dan performa Chromium CDP / Lighthouse lengkap dengan laporan standar IEEE 829 (.md & .docx) serta Live HTML Report.",
+      "Suite QA 3-pilar terpadu: Playwright E2E (11/11), Chromium CDP/Lighthouse 97, axe-core WCAG 2.1, API Postman/Newman (7/7), uji beban 10 VU (160 req, 0% error), serta audit keamanan OWASP/Nuclei v3.11.1 lengkap dengan laporan IEEE 829 & Live HTML Report.",
     description:
-      "**Engineered a full-stack Web E2E, Accessibility, and Core Web Vitals QA Suite** targeting the live PT Humala Giat Mandiri Fleet Monitoring System (`TrukKu`).\n\nExecuted **11 automated Playwright tests** across Desktop (`1440×900`) and Mobile (`390×844`) covering Admin, Staf, and Supir roles, Haversine calculation math, **WCAG 2.1 A/AA auditing (`@axe-core/playwright`)**, and **Chromium CDP / Lighthouse metrics** (LCP `528ms–2056ms`, CLS `≤ 0.0167`, 0 console/5xx errors). Documented **6 genuine UI/A11y/SEO defects** in IEEE 829 `TEST_SUMMARY_REPORT`, `TEST_CASES`, and `BUG_REPORT` (`.md` & `.docx`).",
+      "**Engineered a unified 3-pillar Full-Stack QA, API/Load & OWASP Security Suite** targeting the live PT Humala Giat Mandiri Fleet Monitoring System (`TrukKu`).\n\n**01 · E2E, Accessibility & Core Web Vitals:** Executed **11/11 automated Playwright tests** across Desktop (`1440×900`) & Mobile (`390×844`) covering Admin, Staf, and Supir roles, Haversine math, **WCAG 2.1 A/AA (`@axe-core/playwright`)**, and **Chromium CDP / Lighthouse 97** (LCP `528–2056ms`, TTFB `352–453ms`, CLS `≤ 0.0167`, 0 console/5xx errors), documenting **6 real UI/A11y/SEO defects**.\n\n**02 · API & Concurrent Load QA:** Verified **6/6 Playwright `APIRequestContext` contract tests**, **Postman/Newman CLI (7/7 assertions)**, PowerShell latency sampling (80 reqs), k6 script, and **10-VU concurrent load (160 requests, 0% error rate, 13.64–17.21 RPS, P50 ~510ms)**.\n\n**03 · Security & OWASP Audit:** Passed **4/4 Playwright Security checks** (RBAC `403 Forbidden` isolation, `trukku-session` `HttpOnly`/`Secure`/`SameSite=Lax` cookies, CSRF enforcement) and ran **Nuclei v3.11.1 (42 templates, 18 matches, 0 `.git` exposure)**, exposing 6 missing OWASP A05 security headers.",
     descriptionId:
-      "**Merancang Suite QA Web E2E, Aksesibilitas, dan Core Web Vitals** untuk sistem Fleet Monitoring PT Humala Giat Mandiri (`TrukKu`).\n\nMenjalankan **11 pengujian otomatis Playwright** pada Desktop (`1440×900`) & Mobile (`390×844`) mencakup peran Admin, Staf, dan Supir, verifikasi matematis Haversine, **audit WCAG 2.1 A/AA (`@axe-core/playwright`)**, serta **metrik Chromium CDP / Lighthouse** (LCP `528ms–2056ms`, CLS `≤ 0.0167`, 0 error konsol/5xx). Mendokumentasikan **6 temuan bug nyata UI/A11y/SEO** pada laporan IEEE 829 `.md` & `.docx`.",
+      "**Merancang Suite QA, API/Load & Keamanan OWASP Terpadu 3-pilar** untuk sistem Fleet Monitoring PT Humala Giat Mandiri (`TrukKu`).\n\n**01 · E2E, Aksesibilitas & Core Web Vitals:** Menjalankan **11/11 pengujian otomatis Playwright** pada Desktop (`1440×900`) & Mobile (`390×844`) mencakup peran Admin, Staf, dan Supir, verifikasi Haversine, **audit WCAG 2.1 (`@axe-core/playwright`)**, serta **Chromium CDP / Lighthouse 97** (LCP `528–2056ms`, TTFB `352–453ms`, CLS `≤ 0.0167`), mendokumentasikan **6 temuan bug nyata UI/A11y/SEO**.\n\n**02 · QA API & Pengujian Beban:** Memverifikasi **6/6 kontrak API Playwright**, **Postman/Newman CLI (7/7 asersi)**, PowerShell latency sampling (80 request), skrip k6, serta **uji beban konkuren 10 VU (160 request, 0% error rate, 13.64–17.21 RPS, P50 ~510ms)**.\n\n**03 · Audit Keamanan & OWASP:** Lulus **4/4 pengujian keamanan Playwright** (isolasi RBAC `403 Forbidden`, cookie `HttpOnly`/`Secure`, validasi CSRF) dan pemindaian **Nuclei v3.11.1 (42 template, 18 temuan, 0 eksposur `.git`)**, mengungkap 6 header keamanan OWASP A05 yang belum terpasang.",
     highlights: [
-      "**11/11 Playwright tests passed** across Admin, Staf, and Supir multi-role flows (1440×900 & 390×844).",
-      "Captured real **Chromium CDP Core Web Vitals** (TTFB 352–453ms, LCP 528–2056ms, CLS ≤ 0.0167).",
-      "Identified **6 real defects** via `@axe-core/playwright` & Lighthouse (400px mobile overflow, 44 color-contrast nodes, `user-scalable=no`).",
-      "Delivered **IEEE 829 reports** (`TEST_SUMMARY_REPORT`, `TEST_CASES`, `BUG_REPORT`) in `.md` & `.docx` plus Live HTML Report.",
+      "**01 E2E & CWV:** **11/11 Playwright E2E passed** (Admin/Staf/Supir), **Chromium CDP LCP 528–2056ms**, **Lighthouse 97**, axe-core WCAG 2.1 & **6 real bugs** documented.",
+      "**02 API & Load:** **6/6 Playwright API** & **Newman 7/7 assertions passed**; **160 concurrent requests (10 VUs)** with **0% error rate** (13.64–17.21 RPS).",
+      "**03 OWASP Security:** **4/4 Security tests passed** (RBAC 403 isolation, `HttpOnly`/`Secure` cookies, CSRF) + **Nuclei v3.11.1** (42 templates, 18 matches, 6 missing headers).",
+      "Delivered **5 IEEE 829 / QA `.docx` & `.md` reports** in Indonesian thesis format plus **Live Playwright HTML Report**.",
     ],
     highlightsId: [
-      "**11/11 pengujian Playwright lulus** untuk alur multi-role Admin, Staf, dan Supir (1440×900 & 390×844).",
-      "Mengukur **Core Web Vitals Chromium CDP** secara langsung (TTFB 352–453ms, LCP 528–2056ms, CLS ≤ 0.0167).",
-      "Menemukan **6 bug nyata** melalui `@axe-core/playwright` & Lighthouse (overflow mobile 400px, 44 node kontras warna, `user-scalable=no`).",
-      "Menghasilkan **laporan standar IEEE 829** (`.md` & `.docx`) beserta Live HTML Report interaktif.",
+      "**01 E2E & CWV:** **11/11 Playwright E2E lulus** (Admin/Staf/Supir), **Chromium CDP LCP 528–2056ms**, **Lighthouse 97**, axe-core WCAG 2.1 & **6 bug nyata** terdokumentasi.",
+      "**02 API & Load:** **6/6 API Playwright** & **Newman 7/7 asersi lulus**; **160 request konkuren (10 VU)** dengan **0% error rate** (13.64–17.21 RPS).",
+      "**03 Keamanan OWASP:** **4/4 pengujian keamanan lulus** (isolasi RBAC 403, cookie `HttpOnly`/`Secure`, CSRF) + **Nuclei v3.11.1** (42 template, 18 temuan, 6 header hilang).",
+      "Menghasilkan **5 laporan QA `.docx` & `.md`** berstandar IEEE 829 format skripsi Indonesia beserta **Live Playwright HTML Report**.",
     ],
     result:
-      "100% automated E2E suite pass rate (11/11) with 6 actionable UI/A11y/SEO defects documented and live Playwright HTML report deployed.",
+      "100% E2E (11/11), API (6/6, Newman 7/7), Load (160 req / 0% errors), and Security (4/4) pass rate with 6 UI/A11y bugs & 18 Nuclei findings documented.",
     resultId:
-      "Tingkat kelulusan suite E2E 100% (11/11) dengan 6 temuan bug UI/A11y/SEO tervalidasi dan laporan HTML Playwright aktif.",
-    technologies: ["Playwright", "Chromium CDP", "axe-core", "Lighthouse", "IEEE 829", "TypeScript", "WCAG 2.1"],
-    category: "QA Engineering & E2E Automation",
-    categoryId: "QA Engineering & Otomasi E2E",
+      "Tingkat kelulusan 100% E2E (11/11), API (6/6, Newman 7/7), Load (160 req / 0% error), dan Security (4/4) dengan 6 bug UI/A11y & 18 temuan Nuclei terdokumentasi.",
+    technologies: ["Playwright", "Chromium CDP", "axe-core", "Lighthouse", "Postman", "Newman", "k6", "OWASP Top 10", "Nuclei", "IEEE 829"],
+    category: "Full-Stack QA, API/Load & Security",
+    categoryId: "QA Terpadu, API/Load & Keamanan",
     art: "/documentation/evidence-hgm-e2e-qa.png",
     featured: true,
     links: {
-      demo: "/qa-report/index.html",
-      source: "https://github.com/Rizky-777/HGM-Fleet-QA-Suite/tree/main/01-e2e-ui-qa",
-      caseStudy: "https://github.com/Rizky-777/HGM-Fleet-QA-Suite/blob/main/01-e2e-ui-qa/TEST_SUMMARY_REPORT.md",
+      demo: "/qa-report/",
+      source: "https://github.com/Rizky-777/HGM-Fleet-QA-Suite",
+      caseStudy: "https://github.com/Rizky-777/HGM-Fleet-QA-Suite/blob/main/README.md",
     },
   },
   {
-    title: "Automated API & Load Testing Suite — HGM Fleet Monitoring",
-    titleId: "Suite Pengujian API Otomatis & Load Testing — HGM Fleet Monitoring",
+    title: "Full-Stack QA, API/Load & OWASP Security Suite — ZiuLabs Digital Catalog",
+    titleId: "Suite QA, API/Load & Keamanan OWASP Terpadu — Katalog Digital ZiuLabs",
     date: "Dec 2026",
     dateId: "Des 2026",
     shortDescription:
-      "Postman/Newman CLI, Playwright APIRequestContext, PowerShell latency sampler, and 10-VU concurrent load benchmark (160 req, 0% errors, 13.64–17.21 RPS).",
+      "Unified 3-pillar QA suite: Playwright E2E (10/10 across 26 SKUs), axe-core WCAG 2.1, Chromium CDP CWV, Playwright API (6/6), Newman (9/9), 10-VU load (160 req, 42.49 RPS, 0% errors), and Nuclei v3.11.1 OWASP audit.",
     shortDescriptionId:
-      "Pengujian kontrak API dengan Postman/Newman CLI, Playwright APIRequestContext, PowerShell latency sampler, dan benchmark beban 10 VU (160 request, 0% error, 13.64–17.21 RPS).",
+      "Suite QA 3-pilar terpadu: Playwright E2E (10/10 pada 26 SKU), axe-core WCAG 2.1, Chromium CDP CWV, API Playwright (6/6), Newman (9/9), uji beban 10 VU (160 req, 42.49 RPS, 0% error), serta audit OWASP Nuclei v3.11.1.",
     description:
-      "**Built an automated API contract and concurrent load testing suite** for PT Humala Giat Mandiri's Fleet Monitoring System.\n\nCombined **Playwright `APIRequestContext` (6/6 passed)**, **Postman Collection v2.1 via Newman CLI (6/7 assertions passed)**, **PowerShell `.ps1` latency sampling (80 requests)**, a **k6 load script** for CI, and a **Node.js 10-VU concurrent load runner (160 requests, 0% error rate, 13.64–17.21 RPS, P50 ~510ms, P95 1.43s–1.76s)**.",
+      "**Engineered a unified 3-pillar Full-Stack QA, API/Load & OWASP Security Suite** targeting the live ZiuLabs Digital Catalog (`https://ziulabs.biz.id/catalog/`).\n\n**01 · E2E, Accessibility & Core Web Vitals:** Executed **10/10 automated Playwright tests** across Desktop (`1440×900`) & Mobile (`390×844`) verifying all **26 SKUs**, 6 category tabs, `#catalog-search` & `Cmd+K` palette, auth-gate redirect, checkout modal CSRF, and Clerk Google OAuth initiation. Measured **Chromium CDP CWV** (TTFB `244ms`, FCP/LCP `664ms`, CLS `0.0017`, 0px mobile overflow) and uncovered **6 defects** via `@axe-core/playwright` & DOM checks.\n\n**02 · API & Concurrent Load QA:** Verified **6/6 Playwright `APIRequestContext` contract tests**, **Postman/Newman CLI (9/9 assertions, avg 306ms)**, PowerShell latency sampling (60 reqs), k6 script, and **10-VU concurrent load (160 requests, 42.49 RPS, 0.00% error rate, P50 204.89ms, P95 449.38ms)**.\n\n**03 · Security & OWASP Audit:** Passed **4/4 Playwright OWASP checks** and **Nuclei v3.11.1 (42 templates, 22 matches)**, confirming 0 `.git`/`.env` exposures & 0 Reflected XSS while exposing TLS 1.0/1.1 weak CBC suites, 10 missing HTTP security headers, HTTP login downgrade, and meta CSP blocking Clerk JS.",
     descriptionId:
-      "**Membangun suite pengujian kontrak API otomatis dan uji beban konkuren** untuk sistem Fleet Monitoring PT Humala Giat Mandiri.\n\nMenggabungkan **Playwright `APIRequestContext` (6/6 lulus)**, **Postman Collection via Newman CLI (6/7 asersi lulus)**, **PowerShell `.ps1` latency sampler (80 request)**, **skrip k6**, serta **load runner konkuren 10 VU (160 request, 0% error, 13.64–17.21 RPS, P50 ~510ms, P95 1.43s–1.76s)**.",
+      "**Merancang Suite QA, API/Load & Keamanan OWASP Terpadu 3-pilar** pada Katalog Digital ZiuLabs (`https://ziulabs.biz.id/catalog/`).\n\n**01 · E2E, Aksesibilitas & Core Web Vitals:** Menjalankan **10/10 pengujian otomatis Playwright** pada Desktop (`1440×900`) & Mobile (`390×844`) memverifikasi **26 SKU**, 6 tab kategori, pencarian `Cmd+K`, pengalihan auth-gate, validasi CSRF modal checkout, dan inisiasi Clerk Google OAuth. Mengukur **Chromium CDP CWV** (TTFB `244ms`, FCP/LCP `664ms`, CLS `0.0017`, 0px overflow) serta mengungkap **6 cacat nyata** melalui `@axe-core/playwright`.\n\n**02 · QA API & Pengujian Beban:** Memverifikasi **6/6 kontrak API Playwright**, **Postman/Newman CLI (9/9 asersi, rata-rata 306ms)**, PowerShell sampling (60 req), skrip k6, serta **uji beban konkuren 10 VU (160 request, 42.49 RPS, 0.00% error, P50 204.89ms, P95 449.38ms)**.\n\n**03 · Audit Keamanan & OWASP:** Lulus **4/4 pengujian OWASP Playwright** dan **Nuclei v3.11.1 (42 template, 22 temuan)**, memastikan 0 eksposur `.git`/`.env` & 0 Reflected XSS sekaligus mengungkap TLS 1.0/1.1 CBC, 10 header keamanan hilang, downgrade HTTP login, serta meta CSP yang memblokir Clerk JS.",
     highlights: [
-      "**6/6 Playwright API contract tests passed** verifying auth guards, 404/405 handling, and authenticated Filament routes.",
-      "Executed **Postman Collection via Newman CLI** (5 requests, 6/7 assertions passed, avg 879ms).",
-      "Ran **160 concurrent requests (10 VUs)** achieving **13.64–17.21 RPS** with **0.00% error rate**.",
-      "Delivered `API_LOAD_TEST_REPORT` in `.md` & `.docx` with matplotlib latency percentile charts.",
+      "**01 E2E & CWV:** **10/10 Playwright E2E passed** (26 SKUs, `Cmd+K`, checkout modal), **axe-core WCAG 2.1** (71 contrast nodes), **Chromium CDP** (LCP `664ms`, CLS `0.0017`, 0px overflow).",
+      "**02 API & Load:** **6/6 Playwright API** & **Newman 9/9 assertions passed**; **160 concurrent requests (10 VUs)** at **42.49 RPS** with **0.00% error rate**.",
+      "**03 OWASP Security:** **4/4 Security tests** + **Nuclei v3.11.1** (42 templates, **22 matches** incl. TLS 1.0/1.1 & **10 missing headers**), HTTP login downgrade & meta CSP mismatch.",
+      "Delivered **5 IEEE 829 / QA `.docx`, `.md` & `.txt` reports** in Indonesian thesis format plus **Live Playwright HTML Report**.",
     ],
     highlightsId: [
-      "**6/6 pengujian kontrak API Playwright lulus** memverifikasi auth guard, 404/405, dan rute terautentikasi.",
-      "Menjalankan **Postman Collection via Newman CLI** (5 request, 6/7 asersi lulus, rata-rata 879ms).",
-      "Menjalankan **160 request konkuren (10 VU)** dengan throughput **13.64–17.21 RPS** dan **0.00% error**.",
-      "Menghasilkan `API_LOAD_TEST_REPORT` (`.md` & `.docx`) lengkap dengan grafik persentil latensi.",
+      "**01 E2E & CWV:** **10/10 Playwright E2E lulus** (26 SKU, `Cmd+K`, modal checkout), **axe-core WCAG 2.1** (71 node kontras), **Chromium CDP** (LCP `664ms`, CLS `0.0017`, 0px overflow).",
+      "**02 API & Load:** **6/6 API Playwright** & **Newman 9/9 asersi lulus**; **160 request konkuren (10 VU)** mencapai **42.49 RPS** dengan **0.00% error rate**.",
+      "**03 Keamanan OWASP:** **4/4 pengujian keamanan** + **Nuclei v3.11.1** (42 template, **22 temuan** termasuk TLS 1.0/1.1 & **10 header hilang**), downgrade HTTP login & kesalahan meta CSP.",
+      "Menghasilkan **5 laporan QA `.docx`, `.md` & `.txt`** berstandar IEEE 829 format skripsi Indonesia beserta **Live Playwright HTML Report**.",
     ],
     result:
-      "Verified 0% error rate under 10-VU concurrent load (160 requests) and full API contract compliance across public and authenticated routes.",
+      "100% E2E (10/10), API (6/6, Newman 9/9), Load (42.49 RPS / 0% errors), and Security (4/4) pass rate with 6 UI/A11y/CSP defects & 22 Nuclei findings documented.",
     resultId:
-      "Terbukti 0% error rate pada beban konkuren 10 VU (160 request) serta kepatuhan kontrak API penuh.",
-    technologies: ["Postman", "Newman", "Playwright API", "k6", "PowerShell", "Load Testing", "Node.js"],
-    category: "API & Performance Load QA",
-    categoryId: "QA API & Pengujian Beban",
-    art: "/documentation/evidence-hgm-api-load.png",
-    featured: true,
-    links: {
-      source: "https://github.com/Rizky-777/HGM-Fleet-QA-Suite/tree/main/02-api-load-qa",
-      caseStudy: "https://github.com/Rizky-777/HGM-Fleet-QA-Suite/blob/main/02-api-load-qa/API_LOAD_TEST_REPORT.md",
-    },
-  },
-  {
-    title: "Web Security & OWASP QA Audit Suite — HGM Fleet Monitoring",
-    titleId: "Suite Audit Keamanan Web & OWASP QA — HGM Fleet Monitoring",
-    date: "Dec 2026",
-    dateId: "Des 2026",
-    shortDescription:
-      "OWASP Top 10 & Nuclei v3.11.1 security audit covering Chromium CDP cookie flags, HTTP security headers, CSRF enforcement, RBAC 403 isolation, and PowerShell .ps1 scanning.",
-    shortDescriptionId:
-      "Audit keamanan OWASP Top 10 & Nuclei v3.11.1 mencakup atribut cookie Chromium CDP, HTTP security headers, validasi CSRF, isolasi RBAC 403, dan skrip PowerShell .ps1.",
-    description:
-      "**Conducted a live OWASP Top 10 security & access control audit** against PT Humala Giat Mandiri's Fleet Monitoring System.\n\nVerified **session cookie hardening** via Chromium CDP (`trukku-session` `HttpOnly: true`, `Secure: true`, `SameSite: Lax`), confirmed **RBAC isolation (OWASP A01)** blocking cross-role escalation (`staf` → `/users` and `supir` → `/hgm-masuk/*` returned **403 Forbidden**), and exposed **6 missing HTTP Security Headers (OWASP A05)** plus unauthenticated `/driver/dashboard` → `/login` redirect mismatch.",
-    descriptionId:
-      "**Melaksanakan audit keamanan OWASP Top 10 & kontrol akses** pada sistem Fleet Monitoring PT Humala Giat Mandiri.\n\nMemverifikasi **keamanan cookie sesi** via Chromium CDP (`trukku-session` `HttpOnly: true`, `Secure: true`, `SameSite: Lax`), memastikan **isolasi RBAC (OWASP A01)** memblokir akses lintas peran dengan **403 Forbidden**, serta mengidentifikasi **6 HTTP Security Headers yang belum terpasang (OWASP A05)**.",
-    highlights: [
-      "**4/4 Playwright Security tests passed**: CDP cookie audit, CSRF check, RBAC 403 isolation, and redirect audit.",
-      "Confirmed **RBAC isolation (OWASP A01)** with HTTP 403 Forbidden on all cross-role escalation attempts.",
-      "Detected **6+ missing OWASP A05 Security Headers** (`HSTS`, `CSP`, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`) via PowerShell & **Nuclei v3.11.1** (42 templates, 18 matches, 0 `.git` exposure).",
-      "Documented local CLI readiness (`SonarQube`, `TestMu AI`, `Rook`) and remediation steps in `.md` & `.docx`.",
-    ],
-    highlightsId: [
-      "**4/4 pengujian keamanan Playwright lulus**: audit cookie CDP, cek CSRF, isolasi RBAC 403, dan audit redirect.",
-      "Memastikan **isolasi RBAC (OWASP A01)** mengembalikan HTTP 403 Forbidden pada akses lintas peran.",
-      "Mendeteksi **6+ OWASP A05 Security Headers yang belum terpasang** melalui PowerShell & **Nuclei v3.11.1** (42 template, 18 temuan, 0 eksposur `.git`).",
-      "Mendokumentasikan status kesiapan CLI (`SonarQube`, `TestMu AI`, `Rook`) serta rekomendasi mitigasi (`.md` & `.docx`).",
-    ],
-    result:
-      "100% RBAC 403 enforcement and HttpOnly/Secure session cookies verified; 6 missing security headers and redirect anomalies documented for hardening.",
-    resultId:
-      "Penegakan RBAC 403 dan cookie HttpOnly/Secure terverifikasi 100%; 6 header keamanan yang hilang terdokumentasi untuk hardening.",
-    technologies: ["OWASP Top 10", "Nuclei", "Playwright", "Chromium CDP", "PowerShell", "RBAC", "CSRF", "Cookie Security"],
-    category: "Web Security & OWASP QA",
-    categoryId: "Keamanan Web & Audit OWASP",
-    art: "/documentation/evidence-hgm-security-owasp.png",
-    featured: true,
-    links: {
-      source: "https://github.com/Rizky-777/HGM-Fleet-QA-Suite/tree/main/03-security-owasp-qa",
-      caseStudy: "https://github.com/Rizky-777/HGM-Fleet-QA-Suite/blob/main/03-security-owasp-qa/SECURITY_AUDIT_REPORT.md",
-    },
-  },
-  {
-    title: "Web E2E, Accessibility & Performance QA Suite — ZiuLabs Digital Catalog",
-    titleId: "Suite QA E2E Web, Aksesibilitas & Performa — ZiuLabs Digital Catalog",
-    date: "Dec 2026",
-    dateId: "Des 2026",
-    shortDescription:
-      "Playwright E2E (10/10 passed), 26-SKU catalog & Cmd+K search verification, WCAG 2.1 axe-core audit, Chromium CDP Core Web Vitals, IEEE 829 reports (.md/.docx/.txt), and Live HTML Report.",
-    shortDescriptionId:
-      "Suite QA Playwright E2E (10/10 lulus), verifikasi 26 SKU katalog & pencarian Cmd+K, audit WCAG 2.1 axe-core, Chromium CDP Core Web Vitals, laporan IEEE 829 (.md/.docx/.txt), dan Live HTML Report.",
-    description:
-      "**Engineered a full-stack Web E2E, Accessibility, and Core Web Vitals QA Suite** targeting the live ZiuLabs Digital Catalog (`https://ziulabs.biz.id/catalog/`).\n\nExecuted **10 automated Playwright tests** across Desktop (`1440×900`) and Mobile (`390×844`) verifying all **26 SKUs** (1 in-stock + 25 sold-out WhatsApp CTAs), 6 category filters, `#catalog-search` & `Cmd+K` palette, unauthenticated add-to-cart auth-gate redirect, checkout modal CSRF/validation, and Clerk Google OAuth initiation (post-login gated by External Google OAuth Gate). Measured **Chromium CDP Core Web Vitals** (TTFB `244ms`, FCP/LCP `664ms`, CLS `0.0017`, 0px mobile overflow) and documented **6 genuine defects** (CSP blocking Clerk JS, HTTP login downgrade, 4 WCAG 2.1 violations, duplicate SKU `CR-ADB-12M`) in IEEE 829 `.md`, `.docx`, and `.txt` reports.",
-    descriptionId:
-      "**Merancang Suite QA Web E2E, Aksesibilitas, dan Core Web Vitals** pada ZiuLabs Digital Catalog (`https://ziulabs.biz.id/catalog/`).\n\nMenjalankan **10 pengujian otomatis Playwright** pada Desktop (`1440×900`) & Mobile (`390×844`) yang memverifikasi **26 SKU** (1 tersedia + 25 CTA WhatsApp stok habis), 6 filter kategori, pencarian `#catalog-search` & palette `Cmd+K`, pengalihan auth-gate keranjang, validasi & token CSRF modal checkout, serta inisiasi Clerk Google OAuth. Mengukur **Core Web Vitals Chromium CDP** (TTFB `244ms`, FCP/LCP `664ms`, CLS `0.0017`, 0px overflow mobile) dan mendokumentasikan **6 temuan bug nyata** pada laporan IEEE 829 `.md`, `.docx`, dan `.txt`.",
-    highlights: [
-      "**10/10 Playwright E2E tests passed** across 26 SKUs, 6 category tabs, `Cmd+K` search, checkout modal, and WhatsApp CTAs.",
-      "Measured **Chromium CDP Core Web Vitals** (TTFB `244ms`, FCP/LCP `664ms`, CLS `0.0017`, 0px overflow at `390px` & `1440px`).",
-      "Uncovered **6 genuine defects** including CSP blocking `clerk.ziulabs.biz.id`, HTTP login redirect downgrade, 4 WCAG 2.1 rules (`71` contrast nodes), and duplicate SKU `CR-ADB-12M`.",
-      "Delivered **IEEE 829 reports** (`TEST_SUMMARY_REPORT`, `TEST_CASES`, `BUG_REPORT`) in `.md`, `.docx`, and `.txt` plus Live HTML Report.",
-    ],
-    highlightsId: [
-      "**10/10 pengujian Playwright E2E lulus** mencakup 26 SKU, 6 tab kategori, pencarian `Cmd+K`, modal checkout, dan CTA WhatsApp.",
-      "Mengukur **Core Web Vitals Chromium CDP** (TTFB `244ms`, FCP/LCP `664ms`, CLS `0.0017`, 0px overflow di `390px` & `1440px`).",
-      "Menemukan **6 cacat nyata** termasuk pemblokiran CSP terhadap `clerk.ziulabs.biz.id`, penurunan protokol ke HTTP saat login, 4 pelanggaran WCAG 2.1 (`71` node kontras), dan duplikasi SKU `CR-ADB-12M`.",
-      "Menghasilkan **laporan standar IEEE 829** dalam format `.md`, `.docx`, dan `.txt` beserta Live HTML Report interaktif.",
-    ],
-    result:
-      "100% automated E2E suite pass rate (10/10) with 6 actionable UI/A11y/CSP/data defects documented and live Playwright HTML report deployed.",
-    resultId:
-      "Tingkat kelulusan suite E2E 100% (10/10) dengan 6 temuan cacat UI/A11y/CSP/data terdokumentasi dan Live HTML Report aktif.",
-    technologies: ["Playwright", "Chromium CDP", "axe-core", "IEEE 829", "TypeScript", "WCAG 2.1", "Matplotlib"],
-    category: "QA Engineering & E2E Automation",
-    categoryId: "QA Engineering & Otomasi E2E",
+      "Tingkat kelulusan 100% E2E (10/10), API (6/6, Newman 9/9), Load (42.49 RPS / 0% error), dan Security (4/4) dengan 6 cacat UI/A11y/CSP & 22 temuan Nuclei terdokumentasi.",
+    technologies: ["Playwright", "Chromium CDP", "axe-core", "Postman", "Newman", "k6", "OWASP Top 10", "Nuclei", "IEEE 829"],
+    category: "Full-Stack QA, API/Load & Security",
+    categoryId: "QA Terpadu, API/Load & Keamanan",
     art: "/documentation/evidence-ziulabs-e2e-qa.jpg",
     featured: true,
     links: {
       demo: "/qa-report-ziulabs/",
-      source: "https://github.com/Rizky-777/ZiuLabs-Catalog-QA-Suite/tree/main/01-e2e-ui-qa",
-      caseStudy: "https://github.com/Rizky-777/ZiuLabs-Catalog-QA-Suite/blob/main/01-e2e-ui-qa/TEST_SUMMARY_REPORT.md",
-    },
-  },
-  {
-    title: "Automated API & Load Testing Suite — ZiuLabs Digital Catalog",
-    titleId: "Suite Pengujian API Otomatis & Load Testing — ZiuLabs Digital Catalog",
-    date: "Dec 2026",
-    dateId: "Des 2026",
-    shortDescription:
-      "Playwright APIRequestContext (6/6), Postman/Newman CLI (9/9 assertions), PowerShell latency sampler (60 req), and 10-VU concurrent load benchmark (160 req, 42.49 RPS, 0% errors).",
-    shortDescriptionId:
-      "Playwright APIRequestContext (6/6), Postman/Newman CLI (9/9 asersi), PowerShell latency sampler (60 req), dan benchmark beban konkuren 10 VU (160 req, 42.49 RPS, 0% error).",
-    description:
-      "**Built an automated API contract and concurrent load testing suite** for the ZiuLabs Digital Catalog (`https://ziulabs.biz.id`).\n\nCombined **Playwright `APIRequestContext` (6/6 passed)**, **Postman Collection v2.1 via Newman CLI (5 requests, 9/9 assertions passed, avg 306ms)**, **PowerShell `.ps1` sequential latency sampling (60 requests across 4 endpoints, avg 215.87–246.13ms)**, a **k6 load script**, and a **Node.js 10-VU concurrent load runner (160 requests, 42.49 RPS, 0.00% error rate, P50 204.89ms, P95 449.38ms)**.",
-    descriptionId:
-      "**Membangun suite pengujian kontrak API otomatis dan uji beban konkuren** untuk ZiuLabs Digital Catalog (`https://ziulabs.biz.id`).\n\nMenggabungkan **Playwright `APIRequestContext` (6/6 lulus)**, **Postman Collection via Newman CLI (5 request, 9/9 asersi lulus, rata-rata 306ms)**, **PowerShell `.ps1` sequential latency sampler (60 request pada 4 endpoint, rata-rata 215.87–246.13ms)**, **skrip k6**, serta **load runner konkuren 10 VU (160 request, 42.49 RPS, 0.00% error, P50 204.89ms, P95 449.38ms)**.",
-    highlights: [
-      "**6/6 Playwright API contract tests passed** verifying `/catalog/`, `/`, `/dashboard/`, `/api/checkout.php`, and 404 boundaries.",
-      "Executed **Postman Collection via Newman CLI** (5 requests, **9/9 assertions passed**, avg `306ms`).",
-      "Ran **160 concurrent requests (10 VUs)** achieving **42.49 RPS** with **0.00% error rate** (`P50 204.89ms`, `P95 449.38ms`).",
-      "Delivered `API_LOAD_TEST_REPORT` in `.md`, `.docx`, and `.txt` with matplotlib latency percentile charts.",
-    ],
-    highlightsId: [
-      "**6/6 pengujian kontrak API Playwright lulus** memverifikasi `/catalog/`, `/`, `/dashboard/`, `/api/checkout.php`, dan batas 404.",
-      "Menjalankan **Postman Collection via Newman CLI** (5 request, **9/9 asersi lulus**, rata-rata `306ms`).",
-      "Menjalankan **160 request konkuren (10 VU)** dengan throughput **42.49 RPS** dan **0.00% error** (`P50 204.89ms`, `P95 449.38ms`).",
-      "Menghasilkan `API_LOAD_TEST_REPORT` (`.md`, `.docx`, `.txt`) lengkap dengan grafik persentil latensi.",
-    ],
-    result:
-      "Verified 0% error rate under 10-VU concurrent load (160 requests, 42.49 RPS) and 100% Postman/Newman & Playwright API contract pass rate.",
-    resultId:
-      "Terbukti 0% error rate pada beban konkuren 10 VU (160 request, 42.49 RPS) serta kelulusan 100% kontrak API.",
-    technologies: ["Postman", "Newman", "Playwright API", "k6", "PowerShell", "Load Testing", "Node.js"],
-    category: "API & Performance Load QA",
-    categoryId: "QA API & Pengujian Beban",
-    art: "/documentation/evidence-ziulabs-api-load.png",
-    featured: true,
-    links: {
-      source: "https://github.com/Rizky-777/ZiuLabs-Catalog-QA-Suite/tree/main/02-api-load-qa",
-      caseStudy: "https://github.com/Rizky-777/ZiuLabs-Catalog-QA-Suite/blob/main/02-api-load-qa/API_LOAD_TEST_REPORT.md",
-    },
-  },
-  {
-    title: "Web Security & OWASP QA Audit Suite — ZiuLabs Digital Catalog",
-    titleId: "Suite Audit Keamanan Web & OWASP QA — ZiuLabs Digital Catalog",
-    date: "Dec 2026",
-    dateId: "Des 2026",
-    shortDescription:
-      "OWASP Top 10 & Nuclei v3.11.1 security audit (42 templates, 22 matches) covering Chromium CDP cookie flags, 10 missing HTTP security headers, HTTP login downgrade, and meta CSP mismatch.",
-    shortDescriptionId:
-      "Audit keamanan OWASP Top 10 & Nuclei v3.11.1 (42 template, 22 temuan) mencakup atribut cookie Chromium CDP, 10 HTTP security headers yang hilang, downgrade HTTP login, dan kesalahan meta CSP.",
-    description:
-      "**Conducted a live OWASP Top 10 & Nuclei v3.11.1 security audit** against ZiuLabs Digital Catalog (`https://ziulabs.biz.id/catalog/`).\n\nExecuted **Nuclei v3.11.1** (`nuclei-templates v10.5.3`, 42 signed templates, 11.34s, 22 matches) alongside **4/4 Playwright OWASP checks** and Chromium CDP cookie inspection. Verified 0 sensitive file exposures (`.git/config`, `.env`, `phpinfo.php`, `composer.json`) and 0 reflected XSS, while uncovering **HTTPS-to-HTTP downgrade on `/auth/login.php`**, **meta CSP blocking `clerk.ziulabs.biz.id`**, **10 missing HTTP security headers**, and **TLS 1.0/1.1 weak CBC cipher suites**.",
-    descriptionId:
-      "**Melaksanakan audit keamanan OWASP Top 10 & Nuclei v3.11.1** pada ZiuLabs Digital Catalog (`https://ziulabs.biz.id/catalog/`).\n\nMenjalankan **Nuclei v3.11.1** (`nuclei-templates v10.5.3`, 42 template, 11.34 detik, 22 temuan) bersama **4/4 pengujian OWASP Playwright** dan inspeksi cookie Chromium CDP. Memastikan 0 eksposur berkas sensitif dan 0 Reflected XSS, sekaligus mengungkap **downgrade HTTPS ke HTTP pada `/auth/login.php`**, **meta CSP memblokir `clerk.ziulabs.biz.id`**, **10 HTTP security headers hilang**, serta **cipher TLS 1.0/1.1 CBC**.",
-    highlights: [
-      "**Nuclei v3.11.1** (42 signed templates, 11.34s, 22 matches): detected TLS 1.0/1.1 weak CBC suites & 10 missing HTTP security headers.",
-      "**4/4 Playwright OWASP checks passed**: exposed HTTP login redirect downgrade (`http://ziulabs.biz.id/auth/login.php`) and meta CSP blocking Clerk JS.",
-      "Audited Chromium CDP cookies (`__test`, `csrf_token`) missing `Secure` and `HttpOnly` flags.",
-      "Verified **0 `.git`/`.env` exposures** and **0 Reflected XSS**; delivered `SECURITY_AUDIT_REPORT` in `.md`, `.docx`, and `.txt`.",
-    ],
-    highlightsId: [
-      "**Nuclei v3.11.1** (42 template, 11.34s, 22 temuan): mendeteksi cipher TLS 1.0/1.1 CBC & 10 HTTP security headers hilang.",
-      "**4/4 pengujian OWASP Playwright lulus**: mengungkap downgrade HTTP pada pengalihan login dan meta CSP yang memblokir Clerk JS.",
-      "Mengaudit cookie Chromium CDP (`__test`, `csrf_token`) yang belum memiliki flag `Secure` dan `HttpOnly`.",
-      "Memastikan **0 eksposur `.git`/`.env`** dan **0 Reflected XSS**; menyusun `SECURITY_AUDIT_REPORT` dalam `.md`, `.docx`, dan `.txt`.",
-    ],
-    result:
-      "0 sensitive file exposures and 0 reflected XSS verified; critical HTTP login downgrade, CSP misconfiguration, and 10 missing security headers documented.",
-    resultId:
-      "0 eksposur berkas sensitif dan 0 Reflected XSS terverifikasi; temuan downgrade HTTP login, kesalahan CSP, dan 10 header keamanan terdokumentasi.",
-    technologies: ["OWASP Top 10", "Nuclei", "Playwright", "Chromium CDP", "PowerShell", "CSP", "TLS", "Cookie Security"],
-    category: "Web Security & OWASP QA",
-    categoryId: "Keamanan Web & Audit OWASP",
-    art: "/documentation/evidence-ziulabs-security-owasp.png",
-    featured: true,
-    links: {
-      source: "https://github.com/Rizky-777/ZiuLabs-Catalog-QA-Suite/tree/main/03-security-owasp-qa",
-      caseStudy: "https://github.com/Rizky-777/ZiuLabs-Catalog-QA-Suite/blob/main/03-security-owasp-qa/SECURITY_AUDIT_REPORT.md",
+      source: "https://github.com/Rizky-777/ZiuLabs-Catalog-QA-Suite",
+      caseStudy: "https://github.com/Rizky-777/ZiuLabs-Catalog-QA-Suite/blob/main/README.md",
     },
   },
 ];
