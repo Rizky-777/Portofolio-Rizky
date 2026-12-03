@@ -2073,7 +2073,12 @@ export default function Home() {
                               rel="noreferrer"
                               className="inline-flex items-center gap-1 rounded border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-800 px-2 py-1 text-[0.65rem] font-semibold text-neutral-800 dark:text-neutral-200 shadow-2xs transition hover:border-neutral-900 hover:text-neutral-950 dark:hover:border-neutral-400 dark:hover:text-white"
                             >
-                              {project.links.demo.includes("journal.eng.unila.ac.id") ? (
+                              {project.links.demoLabel ? (
+                                <>
+                                  <ExternalLink className="h-3 w-3 shrink-0 text-amber-600" />
+                                  <span>{project.links.demoLabel}</span>
+                                </>
+                              ) : project.links.demo.includes("journal.eng.unila.ac.id") ? (
                                 <>
                                   <FileText className="h-3 w-3 shrink-0 text-emerald-600" />
                                   <span>Jurnal JITET</span>

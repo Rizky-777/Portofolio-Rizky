@@ -349,7 +349,7 @@ export type Project = {
   categoryId?: string;
   art?: string;
   featured?: boolean;
-  links?: { caseStudy?: string; demo?: string; source?: string; journal?: string };
+  links?: { caseStudy?: string; demo?: string; demoLabel?: string; source?: string; journal?: string };
   isPrivate?: boolean;
 };
 
@@ -474,6 +474,7 @@ export const featuredProjects: readonly Project[] = [
     featured: true,
     links: {
       demo: "https://drive.google.com/file/d/1EzhtCif_9c9gPz52hkzDy69sVKJ0uqqW/view?usp=sharing",
+      demoLabel: "Colab",
       source: "https://github.com/Rizky-777/NLP-Sentiment-Analysis-IBM-Pijak",
     },
   },
@@ -847,6 +848,7 @@ export const otherProjects: readonly Project[] = [
     art: "/documentation/evidence-gamesales-eda.png",
     links: {
       demo: "https://drive.google.com/file/d/1gkc08R903gNK8yPVXXCIvV0Nq8n_SIIu/view?usp=sharing",
+      demoLabel: "Colab",
       source: "https://drive.google.com/drive/folders/1HoJPFZtOs8fSPc6kOV2Gw_VJVbuEE8C5?usp=sharing",
     },
   },
@@ -1068,6 +1070,7 @@ export const otherProjects: readonly Project[] = [
     art: "/documentation/evidence-deeplearning-animal.png",
     links: {
       demo: "https://drive.google.com/file/d/178uZzFpfxhrtc5myfgnwYVenwHydT8yb/view?usp=sharing",
+      demoLabel: "Colab",
       source: "https://github.com/Rizky-777/Projek-Deep-Learning-Klasifikasi-Gambar-",
     },
   },
@@ -1100,6 +1103,7 @@ export const otherProjects: readonly Project[] = [
     art: "/documentation/evidence-clustering.png",
     links: {
       demo: "https://drive.google.com/file/d/1-9p2KJyLAcfDtcx_K8lj33rC0aBBSWiF/view?usp=sharing",
+      demoLabel: "Colab",
       source: "https://github.com/Rizky-777/Proyek-Clustering-Classification-Pijak",
     },
   },
