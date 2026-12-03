@@ -21,7 +21,11 @@
   ],
   "rewrites": [
     {
-      "source": "/((?!assets/|certificates/|documentation/|.*\\..*).*)",
+      "source": "/data/(.*)",
+      "destination": "/qa-report/data/$1"
+    },
+    {
+      "source": "/((?!assets/|certificates/|documentation/|qa-report/|.*\\..*).*)",
       "destination": "/index.html"
     }
   ]
