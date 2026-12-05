@@ -699,6 +699,54 @@ const ICONS: Record<string, SvgDef> = {
     viewBox: "0 0 24 24",
     inner: `<path d="M12 2L4 5v6c0 5 3.5 9.7 8 11 4.5-1.3 8-6 8-11V5l-8-3z" fill="#B91C1C"/><path d="M9 10h1.5v6H9zm4 0h3v6h-3z" fill="#FFF"/><path d="M12 8a1 1 0 1 0 0-2 1 1 0 0 0 0 2z" fill="#F59E0B"/>`,
   },
+  "nuclei": {
+    viewBox: "0 0 24 24",
+    inner: `<ellipse cx="12" cy="12" rx="10" ry="4.2" fill="none" stroke="#6366F1" strokeWidth="1.6" transform="rotate(35 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.2" fill="none" stroke="#06B6D4" strokeWidth="1.6" transform="rotate(-35 12 12)"/><circle cx="12" cy="12" r="3.2" fill="#0EA5E9"/><circle cx="12" cy="12" r="1.2" fill="#FFF"/>`,
+  },
+  "axe-core": {
+    viewBox: "0 0 24 24",
+    inner: `<circle cx="12" cy="12" r="10.5" fill="#1D4ED8"/><circle cx="12" cy="6.8" r="1.6" fill="#FFF"/><path d="M6.5 9.8h11v1.7h-4.1v2.2l2.1 4.8h-1.9l-1.6-3.7-1.6 3.7H8.5l2.1-4.8v-2.2H6.5V9.8z" fill="#FFF"/>`,
+  },
+  "lighthouse cwv": {
+    viewBox: "0 0 24 24",
+    inner: `<path d="M12 2l4.5 3.2V8H7.5V5.2L12 2z" fill="#F44B21"/><path d="M9 8h6l1.5 13H7.5L9 8z" fill="#304FFE"/><path d="M10.2 12h3.6l.5 4H9.7l.5-4z" fill="#FFF"/><path d="M5 21h14v1.8H5z" fill="#1E293B"/>`,
+  },
+  "newman cli": {
+    viewBox: "0 0 24 24",
+    inner: `<polygon points="12,1.5 21,6.7 21,17.3 12,22.5 3,17.3 3,6.7" fill="#FF6C37"/><path d="M7.5 9.2l3.4 2.8-3.4 2.8M12.2 15.2h4.3" fill="none" stroke="#FFF" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>`,
+  },
+  "ieee 829": {
+    viewBox: "0 0 24 24",
+    inner: `<path d="M4 2h11l5 5v15H4V2z" fill="#00629B"/><path d="M15 2v5h5" fill="#60A5FA"/><path d="M7.5 10.5h9M7.5 14h9M7.5 17.5h6" stroke="#FFF" strokeWidth="1.7" strokeLinecap="round"/>`,
+  },
+  "calendarapp": {
+    viewBox: "0 0 24 24",
+    inner: `<rect x="3" y="3" width="18" height="18" rx="3" fill="#FFF" stroke="#4285F4" strokeWidth="1.8"/><path d="M3 8h18" stroke="#4285F4" strokeWidth="2"/><path d="M3 6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v2H3V6z" fill="#4285F4"/><text x="12" y="17.2" textAnchor="middle" fontSize="8.5" fontWeight="bold" fill="#1E293B">31</text>`,
+  },
+  "documentapp": {
+    viewBox: "0 0 24 24",
+    inner: `<path d="M5 2h10l5 5v15H5V2z" fill="#4285F4"/><path d="M15 2v5h5" fill="#93C5FD"/><path d="M8 11h8M8 14.5h8M8 18h5.5" stroke="#FFF" strokeWidth="1.8" strokeLinecap="round"/>`,
+  },
+  "mailapp": {
+    viewBox: "0 0 24 24",
+    inner: `<rect x="2" y="4" width="20" height="16" rx="2.5" fill="#FFF" stroke="#E2E8F0" strokeWidth="1"/><path d="M3.5 6.5L12 13l8.5-6.5" fill="none" stroke="#EA4335" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"/><path d="M3.5 7v11M20.5 7v11" stroke="#4285F4" strokeWidth="2.4" strokeLinecap="round"/>`,
+  },
+  "cacheservice": {
+    viewBox: "0 0 24 24",
+    inner: `<rect x="4" y="4" width="16" height="16" rx="3" fill="#0F172A" stroke="#F59E0B" strokeWidth="1.6"/><path d="M13 6.5L8.5 13h3.5l-1 4.5 4.5-6.5H12l1-4.5z" fill="#FBBF24"/>`,
+  },
+  "sheetjs": {
+    viewBox: "0 0 24 24",
+    inner: `<rect x="3" y="3" width="18" height="18" rx="2.5" fill="#107C41"/><path d="M8 7v10M12 7v10M16 7v10M6 10.5h12M6 14h12" stroke="#A7F3D0" strokeWidth="1.2"/><rect x="7.5" y="8" width="9" height="8" rx="1" fill="#107C41"/><path d="M9.5 10l5 4M14.5 10l-5 4" stroke="#FFF" strokeWidth="1.8" strokeLinecap="round"/>`,
+  },
+  "chart.js": {
+    viewBox: "0 0 24 24",
+    inner: `<polygon points="12,2 21,7 21,17 12,22 3,17 3,7" fill="#FFF" stroke="#E2E8F0" strokeWidth="1"/><path d="M4 15.5l4.5-4.5 3.5 2.8 4-5.2 4 3.4v4.5l-8 4.6-8-4.6v-1z" fill="#FF6384" opacity="0.9"/><path d="M4 13.5l4.5-5.5 3.5 3.2 4-4 4 2.8" fill="none" stroke="#36A2EB" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>`,
+  },
+  "looker studio": {
+    viewBox: "0 0 24 24",
+    inner: `<circle cx="14.5" cy="12" r="6" fill="none" stroke="#4285F4" strokeWidth="2.8"/><circle cx="7" cy="9" r="2.2" fill="#669DF6"/><circle cx="7" cy="15.5" r="1.5" fill="#AECBFA"/><circle cx="4.5" cy="12.2" r="1.1" fill="#4285F4"/>`,
+  },
 };
 
 const ALIASES: Record<string, string> = {
@@ -825,6 +873,21 @@ const ALIASES: Record<string, string> = {
   "product & user-centric focus": "figma",
   "team & cross-functional collaboration": "teamwork & collaboration",
   "strategic planning": "analytical thinking",
+  "nuclei v3.11.1": "nuclei",
+  "nuclei": "nuclei",
+  "axe-core": "axe-core",
+  "lighthouse cwv": "lighthouse cwv",
+  "lighthouse 97": "lighthouse cwv",
+  "newman cli": "newman cli",
+  "newman": "newman cli",
+  "ieee 829": "ieee 829",
+  "calendarapp": "calendarapp",
+  "documentapp": "documentapp",
+  "mailapp": "mailapp",
+  "cacheservice": "cacheservice",
+  "sheetjs": "sheetjs",
+  "chart.js": "chart.js",
+  "looker studio": "looker studio",
 };
 
 export function getTechSvg(name: string): SvgDef | null {

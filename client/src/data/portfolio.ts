@@ -18,7 +18,7 @@ export const assetUrls = {
 } as const;
 
 export const links = {
-  resume: "/CV_Rizky_Maulana_Harahap_Terbaru.pdf",
+  resume: "https://drive.google.com/file/d/15BCLmfx6g61BupzgOKmrF30XswZdeCOr/view?usp=sharing",
   github: "https://github.com/Rizky-777",
   credly: "https://www.credly.com/users/rizky-maulana-harahap",
   credlyBadge: "https://www.credly.com/badges/d1703236-4bb4-4ade-9f00-65956fc1c3d6/public_url",
@@ -30,8 +30,8 @@ export const links = {
   linkedin: "https://www.linkedin.com/in/rizky-maulana-harahap-6198342a0/",
   instagram: "https://www.instagram.com/riskimaulan41/",
   tiktok: "https://www.tiktok.com/@yaqsf?is_from_webapp=1&sender_device=pc",
-  portfolio: "https://drive.google.com/file/d/1d7dhzhnszV7WIDE0yJ5RfH3MIADFNYie/view?usp=sharing",
-  docPortfolio: "https://drive.google.com/file/d/1d7dhzhnszV7WIDE0yJ5RfH3MIADFNYie/view?usp=sharing",
+  portfolio: "https://drive.google.com/file/d/1Cfms6po9f0qWuaVOS4xDCBNEj5PcgAql/view?usp=sharing",
+  docPortfolio: "https://drive.google.com/file/d/1Cfms6po9f0qWuaVOS4xDCBNEj5PcgAql/view?usp=sharing",
   whatsapp: "https://wa.me/6289519851142",
   email: "mailto:riskimaulanu2002@gmail.com",
 } as const;
@@ -217,6 +217,7 @@ export const techStackCategories: readonly TechCategory[] = [
       "Metasploitable 2",
       "Security Audit",
       "OverTheWire Bandit",
+      "Nuclei v3.11.1",
     ],
   },
   {
@@ -292,6 +293,13 @@ export const techStackCategories: readonly TechCategory[] = [
       "Microsoft Excel",
       "Google Sheets (Advanced Formulas & App Script)",
       "Google Apps Script",
+      "CalendarApp",
+      "DocumentApp",
+      "MailApp",
+      "CacheService",
+      "SheetJS",
+      "Chart.js",
+      "Looker Studio",
       "Google Analytics API",
       "Odoo",
       "Matplotlib",
@@ -324,6 +332,10 @@ export const techStackCategories: readonly TechCategory[] = [
       "PowerShell Scripting",
       "Rest Assured",
       "Postman",
+      "Newman CLI",
+      "axe-core",
+      "Lighthouse CWV",
+      "IEEE 829",
       "Software Testing (QA)",
     ],
   },
@@ -725,9 +737,9 @@ export const featuredProjects: readonly Project[] = [
     shortDescriptionId:
       "Portal Tata Kelola Google Apps Script 7-menu dengan login RBAC 4-peran di server, DQ Scorecard 50 unit (rata-rata 67,1%, 666 temuan), penjadwalan Google Calendar, generator laporan Google Docs & UAT tracker.",
     description:
-      "**Built a Live 7-Menu Data Governance & Workspace Automation Portal** in Google Apps Script (`00_Gov_Config.gs` to `07_Gov_Workspace_Actions.gs`), engineered around enterprise transport SOPs.\n\n**01 · Server-Side 4-Role RBAC (`CacheService`):** Enforces token-verified permissions across `admin`, `analis`, `maint`, and `exec` roles (`403 Forbidden` guard on unauthorized server actions) and logs every login/action to `Gov_Access_Log`.\n\n**02 · Real Google Workspace Integrations:** Schedules sensor calibration events directly to **Google Calendar (`CalendarApp`)**, generates formatted **Google Docs (`DocumentApp`)** evaluation reports in Drive, sends HTML audit digests via **`MailApp`**, and persists UAT results to **`Gov_UAT_Checklist`**.\n\n**03 · Accounting & Maintenance Reconciliation:** Cross-reads 12-month corridor mileage to calculate fuel cost reconciliation (`Rp 3.95B+` estimated) alongside configurable DQ penalty weights and SheetJS `.xlsx` export.",
+      "**Built a Live 7-Menu Data Governance & Workspace Automation Portal** in Google Apps Script (`00_Gov_Config.gs` to `07_Gov_Workspace_Actions.gs`), engineered around enterprise transport SOPs.\n\n**Demo Login (4-Role RBAC):** `admin` / `admin123` (Full + Audit Drive + Weight Config), `analis` / `analis123` (DQ + Docs + UAT + Export), `maint` / `maint123` (Sensor Calibration + Calendar), `exec` / `exec123` (Read-Only Summary).\n\n**01 · Server-Side 4-Role RBAC (`CacheService`):** Enforces token-verified permissions across `admin`, `analis`, `maint`, and `exec` roles (`403 Forbidden` guard on unauthorized server actions) and logs every login/action to `Gov_Access_Log`.\n\n**02 · Real Google Workspace Integrations:** Schedules sensor calibration events directly to **Google Calendar (`CalendarApp`)**, generates formatted **Google Docs (`DocumentApp`)** evaluation reports in Drive, sends HTML audit digests via **`MailApp`**, and persists UAT results to **`Gov_UAT_Checklist`**.\n\n**03 · Accounting & Maintenance Reconciliation:** Cross-reads 12-month corridor mileage to calculate fuel cost reconciliation (`Rp 3.95B+` estimated) alongside configurable DQ penalty weights and SheetJS `.xlsx` export.",
     descriptionId:
-      "**Membangun Portal Tata Kelola Data & Otomasi Google Workspace 7-Menu** berbasis Google Apps Script (`00_Gov_Config.gs` – `07_Gov_Workspace_Actions.gs`) sesuai SOP operasional transportasi.\n\n**01 · Login RBAC 4-Peran di Server (`CacheService`):** Memverifikasi token & hak akses peran `admin`, `analis`, `maint`, dan `exec` di server (`403 Forbidden` untuk aksi ilegal) serta mencatat riwayat ke tab `Gov_Access_Log`.\n\n**02 · Integrasi Nyata Google Workspace:** Membuat jadwal kalibrasi sensor ke **Google Calendar (`CalendarApp`)**, menyusun Berita Acara resmi di **Google Docs (`DocumentApp`)**, mengirim ringkasan email via **`MailApp`**, dan menyimpan status pengujian ke **`Gov_UAT_Checklist`**.\n\n**03 · Kajian Akuntansi & Pemeliharaan:** Menghitung rekonsiliasi biaya BBM lintas koridor 12 bulan, bobot penalti DQ dinamis, serta ekspor `.xlsx` via SheetJS.",
+      "**Membangun Portal Tata Kelola Data & Otomasi Google Workspace 7-Menu** berbasis Google Apps Script (`00_Gov_Config.gs` – `07_Gov_Workspace_Actions.gs`) sesuai SOP operasional transportasi.\n\n**Akun Demo Login (RBAC 4 Peran):** `admin` / `admin123` (Full + Audit Drive + Bobot DQ), `analis` / `analis123` (DQ + Docs + UAT + Export), `maint` / `maint123` (Kalibrasi Sensor + Calendar), `exec` / `exec123` (Read-Only Summary).\n\n**01 · Login RBAC 4-Peran di Server (`CacheService`):** Memverifikasi token & hak akses peran `admin`, `analis`, `maint`, dan `exec` di server (`403 Forbidden` untuk aksi ilegal) serta mencatat riwayat ke tab `Gov_Access_Log`.\n\n**02 · Integrasi Nyata Google Workspace:** Membuat jadwal kalibrasi sensor ke **Google Calendar (`CalendarApp`)**, menyusun Berita Acara resmi di **Google Docs (`DocumentApp`)**, mengirim ringkasan email via **`MailApp`**, dan menyimpan status pengujian ke **`Gov_UAT_Checklist`**.\n\n**03 · Kajian Akuntansi & Pemeliharaan:** Menghitung rekonsiliasi biaya BBM lintas koridor 12 bulan, bobot penalti DQ dinamis, serta ekspor `.xlsx` via SheetJS.",
     highlights: [
       "**01 Server-Side RBAC & Audit Trail:** Token-authenticated 4-role access control (`admin`, `analis`, `maint`, `exec`) with live `Gov_Access_Log`.",
       "**02 Calendar, Docs & Email Automation:** One-click `CalendarApp` sensor scheduling, `DocumentApp` official reports, and `MailApp` HTML digests.",
@@ -1154,13 +1166,13 @@ export const experience = [
       "Led end-to-end engineering of the company's Fleet Monitoring System for 10–15 daily industrial distribution trucks using Laravel 12, Filament v3, and MySQL.",
       "Engineered automated 500-meter radius geofencing powered by the Haversine Algorithm, slashing delivery reporting delays from 65% to 0%.",
       "Managed fleet operational data cleaning, KPI dashboard development, and structured operational report templates.",
-      "Executed full QA testing cycle (UAT, Black-Box Testing, Equivalence Partitioning, Boundary Value Analysis, Playwright E2E) using RAD methodology.",
+      "Executed full 3-pillar QA testing on the Fleet Monitoring platform (11/11 Playwright E2E multi-role 1440px/390px, axe-core WCAG 2.1, Lighthouse 97 A11y, 7/7 Postman/Newman API & 10-VU Load Benchmark 13.6–17.2 RPS, Nuclei v3.11.1 OWASP audit, IEEE 829 reports) using RAD methodology.",
     ],
     detailsId: [
       "Memimpin perancangan dan pengembangan Fleet Monitoring System untuk 10–15 armada truk distribusi harian menggunakan Laravel 12, Filament v3, dan MySQL.",
       "Mengimplementasikan geofencing otomatis radius 500 meter berbasis Algoritma Haversine, memangkas keterlambatan pelaporan supir dari 65% menjadi 0%.",
       "Mengelola pembersihan data operasional armada, penyusunan dashboard kinerja KPI, dan pembuatan template laporan operasional terstruktur.",
-      "Melaksanakan siklus pengujian QA penuh (UAT, Black-Box Testing, Equivalence Partitioning, Boundary Value Analysis, Playwright E2E) dengan metodologi RAD.",
+      "Melaksanakan pengujian QA 3-pilar menyeluruh pada sistem website Fleet Monitoring (Playwright E2E 11/11 PASS multi-role 1440px/390px, axe-core WCAG 2.1, Lighthouse 97 A11y, Postman/Newman API 7/7 & 10-VU Load Benchmark 13.6–17.2 RPS, serta pemindaian OWASP/Nuclei v3.11.1 berstandar IEEE 829) dengan metodologi RAD.",
     ],
   },
   {
